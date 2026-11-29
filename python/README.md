@@ -172,6 +172,9 @@ Subdirectories group experiments by library or theme:
 - Directed graph change measurement: `directed_graph_change_measurement`, which
   compares Euclidean amplitude, signed edge-count changes, and exact added or
   removed edges over four updates of a fixed directed binary graph.
+- Phase transport consistency: `phase_transport`, which checks cycle products
+  and non-tree edge residuals and compares local and global consistency on
+  periodic grids with 14 unit tests.
 - Particle structure measurement: `particle_structure`, which compares
   centroid velocity and proximity-graph amplitude for fixed particle
   transitions and one-step reciprocal and nonreciprocal interactions.
