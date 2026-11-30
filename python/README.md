@@ -133,6 +133,9 @@ Subdirectories group experiments by library or theme:
 - Two-region stochastic time series: `two_region_stochastic_process`, which
   compares simulated integrated autocorrelation times and inter-region
   correlations against continuous- and discrete-time reference values.
+- Two-state CTMC rate estimation: `ctmc_rate_estimation`, which compares
+  stationary failure occupancy and mean failure holding time and recovers
+  transition rates in three seeded cases with ten built-in checks.
 - Mathematics catalogue checking: `math_catalogue_check`, which compares
   published family and manuscript counts with Lean formalization metadata.
 - Finite-resource computation: `finite_resource_reachability`, which checks
