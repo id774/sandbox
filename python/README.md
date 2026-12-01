@@ -142,6 +142,9 @@ Subdirectories group experiments by library or theme:
   key-search estimates, integer representation bounds, and toy proof verification.
 - Agent context retention: `context_retention`, which compares newest-first
   and required-first history selection under a fixed character budget.
+- Warning state updates: `warning_state` compares three rules for updating
+  warnings when reports arrive late, reports are corrected, or targets are
+  disabled and re-enabled. The experiment includes 14 unit tests.
 - Agent handoff validation: `agent_handoff_validation`, which checks required
   JSON delivery fields before evaluating a fixed 30-day return window.
 - Agent workflow reliability: `agent_workflow_reliability`, which compares
