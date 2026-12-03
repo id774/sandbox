@@ -117,6 +117,9 @@ Subdirectories group experiments by library or theme:
   checks SVD truncation errors, sufficient ranks from uniform spectral decay
   and nuclear-norm bounds, minimum ranks for fixed time-dependent matrices,
   and fixed-basis versus optimal rank-one errors.
+- Vocabulary selection optimization: `vocabulary_optimization`, which compares
+  exhaustive, frequency-based, and greedy selection by minimum token count
+  and lower-bound guarantees in three fixed cases with 16 built-in checks.
 - Boolean function influence: `boolean_function_influence`, which checks
   variance, squared bit-flip influence, and degree conditions for the bit mean,
   normalized sum, and odd-sized majority over all Boolean inputs.
