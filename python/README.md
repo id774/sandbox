@@ -148,6 +148,9 @@ Subdirectories group experiments by library or theme:
 - Warning state updates: `warning_state` compares three rules for updating
   warnings when reports arrive late, reports are corrected, or targets are
   disabled and re-enabled. The experiment includes 14 unit tests.
+- Warning threshold comparison: `warning_threshold`, which compares single
+  and double thresholds using asymmetric error losses and switching costs,
+  with eleven built-in checks of decisions and cumulative expected losses.
 - Agent handoff validation: `agent_handoff_validation`, which checks required
   JSON delivery fields before evaluating a fixed 30-day return window.
 - Agent workflow reliability: `agent_workflow_reliability`, which compares
