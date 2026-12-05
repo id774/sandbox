@@ -87,9 +87,9 @@ they ask is arithmetic rather than string handling:
 | `pascal` | Prints the first 10 rows of Pascal's triangle. |
 | `modpow` | Prints the modular power of four fixed triples, by repeated squaring. |
 
-They hold to the rule `basics` holds to: the same bytes out of every language,
-nothing read from an argument or from standard input, and the data fixed in the
-file. Every one of them is integer arithmetic throughout, so that no language's
+They follow the same rules as `basics`: every language produces identical
+output bytes, reads no command-line arguments or standard input, and uses
+fixed data defined in the source file. Every one of them is integer arithmetic throughout, so that no language's
 float formatting can move the output, and no value it carries leaves the range
 of a 64 bit integer.
 
