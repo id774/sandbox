@@ -375,6 +375,6 @@
 --
 -- The drive stats files each have a header row that labels the
 -- columns.  sqlite doesn't understand this when importing from
--- CSV, so they header rows land in the table.  This removes them.
+-- CSV, so the header rows land in the table.  This removes them.
 --
 delete from drive_stats where model = 'model';

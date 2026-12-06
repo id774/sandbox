@@ -24,7 +24,7 @@ describe Map do
     @map = Map.load('./q.txt')
   end
 
-  it 'should load map use Map.load' do
+  it 'should load the map using Map.load' do
     ma = []
     ma << [:wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall,
            :wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall, :wall,
@@ -68,15 +68,15 @@ describe Map do
     @map.m.should == ma
   end
  
-  it 'should width is correct' do
+  it 'should have the correct width' do
     @map.width.should == 26
   end
 
-  it 'should height is correct' do
+  it 'should have the correct height' do
     @map.height.should == 13
   end
 
-  it 'check each_line method' do
+  it 'checks the each_line method' do
     y = 0
     x = 0
     @map.each_line do |l|
@@ -89,7 +89,7 @@ describe Map do
     end
   end
 
-  it 'should [x,y] is equal to m[y][x]' do
+  it 'should return m[y][x] when indexed by [x,y]' do
     13.times do |y|
       26.times do |x|
         @map[x,y].should == @map.m[y][x]
@@ -97,7 +97,7 @@ describe Map do
     end
   end
 
-  it 'check map_line method' do
+  it 'checks the map_line method' do
     a = @map.map_line do |l|
       l.map {|v| :road }
     end
@@ -115,7 +115,7 @@ describe MapGraph do
     @graph = MapGraph.new(Map.load('./q.txt'))
   end
 
-  it 'should make graph by Map instance' do
+  it 'should build a graph from a Map instance' do
     gm = []
     gm << [:none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none]
     gm << [:none, :start, :none, :line, :none, :vertex, :vertex, :line, :vertex, :vertex, :line, :line, :line, :line, :line, :line, :line, :line, :line, :line, :line, :line, :line, :vertex, :vertex, :none]
@@ -133,7 +133,7 @@ describe MapGraph do
     @graph.gm.to_a.should == gm
   end
 
-  it 'check each_line method' do
+  it 'checks the each_line method' do
     y = 0
     @graph.each_line do |l|
       l.should == @graph.g[y]
@@ -141,7 +141,7 @@ describe MapGraph do
     end
   end
 
-  it 'should [x,y] is equal to g[y][x]' do
+  it 'should return g[y][x] when indexed by [x,y]' do
     13.times do |y|
       26.times do |x|
         @graph[x,y].should == @graph.g[y][x]
@@ -149,7 +149,7 @@ describe MapGraph do
     end
   end
 
-  it 'should get shortest route' do
+  it 'should find the shortest route' do
     r = []
     r << [:none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, ]
     r << [:none, :start, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, :none, ]
@@ -169,8 +169,8 @@ describe MapGraph do
 end
 
 describe 'jks.rb' do
-  it 'should show usage if not assign any argv'
-  it 'question file exist'
-  it 'should output correct answer'
-  it 'should output to file'
+  it 'should show usage when no command-line arguments are provided'
+  it 'question file exists'
+  it 'should output the correct answer'
+  it 'should write the output to a file'
 end
