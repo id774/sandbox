@@ -66,7 +66,7 @@ class TWCNB(object):
         return scores
 
     def _calc_score(self, document, category):
-        """Compute the score that the document belongs to the category
+        """Compute the classification score for the document and category.
         """
         score = 0
         for word, count in document.items():

@@ -3,7 +3,7 @@
 # file_cutter.py: Extract tab-separated lines that start with a date
 #
 # Description:
-# Extract the tab separated lines whose first field starts with a given date.
+# Extract the tab-separated lines whose first field starts with a given date.
 # The matching lines are written in UTF-8 to <input base name>_<date>.txt
 # beside the input file.
 #

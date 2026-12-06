@@ -3,7 +3,7 @@
 # file_splitter.py: Split a tab-separated file by its first field
 #
 # Description:
-# Split a tab separated file into one output file per value of the first
+# Split a tab-separated file into one output file per value of the first
 # field. Each run of consecutive lines with the same first field is written in
 # UTF-8 to <input base name>_<field>.txt beside the input file.
 #

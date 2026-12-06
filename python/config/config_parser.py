@@ -5,7 +5,7 @@
 # Description:
 # Read the count option from a section of an INI file, print it incremented by
 # one, and write the new value back, adding the section when it is missing.
-# Errors are printed to stderr and return status 1.
+# On error, the program prints a message to stderr and returns status 1.
 #
 # Author: id774 (More info: https://id774.net)
 # Source Code: https://github.com/id774/sandbox
