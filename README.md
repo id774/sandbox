@@ -75,8 +75,8 @@ than shared between them: the POSIX one has no array and leaves the counting to
 ### The `math` Directory
 
 The same language directories carry a `math` subdirectory holding the same six
-exercises. They ask one step more of a language than `basics` does, and what
-they ask is arithmetic rather than string handling:
+exercises. These exercises go beyond the `basics` examples by demonstrating
+arithmetic rather than string handling:
 
 | File | What it does |
 | --- | --- |
@@ -89,9 +89,9 @@ they ask is arithmetic rather than string handling:
 
 They follow the same rules as `basics`: every language produces identical
 output bytes, reads no command-line arguments or standard input, and uses
-fixed data defined in the source file. Every one of them is integer arithmetic throughout, so that no language's
-float formatting can move the output, and no value it carries leaves the range
-of a 64 bit integer.
+fixed data defined in the source file. All exercises use integer arithmetic
+exclusively, so differences in floating-point formatting cannot affect the
+output. All values remain within the range of a 64-bit integer.
 
 `python`, `ruby`, and `r` had a `math` directory of unrelated snippets before
 the set arrived. The six files named above are the set. The rest of what those
@@ -101,11 +101,11 @@ directories hold is what it always was.
 
 - This repository is intentionally a sandbox, not a release. Code here may be
   incomplete, broken, or written to test an idea rather than to be reused.
-- [`doc/POLICY.md`](doc/POLICY.md) states the repository-wide rules asked of
-  what is added here: how the repository is organized and named, what source
-  code and documentation are expected to convey, security and privacy, safety,
-  and how a change is scoped. It is a floor, not a gate, and it is unrelated to
-  the policy of any other repository.
+- [`doc/POLICY.md`](doc/POLICY.md) states the repository-wide rules for new
+  contributions: how the repository is organized and named, what source code and
+  documentation are expected to convey, security and privacy, safety, and how a
+  change is scoped. It sets minimum requirements for contributions, not a
+  release quality gate. It is independent of the policies of other repositories.
 - No `doc/VERSIONS` changelog is kept, since nothing here is packaged or
   released as a versioned deliverable. History lives in commit messages.
 
