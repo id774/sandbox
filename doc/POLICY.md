@@ -684,8 +684,8 @@ The repository metadata fields are:
 These fields form one contiguous block in that order, without empty lines or
 other sections between them. Apply them only to source for which the indicated
 authorship and license terms are accurate. Preserve original attribution,
-collective authorship, copyright notices, and third-party license conditions;
-do not replace them with repository metadata or claim rights not held.
+collective authorship, copyright notices, and third-party license conditions.
+Do not replace them with repository metadata or claim rights not held.
 
 A standalone program, directly runnable test or evaluation, or project entry
 point records how it is run, built, or tested and the requirements needed to do
@@ -699,7 +699,7 @@ statuses are part of the actual user-facing or caller-facing interface.
 
 In a multi-file project, the entry point carries the project-level usage and
 requirements. Supporting source files keep a concise header with the four
-metadata fields and a description of their own role; they do not duplicate
+metadata fields and a description of their own role. They do not duplicate
 project-wide setup and dependency details. Do not duplicate detailed
 behavioral specifications, file inventories, or other material whose
 authoritative home is a README under Section 2.3.7.
@@ -730,7 +730,7 @@ Commands, lists, and version-history descriptions may use additional
 indentation to express their structure. Existing headers are not reformatted
 solely to change between the accepted indentation forms.
 
-Language-native block-comment headers remain valid; no universal banner or
+Language-native block-comment headers remain valid. No universal banner or
 comment syntax is required. A format or generated source that cannot accept
 a safe repository-authored header is not modified to satisfy appearance alone.
 

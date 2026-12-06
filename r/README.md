@@ -6,7 +6,7 @@ R is a programming language and free software environment built specifically for
 
 ## History
 
-R originated with statisticians Ross Ihaka and Robert Gentleman, who began developing it at the University of Auckland in the early 1990s as a language for teaching introductory statistics; a binary was first posted publicly to the StatLib archive in August 1993. It was conceived as an implementation of the S language, developed earlier at AT&T Bell Laboratories around 1975, and most S programs run in R largely unaltered, while R's lexical scoping was instead influenced by the Scheme dialect of Lisp. The language's name plays on both its status as an S successor and the shared initial of its two creators' first names.
+R originated with statisticians Ross Ihaka and Robert Gentleman, who began developing it at the University of Auckland in the early 1990s as a language for teaching introductory statistics. A binary was first posted publicly to the StatLib archive in August 1993. It was conceived as an implementation of the S language, developed earlier at AT&T Bell Laboratories around 1975, and most S programs run in R largely unaltered, while R's lexical scoping was instead influenced by the Scheme dialect of Lisp. The language's name plays on both its status as an S successor and the shared initial of its two creators' first names.
 
 ## Language design and characteristics
 
@@ -14,11 +14,11 @@ R's core structure for tabular data is the data frame, and the language provides
 
 ## Implementation and ecosystem
 
-R is free and open-source software released under the GNU General Public License and distributed as part of the GNU Project; its main implementation, maintained by the R Core Team, is written primarily in C, Fortran, and R itself, runs as an interpreted language with a native command-line interface, and is available as precompiled builds for Linux, macOS, and Windows. Third-party interfaces built on top of it include the RStudio integrated development environment and Jupyter notebooks. The core language is extended by a very large collection of user-contributed packages distributed through the Comprehensive R Archive Network (CRAN), founded in 1997, which by mid-2025 hosted tens of thousands of packages across dozens of mirrors; the tidyverse collection of packages for transforming, visualizing, and modeling data is among the most widely used of these.
+R is free and open-source software released under the GNU General Public License and distributed as part of the GNU Project. Its main implementation, maintained by the R Core Team, is written primarily in C, Fortran, and R itself, runs as an interpreted language with a native command-line interface, and is available as precompiled builds for Linux, macOS, and Windows. Third-party interfaces built on top of it include the RStudio integrated development environment and Jupyter notebooks. The core language is extended by a very large collection of user-contributed packages distributed through the Comprehensive R Archive Network (CRAN), founded in 1997, which by mid-2025 hosted tens of thousands of packages across dozens of mirrors. The tidyverse collection of packages for transforming, visualizing, and modeling data is among the most widely used of these.
 
 ## Uses and influence
 
-R is used broadly across statistics, data mining, data analysis, and data science, and it has a particularly prominent role in bioinformatics through projects such as Bioconductor, which supplies R packages for genomic and other high-throughput biological data analysis; it is reported to rank among the ten most widely used programming languages.
+R is used broadly across statistics, data mining, data analysis, and data science, and it has a particularly prominent role in bioinformatics through projects such as Bioconductor, which supplies R packages for genomic and other high-throughput biological data analysis. It is reported to rank among the ten most widely used programming languages.
 
 ## Installation
 

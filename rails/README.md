@@ -10,7 +10,7 @@ David Heinemeier Hansson extracted Rails from his work building Basecamp, a proj
 
 ## Architecture and characteristics
 
-Rails is a model-view-controller framework, and beyond MVC it is organized around several other named patterns: convention over configuration, under which, for instance, a model class named User is expected by default to live in a file called user.rb and to map onto a database table named users without extra setup; the don't-repeat-yourself (DRY) principle; and the active record pattern, which Rails uses to give each model class a direct mapping to a database table and to manage the underlying database access. Routing, controllers, views, database migrations, and view scaffolding are all part of one integrated framework rather than separate tools, which lets a working application skeleton — including its database schema and basic views — be produced quickly from a small amount of code.
+Rails is a model-view-controller framework, and beyond MVC it is organized around several other named patterns: convention over configuration, under which, for instance, a model class named User is expected by default to live in a file called user.rb and to map onto a database table named users without extra setup, the don't-repeat-yourself (DRY) principle, and the active record pattern, which Rails uses to give each model class a direct mapping to a database table and to manage the underlying database access. Routing, controllers, views, database migrations, and view scaffolding are all part of one integrated framework rather than separate tools, which lets a working application skeleton — including its database schema and basic views — be produced quickly from a small amount of code.
 
 ## Ecosystem and use
 
