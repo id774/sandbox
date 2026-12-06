@@ -3,7 +3,7 @@
 # extract_title_from_json.py: Collect title fields from JSON records in a TSV file
 #
 # Description:
-# Collect the title field from JSON records in a tab separated file given as
+# Collect the title field from JSON records in a tab-separated file given as
 # an argument.
 #
 # Author: id774 (More info: https://id774.net)
