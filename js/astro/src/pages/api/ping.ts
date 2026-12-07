@@ -3,7 +3,7 @@
 // Description:
 // Endpoint that exports GET and POST handlers returning standard Response
 // objects, rendered per request instead of prerendered.
-// Part of the Astro sample project; see src/pages/index.astro and
+// This file is part of the Astro sample project. See src/pages/index.astro and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

@@ -55,10 +55,10 @@ documented in its header.
 `nodejs-linkpicker/` does not run as it stands, and needs more than an
 `npm install` to revive:
 
-- It expects `jquery.min.js` beside `embedJQuery.js`; third-party libraries are
+- It expects `jquery.min.js` beside `embedJQuery.js`. Third-party libraries are
   not committed, as the repository policy asks.
 - It uses `process.binding('evals').Script`, a private API removed from Node
-  long ago; the current equivalent is the `vm` module.
+  long ago. The current equivalent is the `vm` module.
 - `server.js` calls `express.createServer()`, which was removed in Express 3.
 - `jsdom` and `iconv` would have to be installed, and both have changed API
   since.

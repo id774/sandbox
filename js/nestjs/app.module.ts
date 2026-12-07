@@ -2,7 +2,7 @@
 //
 // Description:
 // Root module that composes the cats feature module.
-// Part of the NestJS sample project; see main.ts and
+// This file is part of the NestJS sample project. See main.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

@@ -2,7 +2,7 @@
 //
 // Description:
 // Server API route that returns the quotes, optionally filtered by author.
-// Part of the Nuxt sample project; see app/app.vue and
+// This file is part of the Nuxt sample project. See app/app.vue and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -11,7 +11,7 @@
 // Contact: idnanashi@gmail.com
 
 // server/api/quotes.get.ts serves GET /api/quotes. The method comes from the
-// file suffix; drop it to handle every method in one handler.
+// file suffix. Drop it to handle every method in one handler.
 //
 // This runs in Nitro, the server half of Nuxt, and is bundled separately from
 // the client — secrets stay here.

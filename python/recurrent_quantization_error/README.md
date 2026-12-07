@@ -30,8 +30,8 @@ python -B python/recurrent_quantization_error/quantization_error.py
 
 Use a normal Python invocation without `-O` so the built-in assertions run.
 The program takes no command-line arguments, reads no files, and makes no
-network requests. An assertion failure or unhandled exception exits nonzero;
-a successful run exits 0.
+network requests. An assertion failure or unhandled exception exits nonzero.
+A successful run exits with status 0.
 
 ## Checks and Expected Results
 
@@ -54,7 +54,7 @@ a successful run exits 0.
 The model uses fixed `float64` arrays, the component-wise `numpy.round`
 operation, and a quantization step of `0.125`. It does not model a finite
 bit-width encoding, clipping, an actual language model, inference latency,
-or memory savings. The direction comparison injects errors directly; the
+or memory savings. The direction comparison injects errors directly. The
 interval comparison applies the specified rounding operation.
 
 ## Files

@@ -126,18 +126,18 @@ E07 and E08 change applicability without changing confirmation states.
 | --- | --- | --- |
 | V01 | First confirmed report | A active |
 | V02 | Confirmed correction | Empty warning set |
-| V03 | Delayed denied report | Empty set; a1 remains denied at time 1 |
+| V03 | Delayed denied report | Empty set with a1 still denied at time 1 |
 | V04 | New evidence and individual corrections | New evidence a2 reactivates A. Correcting a1 alone keeps A active and a2 confirmed. Correcting a2 then clears A. |
 | V05 | Unconfirmed correction | A remains active |
 | V06 | Report for another target | A and B active |
-| V07 | Disable A | Only B active; evidence unchanged |
-| V08 | Re-enable A | A and B active; evidence unchanged |
+| V07 | Disable A | Only B is active, with evidence unchanged |
+| V08 | Re-enable A | A and B are active, with evidence unchanged |
 | V09 | History retention and frozen records | Adding an event preserves the preceding history in all three modes. The final history contains exactly the eight events in order. Assigning to an event attribute raises `FrozenInstanceError`. |
 | V10 | Corrections that refer to another target's evidence or have an effective time before the report | A and B stay active after each correction |
-| V11 | Comparison | Counts latest (1, 3, 4, 8), cumulative (2, 0, 2, 8), confirmed (0, 0, 0, 8); confirmed matches every expected set |
-| V12 | Replay | a1 denied at 1, a2 confirmed at 7, b1 confirmed at 9; A and B active |
-| V13 | Pending report and confirmation | A active; p1 changes from pending to confirmed at time 1 |
-| V14 | Unconfirmed correction of pending report | A remains active; p1 remains pending at time 1 |
+| V11 | Comparison | Latest counts are (1, 3, 4, 8), cumulative counts are (2, 0, 2, 8), and confirmed counts are (0, 0, 0, 8). The confirmed method matches every expected set |
+| V12 | Replay | a1 is denied at 1, a2 is confirmed at 7, and b1 is confirmed at 9. A and B are active. |
+| V13 | Pending report and confirmation | A is active. p1 changes from pending to confirmed at time 1 |
+| V14 | Unconfirmed correction of pending report | A remains active, and p1 remains pending at time 1 |
 
 ## Limitations
 

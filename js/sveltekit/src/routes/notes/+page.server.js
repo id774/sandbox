@@ -2,8 +2,8 @@
 //
 // Description:
 // Server-only module with the load function and the form actions of the
-// notes page; it never reaches the browser.
-// Part of the SvelteKit sample project; see src/routes/+layout.svelte and
+// notes page. It never reaches the browser.
+// Part of the SvelteKit sample project. See src/routes/+layout.svelte and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -13,7 +13,7 @@
 
 import { fail } from '@sveltejs/kit';
 
-// Stand-in for a database; module state resets when the server restarts.
+// This stands in for a database. Module state resets when the server restarts.
 const notes = [{ id: 1, text: 'first note' }];
 let nextId = 2;
 

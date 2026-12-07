@@ -3,7 +3,7 @@
 // Description:
 // Universal load function: it runs on the server for the first render and in
 // the browser on later navigations, so it holds nothing secret.
-// Part of the SvelteKit sample project; see src/routes/+layout.svelte and
+// Part of the SvelteKit sample project. See src/routes/+layout.svelte and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

@@ -34,7 +34,7 @@ export function useFetch(url) {
   const [state, setState] = useState({ data: null, error: null, loading: true });
 
   useEffect(() => {
-    // A new request starts whenever url changes; the old one is aborted by
+    // A new request starts whenever url changes. The old one is aborted by
     // the cleanup function so a slow response cannot overwrite a newer one.
     const controller = new AbortController();
     setState({ data: null, error: null, loading: true });

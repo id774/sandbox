@@ -87,7 +87,7 @@ Activity and target output are fixed positive scalar model values. A single
 weight stands for a combined effect rather than measured synaptic strength.
 The bounded example clips one scalar weight, with fixed input limits and four
 updates. It does not infer biological learning dynamics from physiological
-data. The convergence proof concerns the defined discrete-time model; a
+data. The convergence proof concerns the defined discrete-time model. A
 four-step demonstration alone does not prove convergence at infinite time.
 
 ## Files

@@ -31,7 +31,7 @@ No third-party package is required.
 tsc --target es2020 route.ts && node route.js
 ```
 
-The command generates a local `route.js`; generated JavaScript is not committed
+The command generates a local `route.js`. Generated JavaScript is not committed
 to the repository.
 
 ## Observable behavior
@@ -43,7 +43,7 @@ word essay with careful reasoning.` and two candidates:
 - `deep`: `Strong model for long careful reasoning`
 
 The fixed response gives route `deep` with confidence `0.93`. The allowed
-routes are `fast` and `deep`; a route outside that finite set throws an
+routes are `fast` and `deep`. A route outside that finite set throws an
 error.
 
 Expected stdout:
@@ -63,7 +63,7 @@ The process exits with status `0`.
 ## Source / Attribution
 
 The decision boundary in this sample is an independent minimal implementation.
-The following projects were used as design references only; no source code is
+The following projects were used as design references only. No source code is
 copied from them.
 
 - TypeSafe AI JavaScript SDK:

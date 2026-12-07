@@ -3,7 +3,7 @@
 // Description:
 // Server component page whose forms post directly to the server actions in
 // actions.ts.
-// Part of the Next.js sample project; see app/layout.tsx and
+// This file is part of the Next.js sample project. See app/layout.tsx and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

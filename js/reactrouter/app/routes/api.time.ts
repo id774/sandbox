@@ -3,7 +3,7 @@
 // Description:
 // Resource route with a loader and no component, answering /api/time with
 // JSON.
-// Part of the React Router sample project; see app/routes.ts and
+// This file is part of the React Router sample project. See app/routes.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

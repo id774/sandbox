@@ -25,7 +25,7 @@ import express from 'express';
 
 const app = express();
 
-// Body parsers are built in now; no body-parser dependency.
+// Body parsers are built in now, so no body-parser dependency is needed.
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
@@ -58,7 +58,7 @@ app.route('/notes')
   .get((req, res) => res.json([]))
   .post((req, res) => res.status(201).json({ ...req.body, id: 1 }));
 
-// Four arguments is what marks this as the error handler; it has to come last.
+// Four arguments identify this as the error handler. It has to come last.
 app.use((err, req, res, next) => {
   console.error(err);
   res.status(500).json({ error: err.message });

@@ -15,7 +15,7 @@ aggregate value, and an operational log record.
 
 This sample does not call the Jev API, Cloudflare Workers AI, or any other
 network service. `env.AI.run()` is a local mock defined in `decision.ts`
-that returns fixed data; it is not a live Cloudflare Workers AI call. All
+that returns fixed data. It is not a live Cloudflare Workers AI call. All
 data is fixed inside `decision.ts`. It requires no API token, account ID, or
 other credential, and performs no network access.
 
@@ -104,5 +104,5 @@ The `model`, `is_urgent`, `department`, and `frustration` values in
 calibration, expected-loss threshold, escalation, and distribution-A/B data
 are constructed for this demonstration and are not drawn from Cloudflare's
 documentation. The published example's Score matches the weighted result
-computed here; this is a demonstration on that example, not a claim that
+computed here. This is a demonstration on that example, not a claim that
 Cloudflare defines Score as an expected value in general.

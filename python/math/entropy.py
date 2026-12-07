@@ -3,7 +3,7 @@
 # entropy.py: Shannon entropy of a label sequence
 #
 # Description:
-# Compute the Shannon entropy of a label sequence with nltk; written for
+# Compute the Shannon entropy of a label sequence with nltk. This sample is written for
 # Python 2. Running the file executes its doctests and prints an example.
 # test_entropy.py imports it.
 #

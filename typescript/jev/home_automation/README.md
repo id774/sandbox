@@ -32,14 +32,14 @@ No third-party package is required.
 tsc --target es2020 automation.ts && node automation.js
 ```
 
-The command generates a local `automation.js`; generated JavaScript is not committed
+The command generates a local `automation.js`. Generated JavaScript is not committed
 to the repository.
 
 ## Observable behavior
 
 The fixed washing machine power is `3` watts, and the fixed laundry-forgotten
 probability is `0.88`. The policy notifies when the probability is `>= 0.7`.
-The notification decision is only printed; no notification is sent.
+The notification decision is only printed. No notification is sent.
 
 Expected stdout:
 
@@ -58,7 +58,7 @@ The process exits with status `0`.
 ## Source / Attribution
 
 The decision boundary in this sample is an independent minimal implementation.
-The following projects were used as design references only; no source code is
+The following projects were used as design references only. No source code is
 copied from them.
 
 - TypeSafe AI JavaScript SDK:

@@ -3,7 +3,7 @@
 // Description:
 // Counter composable built on useState, auto-imported by name across the
 // app.
-// Part of the Nuxt sample project; see app/app.vue and
+// This file is part of the Nuxt sample project. See app/app.vue and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

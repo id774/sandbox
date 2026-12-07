@@ -14,7 +14,7 @@
 #
 # Requirements:
 # - Python 3, which the program checks before running
-# - A list_shift module that provides the List class; it is not included in
+# - A list_shift module that provides the List class. It is not included in
 #   this repository
 #
 

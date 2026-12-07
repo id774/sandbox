@@ -37,7 +37,7 @@ Dependency scope: 4 -> 2
 The script accepts no command-line arguments and reads no files. It uses
 built-in fictional grants and dependencies, performs four set-equality
 assertions, prints two summary lines, and exits with status 0 on success.
-A failed assertion causes a nonzero exit status; it does not print the success
+A failed assertion causes a nonzero exit status. It does not print the success
 summary. The script makes no network requests or intentional file writes.
 
 ## Fixed scenarios
@@ -48,7 +48,7 @@ The `order-admin` and `billing-admin` grants remain unchanged.
 
 Before separation, `orders` and `billing` require `identity-a`, `portal`
 requires `orders`, and `reports` requires `billing`. After separation,
-`billing` requires `identity-b`; all other existing dependencies remain.
+`billing` requires `identity-b`. All other existing dependencies remain.
 `identity-a` and `identity-b` are assumed to have independent failure domains.
 Business services are `orders`, `billing`, `portal`, and `reports`.
 

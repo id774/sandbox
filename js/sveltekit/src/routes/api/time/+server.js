@@ -2,7 +2,7 @@
 //
 // Description:
 // Server endpoint that answers GET /api/time with JSON.
-// Part of the SvelteKit sample project; see src/routes/+layout.svelte and
+// Part of the SvelteKit sample project. See src/routes/+layout.svelte and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -23,7 +23,7 @@ export function GET({ url, setHeaders }) {
   try {
     now = new Date().toLocaleString('en-GB', { timeZone: zone });
   } catch {
-    // error() throws; SvelteKit renders the error page or returns JSON,
+    // error() throws. SvelteKit renders the error page or returns JSON,
     // depending on what the client asked for.
     throw error(400, `unknown time zone: ${zone}`);
   }

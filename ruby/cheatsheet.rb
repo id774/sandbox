@@ -109,7 +109,7 @@ class SmartPhone < Phone
   # Only instances of SmartPhone can use this method
   def take_photo
     puts "You can take photo with smartphone!\n\n"
-    # Private method; see the private section below
+    # Private method (see the private section below)
     store_photo(self)
   end
 
@@ -141,7 +141,7 @@ end
 # The three arguments go to the initialize method
 phone = Phone.new('Traditional Phone', 1.0, 'black')
 
-# Print the constant; :: reaches it
+# Print the constant using :: to access it
 puts "\n\nTYPE : #{Phone::TYPE}"
 
 # Call a class method, the kind prefixed with self.

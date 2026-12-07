@@ -3,7 +3,7 @@
 // Description:
 // Feature module that provides CatsService, registers CatsController, and
 // exports the service.
-// Part of the NestJS sample project; see main.ts and
+// This file is part of the NestJS sample project. See main.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -20,8 +20,8 @@ import { CatsService } from './cats.service';
   controllers: [CatsController],
   // Providers are singletons within this module's injector.
   providers: [CatsService],
-  // Only what is exported can be injected by modules importing this one;
-  // everything else stays private to the module.
+  // Only what is exported can be injected by modules importing this one.
+  // Everything else stays private to the module.
   exports: [CatsService],
 })
 export class CatsModule {}

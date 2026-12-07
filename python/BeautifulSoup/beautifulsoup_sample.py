@@ -3,7 +3,7 @@
 # beautifulsoup_sample.py: Extract links and elements from a web page with BeautifulSoup
 #
 # Description:
-# Extract links and elements from a web page with BeautifulSoup; written for
+# Extract links and elements from a web page with BeautifulSoup. This sample is written for
 # Python 2. The page is fetched with urllib2 from a fixed URL.
 #
 # Author: id774 (More info: https://id774.net)

@@ -39,7 +39,7 @@ No third-party package is required.
 tsc --target es2020 answer_shapes.ts && node answer_shapes.js
 ```
 
-The command generates a local `answer_shapes.js`; generated JavaScript is not
+The command generates a local `answer_shapes.js`. Generated JavaScript is not
 committed to the repository.
 
 ## Observable behavior

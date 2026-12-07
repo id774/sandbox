@@ -3,7 +3,7 @@
 // Description:
 // Notes route whose loader and action back a Form, with useNavigation for
 // the pending state.
-// Part of the React Router sample project; see app/routes.ts and
+// This file is part of the React Router sample project. See app/routes.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -15,7 +15,7 @@ import { Form, useNavigation } from 'react-router';
 
 import type { Route } from './+types/notes';
 
-// Stand-in for a database; module state resets when the server restarts.
+// This stands in for a database. Module state resets when the server restarts.
 const notes = [{ id: 1, text: 'first note' }];
 let nextId = 2;
 

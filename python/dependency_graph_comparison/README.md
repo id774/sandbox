@@ -5,7 +5,7 @@
 This standalone Python experiment compares the count of possible labeled simple
 undirected graphs with the actual edge counts of a complete graph and a path
 graph over the same fixed number of vertices. It uses formulas to calculate
-the number of graph candidates; it constructs only the complete and path graphs.
+the number of graph candidates. It constructs only the complete and path graphs.
 
 ## Requirements
 
@@ -38,7 +38,7 @@ The script uses fixed vertex counts `4`, `10`, and `20`. It uses no external
 input, reads no files, makes no network requests, and performs no intentional
 file writes. It prints four lines and exits with status 0 when all assertions
 pass. An assertion failure raises `AssertionError` and produces a nonzero exit
-status; output from earlier iterations may already have been printed.
+status. Output from earlier iterations may already have been printed.
 
 ## Checks
 

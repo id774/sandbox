@@ -3,7 +3,7 @@
 // Description:
 // Todo list element with internal reactive state and list rendering through
 // the repeat directive.
-// Part of the Lit sample project; see index.html and
+// This file is part of the Lit sample project. See index.html and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

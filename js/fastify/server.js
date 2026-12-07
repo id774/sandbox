@@ -23,7 +23,7 @@
 
 import Fastify from 'fastify';
 
-// The built-in pino logger; `transport` prettifies it in development only.
+// Fastify uses the built-in pino logger. `transport` prettifies it in development only.
 const app = Fastify({
   logger: { level: 'info' },
 });

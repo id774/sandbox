@@ -2,7 +2,7 @@
 # follow_api.rb: Follow the Twitter filter stream for followed accounts
 #
 # Description:
-# Follow the Twitter filter stream for a set of accounts; the modifier rescue
+# Follow the Twitter filter stream for a set of accounts. The modifier rescue
 # does not parse. The accounts are those the user given as the first argument
 # follows.
 #

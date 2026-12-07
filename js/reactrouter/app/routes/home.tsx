@@ -3,7 +3,7 @@
 // Description:
 // Home route with meta and a server loader whose typed data the component
 // renders.
-// Part of the React Router sample project; see app/routes.ts and
+// This file is part of the React Router sample project. See app/routes.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -21,7 +21,7 @@ export function meta({}: Route.MetaArgs) {
   return [{ title: 'Home' }, { name: 'description', content: 'React Router sample' }];
 }
 
-// Runs on the server before the component renders; the return value is
+// Runs on the server before the component renders. The return value is
 // serialised into the HTML and handed to the component.
 export async function loader({ request }: Route.LoaderArgs) {
   const url = new URL(request.url);
@@ -32,7 +32,7 @@ export async function loader({ request }: Route.LoaderArgs) {
   return { users: users.slice(0, 5), greeting: url.searchParams.get('name') ?? 'world' };
 }
 
-// The default export is the component. loaderData comes in as a prop; the
+// The default export is the component. loaderData comes in as a prop. The
 // useLoaderData() hook still works and is what nested components use.
 export default function Home({ loaderData }: Route.ComponentProps) {
   return (

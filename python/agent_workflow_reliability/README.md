@@ -45,14 +45,14 @@ time printed by `unittest` depends on the environment.
 `Stage(q, d, r)` specifies the initial success probability `q`, the detection
 probability `d` conditional on initial failure, and the repair success
 probability `r` conditional on detected failure. All probabilities are in
-[0, 1]; `d` and `r` default to 0. The effective stage success probability is
+[0, 1]. `d` and `r` default to 0. The effective stage success probability is
 `q + (1 - q) * d * r`. The product of the effective stage success probabilities
 is the workflow success probability. Stage probabilities are conditional on
 prior stages having succeeded, including recovery when applicable.
 
 `run_once` draws initial success first. On failure it draws detection, then
 repair only if the failure was detected. It stops at the first unrecovered
-failure and returns `False`; otherwise it returns `True`. `simulate` returns
+failure and returns `False`. Otherwise it returns `True`. `simulate` returns
 the successful trial count and uses a fresh `Random(seed)` for each condition.
 `required_stage` returns `target ** (1 / n)`. `required_recovery` returns 0
 when initial success meets that requirement, otherwise the additional
@@ -67,8 +67,9 @@ Each of the 30 conditions runs 100,000 trials with seed 42:
 - `recovery`: 12 combinations of detection probabilities 0, 0.8, or 1 and
   repair probabilities 0, 0.5, 0.9, or 1, with 20 stages and initial success
   probability 0.95.
-- `heterogeneous`: 20 stages at 0.99; 19 stages at 0.99 and a final stage at
-  0.80; and the same final stage with detection 0.8 and repair 0.9.
+- `heterogeneous`: three cases with 20 stages. The first uses 0.99 for all
+  stages. The second uses 0.99 for 19 stages and 0.80 for the final stage.
+  The third adds detection 0.8 and repair 0.9 to the same final stage.
 
 The output has a pipe-delimited header followed by 30 rows with group,
 condition, theoretical probability, success count, observed probability,

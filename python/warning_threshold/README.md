@@ -38,7 +38,7 @@ The program accepts no configurable command-line options and reads no standard
 input or files. It prints the validation summary and fixed comparison to
 standard output after the built-in checks succeed. Successful execution exits
 with status 0. A failed check raises `AssertionError` with its check ID before
-the comparison is printed; other unhandled errors also exit nonzero. Importing
+the comparison is printed. Other unhandled errors also exit nonzero. Importing
 the module does not run the experiment. The program writes no data files.
 
 ## Model and Experiment
@@ -48,7 +48,7 @@ State 0 is an inactive warning and state 1 is an active warning. The probability
 independent of the warning state selected for the current update. The loss of
 a false negative is 9 and the loss of a false positive is 1. Correct decisions
 have zero error loss. The same nonnegative cost `c` applies to both activation
-and release; retaining the state incurs no switching cost.
+and release. Retaining the state incurs no switching cost.
 
 For probability `p` in [0, 1], the expected error losses are `R(0) = 9*p` and
 `R(1) = 1-p`. The one-step objective for state `k` given previous state `prev`
@@ -83,7 +83,7 @@ cost used to decide each update. All examples use the following fixed data.
 | Input percentages | 2, 9, 11, 9, 11, 9, 12, 16, 13, 8, 4 |
 | Decision costs (scaled) | 0, 20, 50, 100, 200 |
 | Evaluation cost (scaled) | 50 |
-| Constant-probability example | 14, 14, 14; decision and evaluation cost 50 |
+| Constant-probability example | 14, 14, 14 (decision and evaluation cost 50) |
 
 ## Expected Results
 
@@ -98,7 +98,7 @@ cost states switches error switching total
 three updates: 3.78 3.08
 ```
 
-The `cost` column gives the decision cost in unscaled units; `states` is the
+The `cost` column gives the decision cost in unscaled units. `states` is the
 binary sequence in update order. The other columns give the switch count,
 expected error loss, switching cost, and their total. Losses and costs are
 printed with two decimal places. The single-threshold comparison and the
@@ -122,17 +122,17 @@ as an independent comparison for the threshold rule.
 
 | ID | Check | Expected result |
 | --- | --- | --- |
-| V01 | Zero decision cost; all 101 probabilities and both previous states | Single threshold 10%; retain at equality |
-| V02 | Activation at 14%, 15%, 16%; cost 50 | 0, 0, 1 |
-| V03 | Release at 4%, 5%, 6%; cost 50 | 0, 1, 1 |
-| V04 | Both previous states at 5% through 15%; cost 50 | Retain previous state |
-| V05 | Probabilities 0 and 100; both previous states; cost 50 | 0 and 1 respectively |
-| V06 | Previous state 1; costs 100 and 200; all 101 probabilities | Always retain 1 |
-| V07 | Previous state 0; costs 900 and 1000; all 101 probabilities | Always retain 0 |
+| V01 | Zero decision cost for all 101 probabilities and both previous states | Single threshold of 10%, retaining the previous state at equality |
+| V02 | Activation at 14%, 15%, 16% with a cost of 50 | 0, 0, 1 |
+| V03 | Release at 4%, 5%, 6% with a cost of 50 | 0, 1, 1 |
+| V04 | Both previous states at 5% through 15% with a cost of 50 | Retain previous state |
+| V05 | Probabilities 0 and 100 for both previous states with a cost of 50 | 0 and 1 respectively |
+| V06 | Previous state 1, with costs 100 and 200 across all 101 probabilities | Always retain 1 |
+| V07 | Previous state 0, with costs 900 and 1000 across all 101 probabilities | Always retain 0 |
 | V08 | Fixed sequence, decision costs 0 and 50, evaluation cost 50 | Exact states, switches, scaled errors, switching costs, totals as specified in Expected Results |
-| V09 | Singleton allowed states and empty tuple | Forced state selected in all four cases; empty tuple raises `ValueError` |
-| V10 | Three probabilities of 14%; cost 50 | Scaled totals 378 and 308 |
-| V11 | Costs 0, 20, 50, 100, 200, 900, 1000; 101 probabilities; both previous states; allowed tuples (0,), (1,), (0, 1) | Exact match to direct minimization in all 4,242 combinations |
+| V09 | Singleton allowed states and empty tuple | Forced state is selected in all four cases. An empty tuple raises `ValueError` |
+| V10 | Three probabilities of 14% with a cost of 50 | Scaled totals 378 and 308 |
+| V11 | Costs 0, 20, 50, 100, 200, 900, 1000 across 101 probabilities, both previous states, and allowed tuples (0,), (1,), (0, 1) | Exact match to direct minimization in all 4,242 combinations |
 
 For V11 the reference rule minimizes scaled expected error loss plus scaled
 switching cost over the allowed states, preferring the previous state when
@@ -145,7 +145,7 @@ neither estimates probabilities nor measures real warning or failure counts.
 It assumes equal costs for activation and release and integer input at the
 specified scale. The relative update delays are not measured detection or
 recovery delays. Mandatory constraints are provided as allowed states for
-individual calls to `choose()`; determining their authority and resolving
+individual calls to `choose()`. Determining their authority and resolving
 conflicts are outside the experiment. The fixed-series simulation allows both
 states at every update. One-step optimality does not establish optimality over
 a future sequence. No production monitoring, notification, persistence, or

@@ -87,7 +87,7 @@ not a network endpoint or separate command-line application.
 | V18 | Wrong operation type | type, state unchanged |
 | V19 | Wrong session | session, state unchanged |
 | V20 | Failure followed by valid assertion | signature, state unchanged, then accepted |
-| V21 | Two concurrent submissions with observed lock contention | One accepted and one challenge; session alice |
+| V21 | Two concurrent submissions with observed lock contention | One accepted response and one challenge, with session alice |
 
 V09–V19 use valid signatures verified independently before rejection. V08
 has no registered public key for the supplied ID. V13 checks the detection
@@ -108,7 +108,7 @@ authenticator data, evaluate signature counter changes, handle backup flags,
 verify discoverable-credential user handles, manage HTTP cookies or session
 rotation, or provide persistent or distributed transaction guarantees.
 The tests exercise only the stated cases, not general WebAuthn conformance
-or security. The keys and identities are created solely for local tests;
-no real credentials, private keys, external services, or network listeners
+or security. The keys and identities are created solely for local tests.
+No real credentials, private keys, external services, or network listeners
 are needed. Test execution makes no network requests. Dependency installation
 may require network access.

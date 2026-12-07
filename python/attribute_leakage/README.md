@@ -30,7 +30,7 @@ python3 -B python/attribute_leakage/attribute_leakage.py
 The program requires no arguments and does not read or write files. It prints
 four cases and a 50-seed accuracy summary to standard output. Successful
 execution exits with status 0. A failed assertion or an unhandled exception
-exits nonzero; earlier output may already have been printed.
+exits nonzero. Earlier output may already have been printed.
 
 ## Fixed Data and Evaluation
 
@@ -58,7 +58,7 @@ classification accuracy from the held-out 80 messages. The 400-message count
 is descriptive and does not train the classifier. The theoretical total
 variation is `0` in the independent and standardized cases, `0.6` in the
 dependent case, and `0` as the independence-null reference for permutation.
-With equally likely labels, optimal accuracy is `(1 + TV) / 2`; the corresponding
+With equally likely labels, optimal accuracy is `(1 + TV) / 2`. The corresponding
 reference accuracies are 50%, 80%, 50%, and 50%.
 
 The last section repeats each case with seeds `20261121` through `20261170`
@@ -98,8 +98,8 @@ The following is the exact standard output measured under Python 3.13.5:
 
 Finite samples can produce observed total variation and evaluation accuracy
 that differ from their population or null-reference values. In the label
-permutation case, `TV=0` is the reference for attribute-phrase independence;
-the sampled permutation need not have an observed TV of zero. The held-out
+permutation case, `TV=0` is the reference for attribute-phrase independence.
+The sampled permutation need not have an observed TV of zero. The held-out
 records can contain the same two phrase strings as training records, so the
 accuracy does not measure generalization to unseen phrasings.
 

@@ -4,7 +4,7 @@
   // Description:
   // Notes page whose form works as a plain post and is upgraded to fetch with
   // use:enhance.
-  // Part of the SvelteKit sample project; see src/routes/+layout.svelte and
+  // Part of the SvelteKit sample project. See src/routes/+layout.svelte and
   // README.md in this directory for setup and requirements.
   //
   // Author: id774 (More info: https://id774.net)
@@ -19,7 +19,7 @@
 
 <h1>Notes</h1>
 
-<!-- Without use:enhance this is a full page post that still works; with it,
+<!-- Without use:enhance this is a full page post that still works. With it,
      SvelteKit submits over fetch and reruns load() in place. -->
 <form method="POST" action="?/add" use:enhance>
   <input name="text" placeholder="new note" />

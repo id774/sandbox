@@ -46,8 +46,8 @@ does not intentionally write files.
 ## Fixed Scenarios and Checks
 
 The graph has 10 states and 11 directed edges. `A0`, `A1`, `A2`, `A3`,
-`A4`, and `A5` are attacker turns; `D1` and `D2` are defender turns.
-`M` is a mate terminal and `E` is a different terminal; neither terminal
+`A4`, and `A5` are attacker turns. `D1` and `D2` are defender turns.
+`M` is a mate terminal and `E` is a different terminal. Neither terminal
 has a turn. Nonterminal edges alternate the moving side.
 
 `reachable_mate` searches for at least one path to `M`, ignoring which

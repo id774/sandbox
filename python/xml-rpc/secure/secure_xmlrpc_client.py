@@ -2,7 +2,7 @@
 # secure_xmlrpc_client.py: XML-RPC calls over HTTPS
 #
 # Description:
-# Call an XML-RPC server over HTTPS; the last call is unclosed and will not
+# Call an XML-RPC server over HTTPS. The last call is unclosed and will not
 # parse. The server is secure_xmlrpc_server.py.
 #
 # Author: id774 (More info: https://id774.net)

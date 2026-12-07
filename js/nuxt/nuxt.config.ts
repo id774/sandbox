@@ -2,7 +2,7 @@
 //
 // Description:
 // Configuration of the sample app, kept mostly empty on purpose.
-// Part of the Nuxt sample project; see app/app.vue and
+// This file is part of the Nuxt sample project. See app/app.vue and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -15,7 +15,7 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
 
-  // Public keys are exposed to the browser; anything outside `public` stays
+  // Public keys are exposed to the browser. Anything outside `public` stays
   // server-only and is overridable by NUXT_* environment variables.
   runtimeConfig: {
     apiSecret: '',

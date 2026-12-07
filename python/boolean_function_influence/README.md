@@ -10,8 +10,8 @@ while dropping the remaining condition as `N` increases.
 
 ## Requirements
 
-- Python 3 interpreter; the article's reported measurements used Python 3.13.5.
-- Python standard library only (`itertools`, `math`); no package installation.
+- Python 3 interpreter. The article's reported measurements used Python 3.13.5.
+- Python standard library only (`itertools`, `math`). No package installation.
 
 ## Verified Environment
 
@@ -25,7 +25,7 @@ From the repository root:
 python3 -B python/boolean_function_influence/boolean_influence.py
 ```
 
-The script accepts no configured inputs or options; it uses fixed odd sizes
+The script accepts no configured inputs or options. It uses fixed odd sizes
 `N = 3, 5, 7, 9, 11` and enumerates all inputs under the uniform distribution.
 It performs 15 case comparisons (three functions at five sizes), including
 range checks and the highest-degree coefficient check for majority. On success,
@@ -52,7 +52,7 @@ All checks passed.
 ```
 
 On a failed numerical or degree check, it raises `AssertionError` and exits
-nonzero; earlier output lines may already have been printed. Checks remain
+nonzero. Earlier output lines may already have been printed. Checks remain
 active when Python runs with `-O` because the script uses explicit conditionals.
 The computation uses no random input, network access, external input files,
 elevated privilege, or third-party packages.
@@ -72,7 +72,7 @@ elevated privilege, or third-party packages.
 
 The influence used here is `E[(f(X)-f(X with bit i flipped))**2]` under
 the uniform distribution. A `1e-12` relative and absolute tolerance is used
-for floating-point comparisons; the majority highest-degree coefficient is
+for floating-point comparisons. The majority highest-degree coefficient is
 checked with integer equality.
 
 ## Limitations

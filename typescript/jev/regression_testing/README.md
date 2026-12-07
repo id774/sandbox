@@ -16,7 +16,7 @@ Cloudflare Workers AI while keeping two layers clearly separated:
 
 The primary pass/fail criterion for the live evaluation is that final
 decision match, not an exact `noul` value. `model` and `noul` are recorded
-only as diagnostic information for investigating a mismatch; they are not
+only as diagnostic information for investigating a mismatch. They are not
 asserted against a golden value.
 
 ## Requirements
@@ -60,7 +60,7 @@ a diagnostic JSON line with the case name, the model name, the raw `noul`
 value, the computed decision, and the expected decision.
 
 Running this command invokes Workers AI, which is billed like other Workers
-AI usage; whether a charge is actually incurred depends on the account's
+AI usage. Whether a charge is actually incurred depends on the account's
 plan and usage.
 
 ## Files
@@ -69,8 +69,8 @@ plan and usage.
   `JevEscalationResult` / `Decision` types.
 - `src/jev.ts`: `evaluateWithJev()`, which calls `typesafe/jev` through the
   Workers AI `AI` binding.
-- `src/index.ts`: a minimal Workers entrypoint that returns a fixed response;
-  it does not call Jev.
+- `src/index.ts`: a minimal Workers entrypoint that returns a fixed response
+  without calling Jev.
 - `test/fixtures.ts`: the three fixed evaluation cases and their expected
   decisions.
 - `test/decision.spec.ts`: unit tests for `decide()` against fixed inputs.

@@ -19,13 +19,13 @@
 #
 
 
-# 30 degrees = pi*30/180 = pi/6; convert degrees to radians
+# Convert degrees to radians: 30 degrees = pi*30/180 = pi/6
 deg = 30
 rad = (deg * Math::PI/180.0)
 
 p rad
 
-# pi/6 = pi*30/180 = 30 degrees; convert radians to degrees
+# Convert radians to degrees: pi/6 = pi*30/180 = 30 degrees
 rad = 0.5235987755982988
 deg = ( rad * 180.0 / Math::PI )
 

@@ -31,7 +31,7 @@ No third-party package is required.
 tsc --target es2020 lint.ts && node lint.js
 ```
 
-The command generates a local `lint.js`; generated JavaScript is not committed
+The command generates a local `lint.js`. Generated JavaScript is not committed
 to the repository.
 
 ## Observable behavior
@@ -68,7 +68,7 @@ detecting the defects in the fixed fixture is its purpose.
 ## Source / Attribution
 
 The decision boundary in this sample is an independent minimal implementation.
-The following projects were used as design references only; no source code is
+The following projects were used as design references only. No source code is
 copied from them.
 
 - TypeSafe AI JavaScript SDK:

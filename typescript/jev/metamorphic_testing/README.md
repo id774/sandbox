@@ -27,7 +27,7 @@ As in the sibling `regression_testing` sample, two layers are kept separate:
 The pass/fail criterion for the live evaluation is the relation between the
 two final decisions, not an exact `noul` value or a fixed minimum change in
 `noul`. `model` and `noul` for both inputs, and the `noul` delta between
-them, are recorded only as diagnostic information; they are not asserted
+them, are recorded only as diagnostic information. They are not asserted
 against a golden value.
 
 ## Requirements
@@ -79,7 +79,7 @@ relation, the source model, source `noul`, source decision, follow-up model,
 follow-up `noul`, follow-up decision, and the `noul` delta between the two.
 
 Running this command invokes Workers AI, which is billed like other Workers
-AI usage; whether a charge is actually incurred depends on the account's
+AI usage. Whether a charge is actually incurred depends on the account's
 plan and usage.
 
 ## Files
@@ -91,8 +91,8 @@ plan and usage.
 - `src/relations.ts`: the `MetamorphicRelation` type and `relationHolds()`,
   which evaluates `same-decision` and `not-less-risky` against a pair of
   final decisions.
-- `src/index.ts`: a minimal Workers entrypoint that returns a fixed response;
-  it does not call Jev.
+- `src/index.ts`: a minimal Workers entrypoint that returns a fixed response
+  without calling Jev.
 - `test/fixtures.ts`: the metamorphic cases, each with a source input, a
   follow-up input, and the relation expected to hold between their final
   decisions.

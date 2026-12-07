@@ -5,7 +5,7 @@
 This standalone experiment compares three old-new comparison judges using
 fixed observations from Python child processes. It measures false acceptance
 and false rejection against an independently specified input/output contract.
-The deliberately incomplete judges expose the effect of omitted checks; the
+The deliberately incomplete judges expose the effect of omitted checks. The
 contract-aware judge is evaluated on the same cases.
 
 ## Requirements
@@ -44,9 +44,9 @@ python3 -B -m unittest -v test_migration_judge_validation.py
 The experiment uses fixed data and has no command-line options or external
 input files. Each fixture reads and discards the same standard input, emits
 prescribed bytes, and exits with the specified status. The delayed fixture
-flushes its output and waits three seconds; observation uses a one-second
+flushes its output and waits three seconds. Observation uses a one-second
 timeout. The same observations are passed to all three judges. An unexpected
-observation raises `RuntimeError` before evaluation; process startup errors
+observation raises `RuntimeError` before evaluation. Process startup errors
 propagate. A normal experiment exits with status 0 even when A or B produces
 intentional misclassifications. An uncaught error exits nonzero. A successful
 test run reports 16 tests and `OK` with exit status 0. Test failures or errors
@@ -61,11 +61,11 @@ exit-status observations, compares exit status and stderr exactly, and uses
 byte equality for raw stdout. For JSON, C decodes UTF-8, rejects duplicate
 object keys and non-finite numbers (including overflow to infinity), and
 recursively compares the parsed Python types and values. Object key order is
-irrelevant; array order and length are preserved. Integers, booleans, strings,
+irrelevant. Array order and length are preserved. Integers, booleans, strings,
 and null are compared exactly after type checks. Finite floats use
 `math.isclose()` with `rel_tol=1e-9` and `abs_tol=1e-12`. Identical nonzero
 exit codes and matching output can be accepted. Unknown modes in C raise
-`ValueError` after its process-state checks; invalid JSON or recursion errors
+`ValueError` after its process-state checks. Invalid JSON or recursion errors
 are rejected. These conditions define the experiment's contract.
 
 ## Fixed cases
@@ -97,7 +97,7 @@ are rejected. These conditions define the experiment's contract.
 ## Expected results
 
 The positive class is contract compliance. TP and TN count correct acceptance
-and rejection; FP and FN count false acceptance and false rejection. The false
+and rejection. FP and FN count false acceptance and false rejection. The false
 acceptance rate is FP / (FP + TN), the false rejection rate is FN / (FN + TP),
 and accuracy is (TP + TN) / 21 for these fixed cases.
 
@@ -141,7 +141,7 @@ C: TP,TN,FP,FN=(6, 15, 0, 0); FAR=0.00% FRR=0.00% accuracy=100.00%
 | V08 | Array order | Reject N15 |
 | V09 | Type changes | Reject N05, N06, and nested boolean-to-int change |
 | V10 | Large integers | Reject N07 |
-| V11 | Float tolerance | Accept P04, P05 and absolute boundary; reject N08 and beyond-boundary value |
+| V11 | Float tolerance | Accept P04, P05 and absolute boundary. Reject N08 and beyond-boundary value |
 | V12 | Non-finite values | Reject N09, N10, N13, negative infinity, and all four direct parser inputs |
 | V13 | Duplicate key | Reject N11 |
 | V14 | Encoding | Reject N14 and equivalent UTF-16 and UTF-32 JSON |
@@ -173,6 +173,6 @@ file changes, network effects, or the correctness of the old implementation.
 The float contract does not preserve exact decimal precision, underflow, or
 signed zero, and tolerance-based equality is not generally transitive.
 Compare each candidate directly against its baseline. A timeout depends on
-process startup and machine load; an unexpected observation invalidates the
+process startup and machine load. An unexpected observation invalidates the
 run rather than changing the expected decision. The experiment is not an
 isolation mechanism for executing untrusted code.

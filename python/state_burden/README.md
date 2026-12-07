@@ -61,7 +61,7 @@ counts rather than validating every argument.
 state, and `measure_burden` returns `beta * (p + kappa * q)`. `simulate`
 returns a list containing the initial sample and one sample per update.
 Each sample records `(t, q, amplitude, burden)`. Amplitude is the absolute
-change from the previous state. At time 0 it is `None`; `evaluate` raises
+change from the previous state. At time 0 it is `None`. `evaluate` raises
 `ValueError('amplitude is undefined at t=0')` for such a sample.
 
 The four cases use `q0 = 0.5`, `eta = 0.2`, `kappa = beta = 1.0` and 100
@@ -81,7 +81,7 @@ Saturation reaches the upper bound at step 8, and its amplitude becomes
 zero at step 9.
 
 `evaluate` returns `(settled, acceptable, accepted)`. The first flag checks
-whether amplitude is at most `1e-4`; the second checks whether burden is at
+whether amplitude is at most `1e-4`. The second checks whether burden is at
 most `1e-4`. The third is their conjunction. At step 100 all cases meet the
 amplitude threshold, but only decay meets the burden threshold. The flags
 are measurements of the defined conditions, not process exit statuses.

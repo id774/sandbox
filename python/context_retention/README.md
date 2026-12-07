@@ -57,7 +57,7 @@ record retention at the 50% budget. All six tests must pass.
 separators. `recent_first()` adds records newest first and stops on the first
 record that would exceed the budget. `required_first()` first reserves every
 required record and raises `ValueError("required records exceed capacity")`
-if that set exceeds the budget; it then adds ordinary records newest first,
+if that set exceeds the budget. It then adds ordinary records newest first,
 stopping at the first overflow. Selected records retain their original order
 and exact text.
 
@@ -67,7 +67,7 @@ text fidelity for the fixed input data.
 ## Limits
 
 Character counts are not token counts or measured API costs. The flags marking
-required records are supplied in advance; the experiment does not predict which
+required records are supplied in advance. The experiment does not predict which
 facts a real agent will need in a later step. It does not execute a language
 model, measure task success, evaluate generated summaries, or reproduce the
 CliffCompaction implementation.

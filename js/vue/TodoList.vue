@@ -21,8 +21,8 @@
 // - npm
 // - Vue 3.5 or later within the 3.x line, with the Vite Vue template
 
-// Everything declared here is available to the template; no return statement,
-// no `export default`. defineProps is a compiler macro, not an import.
+// Everything declared here is available to the template without a return
+// statement or an `export default`. defineProps is a compiler macro, not an import.
 import { computed, ref } from "vue";
 
 const props = defineProps({

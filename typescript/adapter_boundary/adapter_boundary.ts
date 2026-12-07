@@ -5,7 +5,7 @@
 // the choice of execution mode to one composition root. The application
 // service depends only on the adapter interfaces and does not know which mode
 // is running. The local and cloud adapters are demonstration implementations
-// that only write to stdout; the cloud adapters do not access any network
+// that only write to stdout. The cloud adapters do not access any network
 // service, account, or credential.
 //
 // Author: id774 (More info: https://id774.net)

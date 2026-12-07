@@ -4,7 +4,7 @@
   // Description:
   // Root layout of a small SvelteKit application with Svelte 5. It renders the
   // navigation and the page content passed as the children snippet. The other
-  // files under src/routes/ are the supporting route files; see README.md in
+  // files under src/routes/ are the supporting route files. See README.md in
   // this directory.
   //
   // Author: id774 (More info: https://id774.net)

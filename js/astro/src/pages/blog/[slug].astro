@@ -4,7 +4,7 @@
 // Description:
 // Dynamic route whose getStaticPaths() fetches the public user list and
 // emits one page per user, passing each user to the template as props.
-// Part of the Astro sample project; see src/pages/index.astro and
+// This file is part of the Astro sample project. See src/pages/index.astro and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -15,7 +15,7 @@
 import Card from '../../components/Card.astro';
 
 // getStaticPaths enumerates the pages to build. Each entry becomes one HTML
-// file; `props` is passed to the template so no second fetch is needed.
+// file. `props` is passed to the template so no second fetch is needed.
 // (In server output mode this is dropped and Astro.params is read at request
 // time instead.)
 export async function getStaticPaths() {

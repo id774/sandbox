@@ -40,7 +40,7 @@ import { TodoListComponent } from './todo-list.component';
 
 @Component({
   selector: 'app-root',
-  // A standalone component names what it uses; nothing is globally available.
+  // A standalone component names what it uses. Nothing is globally available.
   imports: [CounterComponent, TodoListComponent],
   template: `
     <h1>Angular</h1>

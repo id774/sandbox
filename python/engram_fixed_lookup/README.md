@@ -28,8 +28,8 @@ python -B python/engram_fixed_lookup/engram_fixed_lookup.py
 
 Run normally without `-O` so the built-in assertions execute. The script has
 no command-line arguments or external data, reads no files, and makes no
-network requests. Passing assertions and completion exit with status 0;
-an assertion failure or unhandled exception exits nonzero.
+network requests. A successful run with passing assertions exits with status 0.
+An assertion failure or unhandled exception exits nonzero.
 
 ## Checks and Expected Results
 

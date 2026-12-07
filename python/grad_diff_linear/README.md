@@ -31,8 +31,8 @@ python -B python/grad_diff_linear/grad_diff_linear.py
 The experiment requires no command-line arguments, external datasets, input
 files, network access, or intentional file writes. It uses fixed input arrays,
 prints its measurements to standard output, and exits with status 0 when the
-assertions pass. An assertion failure or unhandled exception exits nonzero;
-output from earlier cases may already have been printed.
+assertions pass. An assertion failure or unhandled exception exits nonzero.
+Output from earlier cases may already have been printed.
 
 ## Checks and Expected Results
 
@@ -45,7 +45,7 @@ the optimization term's `1 / (2*n)` normalization.
 - The all-data model parameters are `[1.88405797, 0.95652174]`.
 - The retrained model parameters are `[1.09090909, 1.63636364]`.
 - The positive-definiteness boundary is `rho_crit = 55/14`, approximately
-  `3.928571`; the six selected coefficients are below it.
+  `3.928571`. The six selected coefficients are below it.
 - Every selected quadratic matrix has a positive minimum eigenvalue.
 - The direct prediction differences agree with the self-leverage and
   cross-leverage expressions within `numpy.allclose` tolerances for both

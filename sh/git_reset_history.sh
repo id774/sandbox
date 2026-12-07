@@ -9,10 +9,10 @@
 # disposable repository whose history may be discarded. It:
 # - replaces the history of the local master branch with one new root commit
 #   named Initial commit, built with git add -A from every file in the
-#   working tree, including untracked files that are not ignored;
+#   working tree, including untracked files that are not ignored.
 # - replaces origin/master with that commit through git push
-#   --force-with-lease, guarded by the origin/master SHA read at the start;
-# - deletes every tag from origin, then every local tag;
+#   --force-with-lease, guarded by the origin/master SHA read at the start.
+# - deletes every tag from origin, then every local tag.
 # - expires the whole reflog and runs git gc --prune=now --aggressive, so the
 #   old commits are dropped from the local object store.
 # Before rewriting, it saves every ref in ../repository-before-rewrite.bundle,
@@ -38,7 +38,7 @@
 # - The standard du utility
 #
 # Notes:
-# - The script does not stop when a command fails; each command runs in
+# - The script does not stop when a command fails. Each command runs in
 #   order, and the status and log commands show the state along the way.
 
 # Check the current state

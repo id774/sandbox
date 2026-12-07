@@ -6,7 +6,7 @@
 // the server, the template renders it with the Card component, and the Preact
 // Counter island is hydrated with client directives. The components, the
 // dynamic blog route, and the API endpoint under src/ are the supporting
-// sources; see README.md in this directory.
+// sources. See README.md in this directory.
 //
 // Author: id774 (More info: https://id774.net)
 // Source Code: https://github.com/id774/sandbox
@@ -65,7 +65,7 @@ const title = 'Astro';
     <!-- Hydrates immediately on load -->
     <Counter client:load step={1} />
 
-    <!-- Hydrates only when scrolled into view; client:idle and
+    <!-- Hydrates only when scrolled into view, while client:idle and
          client:media are the other common choices -->
     <Counter client:visible step={10} />
 

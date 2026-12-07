@@ -4,7 +4,7 @@
 // Description:
 // Home page that loads the quotes from the server API route with useFetch
 // and uses the counter composable.
-// Part of the Nuxt sample project; see app/app.vue and
+// This file is part of the Nuxt sample project. See app/app.vue and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

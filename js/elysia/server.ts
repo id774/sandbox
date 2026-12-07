@@ -29,7 +29,7 @@ import { Elysia, t } from 'elysia';
 const app = new Elysia()
   .get('/', () => 'hello elysia')
 
-  // A returned object is serialised as JSON; a string as text/plain.
+  // A returned object is serialised as JSON and a string as text/plain.
   .get('/health', () => ({ ok: true, uptime: process.uptime() }))
 
   .get(
@@ -55,7 +55,7 @@ const app = new Elysia()
     { body: t.Object({ message: t.String() }) },
   )
 
-  // `set` carries status and headers; returning a Response object works too.
+  // `set` carries status and headers. Returning a Response object works too.
   .get('/teapot', ({ set }) => {
     set.status = 418;
     set.headers['x-brewing'] = 'tea';

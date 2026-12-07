@@ -93,7 +93,7 @@ Jev evaluates three typed questions:
 
 The application validates the Jev response before using it. A
 `manual_review.noul` value of `0.8` or greater routes the ticket to
-`human-review`; otherwise the selected department becomes the final route.
+`human-review`. Otherwise the selected department becomes the final route.
 
 ## States
 

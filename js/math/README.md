@@ -3,7 +3,7 @@
 The JavaScript half of the `math` exercise set: six small numeric programs that
 every language directory carries in the same form. What each one computes and
 the exact output it prints are stated once in the repository
-[README](../../README.md#the-basics-directory); this file covers only what is
+[README](../../README.md#the-basics-directory). This file covers only what is
 specific to JavaScript.
 
 The set is integer arithmetic throughout, and that is worth a note here more
@@ -39,6 +39,6 @@ build step.
 ## Notes
 
 These six sit in a directory name that other languages also use for older,
-unrelated snippets; here the directory holds the exercise set only. Output is
+unrelated snippets. Here the directory holds the exercise set only. Output is
 byte-identical to every other language's version, and nothing reads an
 argument, standard input, a clock, or a random source.

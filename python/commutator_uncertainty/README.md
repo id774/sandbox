@@ -58,7 +58,7 @@ eigenvalue is zero.
 
 The implementation uses direct complex matrix arithmetic without a numerical
 linear-algebra library. Eigenvalues are supplied explicitly for the fixed
-diagonal states; no general eigensolver is implemented.
+diagonal states. No general eigensolver is implemented.
 
 The five printed cases establish the following calculations:
 
@@ -81,7 +81,7 @@ residual equals `2 * (1 - purity)` for the selected Pauli observables.
 These fixed numerical examples do not constitute a proof for arbitrary density
 matrices or observables. The program does not compute eigenvalues for general
 states, perform symbolic algebra, or evaluate measurement outcomes. Displayed
-values use six decimal places; the tests check unrounded floating-point values.
+values use six decimal places. The tests check unrounded floating-point values.
 
 ## Files
 

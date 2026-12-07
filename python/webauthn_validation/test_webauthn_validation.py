@@ -79,13 +79,13 @@ class ValidationTest(unittest.TestCase):
         actual = self.model.finish(session or self.s, self.rid, response)
         self.assertEqual(actual, expected)
         self.assertEqual(self.snapshot(), before)
-        print(f'{self._testMethodName[:8]}: {actual}; state unchanged')
+        print(f'{self._testMethodName[:8]}: {actual}. The state is unchanged')
 
     def reject_registration(self, session, account, owner, cid, key):
         before = self.snapshot()
         self.assertFalse(self.model.register(session, account, owner, cid, key))
         self.assertEqual(self.snapshot(), before)
-        print(f'{self._testMethodName[:8]}: registration rejected; state unchanged')
+        print(f'{self._testMethodName[:8]}: registration rejected. The state is unchanged')
 
     def test_V01_registration(self):
         self.assertTrue(self.model.register(self.reg_a, 'alice', 'alice',
@@ -93,14 +93,14 @@ class ValidationTest(unittest.TestCase):
         c = self.model.credentials[b'new']
         self.assertEqual(c.owner, 'alice')
         self.assertEqual(c.public_key.public_numbers(), self.key_a.public_key().public_numbers())
-        print('test_V01: registered; owner=alice')
+        print('test_V01: registered (owner=alice)')
 
     def test_V02_authentication(self):
         self.assertEqual(self.model.finish(self.s, self.rid, self.response()), 'accepted')
         self.assertTrue(self.model.requests[self.rid].used)
         self.assertEqual(self.model.sessions[self.s], 'alice')
         self.assertIsNone(self.model.sessions[self.other])
-        print('test_V02: accepted; used=True; owner=alice')
+        print('test_V02: accepted (used=True, owner=alice)')
 
     def test_V03_no_authorization(self):
         self.reject_registration(self.reg_b, 'alice', 'alice', b'new', self.key_b.public_key())
@@ -225,7 +225,7 @@ class ValidationTest(unittest.TestCase):
         self.assertTrue(self.model.requests[self.rid].used)
         self.assertEqual(self.model.sessions[self.s], 'alice')
         self.assertIsNone(self.model.sessions[self.other])
-        print('test_V21: accepted=1; challenge=1')
+        print('test_V21: accepted=1, challenge=1')
 
 
 if __name__ == '__main__':

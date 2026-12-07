@@ -3,7 +3,7 @@
 # chi2.py: Chi-squared statistic from a contingency table
 #
 # Description:
-# Compute a chi-squared statistic from a contingency table; written for Python
+# Compute a chi-squared statistic from a contingency table. This sample is written for Python
 # 2.
 #
 # Author: id774 (More info: https://id774.net)

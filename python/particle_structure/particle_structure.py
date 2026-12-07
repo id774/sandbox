@@ -16,7 +16,7 @@
 # Requirements:
 #   - Python 3 interpreter
 #   - NumPy 2.2.4
-#   - Assertions enabled; do not use -O or -OO.
+#   - Keep assertions enabled. Do not use -O or -OO.
 #
 # Verified Environment:
 #   Tested with Python 3.13.5 and 3.13.18.

@@ -4,7 +4,7 @@
 #
 # Description:
 # Define euclidean(p, q), which returns the Euclidean distance between two
-# points of any dimension. The file defines the function only; its example
+# points of any dimension. The file defines the function only. Its example
 # call is commented out.
 #
 # Author: id774 (More info: https://id774.net)

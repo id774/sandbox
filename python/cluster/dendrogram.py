@@ -2,7 +2,7 @@
 # dendrogram.py: Draw a hierarchical clustering dendrogram image
 #
 # Description:
-# Draw a hierarchical clustering dendrogram as an image; written for Python 2.
+# Draw a hierarchical clustering dendrogram as an image. This sample is written for Python 2.
 # The data file is given as the first argument.
 #
 # Author: id774 (More info: https://id774.net)
@@ -41,7 +41,7 @@ def getheight(clust):
     return getheight(clust.left) + getheight(clust.right)
 
 def getdepth(clust):
-    # A leaf sits at distance 0.0; a branch adds its own distance to the deeper side
+    # A leaf sits at distance 0.0. A branch adds its own distance to the deeper side
     if clust.left == None and clust.right == None:
         return 0
     return max(getdepth(clust.left),

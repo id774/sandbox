@@ -3,7 +3,7 @@
 # freq_words.py: Most frequent words on a web page with nltk
 #
 # Description:
-# Report the most frequent words on a web page with nltk; written for Python
+# Report the most frequent words on a web page with nltk. This sample is written for Python
 # 2. The URL is given as the first argument.
 #
 # Author: id774 (More info: https://id774.net)

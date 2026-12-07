@@ -67,7 +67,7 @@ invalid YAML, unexpected source paths, duplicate family numbers, duplicate
 manuscript links, duplicate Lean declarations, invalid main-result fields,
 missing counts, or mismatches between reported totals and extracted totals.
 These errors are reported by the Python exception mechanism. On success the
-script prints the report to standard output; it does not modify inputs.
+script prints the report to standard output. It does not modify inputs.
 
 ## Files
 

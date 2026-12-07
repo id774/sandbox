@@ -7,7 +7,7 @@ import networkx as nx
 # Create a directed graph instance
 g = nx.DiGraph()
 
-# Add the nodes; in a social graph a node is usually a person
+# Add the nodes. In a social graph a node is usually a person
 g.add_node(1)
 g.add_node(2)
 g.add_node(3)
@@ -16,7 +16,7 @@ g.add_node(5)
 g.add_node(6)
 # Listed out one by one on purpose, for readability
 
-# Add the arrows between nodes; in a social graph these are follows or likes
+# Add the arrows between nodes. In a social graph these are follows or likes
 g.add_edge(1, 2)
 g.add_edge(1, 3)
 g.add_edge(1, 4)
