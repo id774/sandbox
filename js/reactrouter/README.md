@@ -26,7 +26,7 @@ automatically — there is no cache to invalidate and no query client to
 configure.
 
 Against [`nextjs`](../nextjs/): the same problem solved with less machinery.
-There are no server components and no cache directives; the server/client
+There are no server components and no cache directives. The server/client
 split is "loaders and actions run on the server, the component runs in both
 places". That is easier to reason about and gives up the ability to keep
 component code entirely off the client.
@@ -48,9 +48,9 @@ component code entirely off the client.
   finding what a URL maps to is a file read rather than a convention lookup.
 - **Ecosystem.** React's, plus Remix's accumulated patterns. Fewer
   framework-specific integrations than Next.js has.
-- **Learning cost.** Medium. The API is small; the work is unlearning
+- **Learning cost.** Medium. The API is small. The work is unlearning
   `useEffect`-based data fetching in favour of loaders.
-- **Operations.** Builds to a server bundle plus client assets; the Node
+- **Operations.** The build produces a server bundle plus client assets. The Node
   server is a plain request handler, with adapters for other hosts. Nothing in
   the model requires a particular platform.
 
@@ -70,7 +70,7 @@ component code entirely off the client.
     cp -r ../app/* app/
     npm run dev
 
-`npm run build` produces `build/client` and `build/server`; `npm start` runs
+`npm run build` produces `build/client` and `build/server`. `npm start` runs
 the built server. A `ssr: false` configuration turns the same project into a
 single-page or prerendered application instead.
 
@@ -86,15 +86,15 @@ Four files covering the three shapes a route module can take.
   that prefer their approach.
 - `app/routes/home.tsx` demonstrates a read-only route: a `loader` that runs on
   the server, whose return value is serialised into the HTML and handed to the
-  component as a typed prop; `meta` for the document head; and an
+  component as a typed prop. It also shows `meta` for the document head and an
   `ErrorBoundary` that catches whatever the loader or the component below it
   throws. Throwing a `Response` from the loader — `throw new Response('upstream
   failed', { status: 502 })` — is how a route short-circuits with a real status
   code.
 - `app/routes/notes.tsx` demonstrates the write path. `<Form method="post">`
-  posts like a plain form before hydration and over fetch afterwards; the
-  `action` handles both the add and the delete through a hidden `intent` field;
-  and after it returns, the loader re-runs on its own. `useNavigation()` gives
+  posts like a plain form before hydration and over fetch afterwards. The
+  `action` handles both the add and the delete through a hidden `intent` field.
+  After it returns, the loader re-runs on its own. `useNavigation()` gives
   the pending state that disables the button — the small detail that separates
   a form that feels finished from one that does not.
 - `app/routes/api.time.ts` demonstrates a resource route: no default export, so
@@ -147,8 +147,8 @@ generator keeps the contract between them checked.
 
 | | |
 | --- | --- |
-| Strengths | Loaders and actions are a small, predictable model; automatic revalidation after mutations; per-route generated types; explicit route config; forms work before hydration; no proprietary caching layer |
-| Weaknesses | Three modes under one name make documentation and search results confusing; several migrations in recent years (v5→v6→v7→v8); fewer platform integrations than Next.js; server components are not the model here |
+| Strengths | Loaders and actions provide a small, predictable model. React Router automatically revalidates data after mutations, generates types for each route, and uses explicit route configuration. Forms work before hydration. There is no proprietary caching layer. |
+| Weaknesses | Three modes share one name, making documentation and search results confusing. Several migrations have occurred in recent years (v5→v6→v7→v8). There are fewer platform integrations than Next.js, and server components are not part of this model. |
 | Suits | React teams building data- and form-heavy applications, projects that want SSR without adopting a caching framework |
 | Does not suit | Teams that want file-based routing conventions without configuration, projects betting on React Server Components, static content sites |
 
@@ -168,8 +168,8 @@ generator keeps the contract between them checked.
   and the [changelog](https://reactrouter.com/changelog).
   `react-router@8.3.0` was the `latest` tag on npm on 2026-08-13.
 - The Remix name has since been taken up by a separate project that is not
-  React-based ([InfoQ, 2026-07](https://www.infoq.com/news/2026/07/remix-3-beta-preview/));
-  this directory is React Router, not that.
+  React-based ([InfoQ, 2026-07](https://www.infoq.com/news/2026/07/remix-3-beta-preview/)).
+  This directory is React Router, not that.
 - On adoption: React Router as a library is one of the most depended-upon
   packages in the React ecosystem, while framework mode is newer and less
   widespread than Next.js by any published survey.

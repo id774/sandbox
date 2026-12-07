@@ -7,20 +7,20 @@ dependency arrays.
 ## What it is
 
 Solid takes React's authoring model — components, JSX, props — and replaces its
-execution model. A React component function is re-run on every state change;
-a Solid component function runs exactly once, and what it returns is a graph of
+execution model. A React component function is re-run on every state change.
+A Solid component function runs exactly once, and what it returns is a graph of
 DOM nodes with signal subscriptions attached to the individual expressions
 inside them. Changing a signal updates the text node or attribute that read it,
 and nothing else runs.
 
 The consequence is that reads matter, not renders. `count()` inside JSX is a
-subscription; `count()` assigned to a variable in the component body is a value
+subscription. `count()` assigned to a variable in the component body is a value
 read once and frozen. Most Solid bugs written by React developers are that
 distinction.
 
 Against the neighbours: `svelte` gets similar fine-grained updates by compiling
-components, where Solid does it with a small runtime plus a JSX transform;
-`vue` tracks dependencies the same way but keeps a virtual DOM; React trades
+components, where Solid does it with a small runtime plus a JSX transform.
+`vue` tracks dependencies the same way but keeps a virtual DOM. React trades
 both for a simpler mental model at the cost of re-render management.
 
 ## Characteristics
@@ -33,7 +33,7 @@ both for a simpler mental model at the cost of re-render management.
   the branch should be re-evaluated, and lists want `<For>` rather than
   `.map()`.
 - **Runtime behaviour.** The reactive core is signals, memos, and effects with
-  automatic dependency tracking; the JSX compiles to direct DOM instructions.
+  automatic dependency tracking. The JSX compiles to direct DOM instructions.
   Runtime size is small and updates are among the fastest of the entries here.
 - **Development experience.** Familiar if JSX is familiar, with fewer rules to
   remember at runtime — no dependency arrays, no `useCallback`, no
@@ -41,7 +41,7 @@ both for a simpler mental model at the cost of re-render management.
 - **Ecosystem.** Small. There is a first-party router and a meta-framework
   (SolidStart), but the third-party component market is thin compared with
   React's, and most React libraries do not work unmodified.
-- **Learning cost.** Medium. The API is small; unlearning React's re-render
+- **Learning cost.** Medium. The API is small. Unlearning React's re-render
   intuition is the actual work.
 - **Operations.** Static output from Vite. Server rendering means SolidStart,
   which is not covered in this repository.
@@ -64,7 +64,7 @@ Solid's JSX compiles to DOM instructions, so a build step is required:
     cp ../counter.jsx src/
     npm run dev
 
-`npm run build` emits static assets; there is no server unless SolidStart is
+`npm run build` emits static assets. There is no server unless SolidStart is
 added.
 
 ## What the samples demonstrate
@@ -81,7 +81,7 @@ data.
   state is a nested object. The two update forms are both shown on purpose: the
   path syntax `setTodos(predicate, "done", fn)` for a targeted change, and
   `produce()` for a change awkward to express as a path. `<For>` keys by item
-  identity and moves DOM nodes rather than rebuilding them; `<Show>` is the
+  identity and moves DOM nodes rather than rebuilding them. `<Show>` is the
   conditional that actually re-evaluates.
 - `resource.jsx` demonstrates async as first-class reactive state.
   `createResource(userId, fetchUser)` ties a request to a signal: change the
@@ -116,7 +116,7 @@ DOM node.
 - **Embedded or performance-constrained UIs.** Small runtime, no reconciler.
 - **Teams already fluent in JSX.** The syntax transfers even though the
   semantics do not.
-- **Projects that need a deep third-party component market.** Poor fit; React's
+- **Projects that need a deep third-party component market.** Poor fit because React's
   ecosystem is an order of magnitude larger.
 - **Content sites.** Possible with SolidStart, but [`astro`](../astro/) is the
   better tool for HTML-first output.
@@ -125,16 +125,16 @@ DOM node.
 
 | | |
 | --- | --- |
-| Strengths | Fine-grained updates with no virtual DOM and no memoisation work; familiar JSX; small runtime; async modelled as reactive state through `createResource` |
-| Weaknesses | Small ecosystem and hiring pool; React knowledge actively misleads (props destructuring, `.map()`, `&&`); server-side story depends on SolidStart, which is younger than the alternatives |
+| Strengths | Solid provides fine-grained updates without a virtual DOM or memoisation work. It uses familiar JSX and a small runtime. Asynchronous operations are modelled as reactive state through `createResource`. |
+| Weaknesses | The ecosystem and hiring pool are small. React conventions can actively mislead developers (props destructuring, `.map()`, `&&`). Server-side functionality depends on SolidStart, which is younger than the alternatives. |
 | Suits | Performance-sensitive interactive UIs, small to medium applications, teams willing to learn a second JSX dialect |
 | Does not suit | Projects that need many off-the-shelf components, large teams that must hire quickly, content-first sites |
 
 ## History and adoption
 
-- Created by Ryan Carniato; the `solid-js` package first appeared on npm in
+- Ryan Carniato created Solid. The `solid-js` package first appeared on npm in
   April 2018, and 1.0 was released in June 2021.
-- The 1.x line has stayed API-stable since; `solid-js@1.9.14` was the `latest`
+- The 1.x line has stayed API-stable since. `solid-js@1.9.14` was the `latest`
   tag on npm on 2026-08-13, with a 2.0 release candidate published under the
   `next` tag.
 - SolidStart, the meta-framework, is developed alongside it and reached 1.0 in
@@ -142,7 +142,7 @@ DOM node.
 - The project is community-run rather than vendor-owned, and its reactive
   primitives have visibly influenced other frameworks — signals as an idea now
   appear in Angular, Preact, Svelte 5, and Vue's Vapor work. That influence is
-  easy to document; deployment numbers are not, and Solid remains a niche
+  easy to document, whereas deployment numbers are not. Solid remains a niche
   choice by usage in the [State of JavaScript 2025](https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/)
   survey.
 

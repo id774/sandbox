@@ -37,15 +37,15 @@ here uses.
 - **What it is not good at.** Anything that resists serialisation. Third-party
   client libraries that expect to be initialised at load, stateful class
   instances, and long-lived connections all fight the model.
-- **Runtime behaviour.** Fine-grained reactivity through signals and stores;
-  rendering updates only the subscribed parts of the DOM. Code arrives as many
+- **Runtime behaviour.** Signals and stores provide fine-grained reactivity.
+  Rendering updates only the subscribed parts of the DOM. Code arrives as many
   small chunks, prefetched in the background, which trades a simple bundle
   graph for many small requests.
 - **Development experience.** JSX and TypeScript, familiar on the surface. The
   unfamiliar part is thinking about which side of a `$` a piece of code lives
   on, and serialisation errors are the characteristic Qwik bug.
 - **Ecosystem.** The smallest of the server-rendering options here. Qwik City
-  covers routing, loaders, actions, and endpoints; beyond that there is a
+  covers routing, loaders, actions, and endpoints. Beyond that there is a
   React-interop layer (`qwik-react`) and comparatively few integrations.
 - **Learning cost.** High, not because the API is large but because the model
   is genuinely different and the constraints are enforced at runtime.
@@ -70,7 +70,7 @@ here uses.
 Serialisation is the constraint to remember: anything captured by a `$` closure
 has to survive a trip through HTML, so no class instances or open handles.
 
-`npm run build` produces the client chunks and a server bundle; `npm run
+`npm run build` produces the client chunks and a server bundle. `npm run
 preview` serves it locally. Deployment needs an adapter for the target
 (Node, Cloudflare, Netlify, and others are provided).
 
@@ -86,7 +86,7 @@ preview` serves it locally. Deployment needs an adapter for the target
   `useStore(..., { deep: true })` tracks nested mutation, so toggling
   `todo.done` inside the list updates without replacing the array. The `$()`
   wrappers around `add` and `remove` show handlers becoming their own lazy
-  chunks; `preventdefault:submit` shows Qwik declaring browser behaviour in the
+  chunks. `preventdefault:submit` shows Qwik declaring browser behaviour in the
   markup, because there is no eagerly running JavaScript to call
   `preventDefault()` for it.
 - `routes/index.tsx` demonstrates the full-stack half. `routeLoader$` runs on
@@ -131,32 +131,32 @@ usable.
 - **Applications served to slow devices or networks.** The startup cost is
   roughly constant regardless of application size.
 - **Sites that would otherwise be static with a few islands.**
-  [`astro`](../astro/) is the simpler tool for that shape; Qwik is the answer
+  [`astro`](../astro/) is the simpler tool for that shape. Qwik is the answer
   when the whole page is interactive but the startup cost still matters.
 - **Dashboards behind a login.** Weak fit: first-load cost matters least where
   the session is long and the audience is small.
-- **Projects depending on many browser-side libraries.** Weak fit; each one has
+- **Projects depending on many browser-side libraries.** Weak fit because each one has
   to be reconciled with the serialisation rules.
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | No hydration step at all; startup cost independent of application size; loaders and actions cover the full stack; JSX and TypeScript on the surface |
-| Weaknesses | Serialisation constraints leak into ordinary code; smallest ecosystem of the server-rendering options here; many small chunks complicate debugging and caching; requires a supported server or edge runtime; the 2.0 line is still in beta |
+| Strengths | Qwik has no hydration step, and startup cost is independent of application size. Loaders and actions cover the full stack. Developers work with JSX and TypeScript. |
+| Weaknesses | Serialisation constraints affect ordinary code. Qwik has the smallest ecosystem of the server-rendering options compared here, and many small chunks complicate debugging and caching. A supported server or edge runtime is required. The 2.0 line is still in beta. |
 | Suits | Public, content-heavy, interactive pages where first-load performance is a business metric |
 | Does not suit | Internal applications, teams needing a large integration ecosystem, code that must initialise browser libraries eagerly |
 
 ## History and adoption
 
 - Started at Builder.io by Miško Hevery, who created AngularJS, with Adam
-  Bradley; the first `@builder.io/qwik` publish on npm was in June 2021 and 1.0
+  Bradley. The first `@builder.io/qwik` publish on npm was in June 2021 and 1.0
   arrived in May 2023.
 - The project has since moved to the QwikDev organisation on GitHub. Version 2
   is published under a new package name, `@qwik.dev/core`, and was at beta on
-  2026-08-13; the stable line remains `@builder.io/qwik@1.20.0`, which this
+  2026-08-13. The stable line remains `@builder.io/qwik@1.20.0`, which this
   directory targets.
-- Resumability is the idea Qwik contributed to the field; it remains the only
+- Resumability is the idea Qwik contributed to the field. It remains the only
   framework here that implements it, and adoption is correspondingly narrow
   compared with the React and Vue meta-frameworks.
 

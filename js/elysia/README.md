@@ -14,8 +14,8 @@ the handler's `body` is typed from it by inference. There is no generic
 parameter, no `as`, and no way for the two to drift apart.
 
 That inference is why the API is a method chain. Each `.get()` or `.post()`
-returns a new instance whose *type* carries everything registered so far;
-assigning to a variable and calling methods separately throws that information
+returns a new instance whose *type* carries everything registered so far.
+Assigning to a variable and calling methods separately throws that information
 away. The chain is load-bearing, not stylistic, and it is the first thing to
 know about the framework.
 
@@ -48,7 +48,7 @@ is the one where the schema is also the static type.
 - **Ecosystem.** Small and first-party: CORS, JWT, Swagger, static files,
   server-sent events, and the Eden client. Nothing like Express's or Fastify's
   breadth.
-- **Learning cost.** Medium. The API is small; the type-driven parts are
+- **Learning cost.** Medium. The API is small. The type-driven parts are
   intuitive when they work and hard to debug when they do not.
 - **Operations.** `bun run server.ts` in development, `bun run` the same file
   in production — there is no build step, since Bun runs TypeScript directly.
@@ -80,7 +80,7 @@ with no arguments installs what the samples were written against.
 
 - `server.ts` demonstrates routing and the inference that comes with it. The
   `params: t.Object({ id: t.Number() })` schema both coerces `"1"` to a number
-  at runtime and makes `id` a `number` in the handler; `set.status` and
+  at runtime and makes `id` a `number` in the handler. `set.status` and
   `set.headers` show the response-shaping API (`/teapot` returns 418 with a
   custom header). The comment at the top states the chaining rule the whole
   file depends on.
@@ -131,7 +131,7 @@ declaration serves the validator, the handler's types, and the client's types.
   framework in that runtime.
 - **Internal services and prototypes where iteration speed matters.** No build
   step, minimal ceremony, validation included.
-- **Long-lived enterprise systems.** The project is young and has moved fast;
+- **Long-lived enterprise systems.** The project is young and has moved fast, so
   [`nestjs`](../nestjs/) or [`fastify`](../fastify/) are the conservative
   choices.
 - **Deployments where Bun is not available.** The Node adapter works, but then
@@ -141,19 +141,19 @@ declaration serves the validator, the handler's types, and the client's types.
 
 | | |
 | --- | --- |
-| Strengths | One schema is the runtime validator and the static type; end-to-end typing to the client through Eden; very little boilerplate; no build step on Bun |
-| Weaknesses | Bun-first, with the Node path giving up its fast paths; small ecosystem and short history; heavy type-level inference can slow the TypeScript language server; two non-obvious rules (unbroken chaining, hook registration order) that fail quietly when violated |
+| Strengths | One schema serves as both the runtime validator and the static type. Eden extends typing all the way to the client. Very little boilerplate is needed, and Bun requires no build step. |
+| Weaknesses | Elysia prioritises Bun, and the Node runtime loses access to its fast paths. The ecosystem is small and the project has a short history. Heavy type-level inference can slow the TypeScript language server. Two rules about unbroken chaining and hook registration order are not obvious and fail quietly when violated. |
 | Suits | Bun services, typed internal APIs, small to medium teams that value inference over configuration |
 | Does not suit | Node-only infrastructure, large legacy codebases, organisations that require a long-established framework |
 
 ## History and adoption
 
-- Created by the developer known as SaltyAom; the `elysia` package first
+- The developer known as SaltyAom created Elysia. The `elysia` package first
   appeared on npm in December 2022, alongside Bun's own rise, and 1.0 was
   released on 2024-03-16 after roughly eighteen months of development.
 - `elysia@1.4.29` was the `latest` tag on npm on 2026-08-13, with a 2.0 line
   published under the `next` tag. The samples here target 1.4.
-- The project is community-run and MIT licensed; its blog documents each minor
+- The project is community-run and MIT licensed. Its blog documents each minor
   release, and the 1.0 post is the clearest statement of its goals.
 - Adoption is concentrated in the Bun ecosystem, which is younger and smaller
   than Node's. There is no survey evidence of broad enterprise use, and this

@@ -30,7 +30,7 @@ keeps none.
 ## Characteristics
 
 - **What it is good at.** Removing an entire layer. No JSON API, no client
-  router, no client state, no build step; the server's templates are the only
+  router, no client state, and no build step. The server's templates are the only
   place the UI exists.
 - **What it is not good at.** Latency and richness. Every state change costs a
   round trip, and complex client-side interactions fall outside the model —
@@ -138,21 +138,21 @@ not a model.
 - **Offline-capable or highly interactive UIs.** Poor fit: no network, no
   application.
 - **Latency-sensitive interactions.** Every keystroke-driven update is a round
-  trip; a local state model wins.
+  trip, so a local state model is preferable.
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Removes the client state model, the JSON API, and the build step; a dozen attributes cover most interactions; works with any server language; progressive by default |
-| Weaknesses | Every interaction costs a round trip; the server must render fragments; rich client-side interactions need another tool; per-fragment caching and escaping are the developer's problem; testing moves to the server |
+| Strengths | htmx removes the client state model, the JSON API, and the build step. A dozen attributes cover most interactions. It works with any server language and supports progressive enhancement by default. |
+| Weaknesses | Every interaction requires a round trip, and the server must render fragments. Rich client-side interactions need another tool. Developers are responsible for caching and escaping each fragment, and testing moves to the server. |
 | Suits | Admin panels, internal tools, content and CRUD applications, back-end-heavy teams |
 | Does not suit | Offline or optimistic UIs, drawing and dragging interfaces, applications with a public JSON API that the UI should also consume |
 
 ## History and adoption
 
 - htmx is the successor to intercooler.js (2013), the same idea implemented as
-  a jQuery plugin. htmx dropped the dependency; the `htmx.org` package first
+  a jQuery plugin. htmx dropped the dependency. The `htmx.org` package first
   appeared on npm in May 2020 and reached 1.0 in November 2020.
 - htmx 2 (2024-06) is the current line: legacy browser support removed and
   several behaviours moved out of the core into extensions.

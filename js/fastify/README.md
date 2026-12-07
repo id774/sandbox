@@ -34,7 +34,7 @@ schema and plugin models are what change how code is written.
 - **What it is not good at.** Being picked up in five minutes. Encapsulation is
   the concept that trips people up — a decorator that "does not exist" in a
   sibling plugin is the characteristic first bug.
-- **Runtime behaviour.** Handlers are async and return values; throwing is
+- **Runtime behaviour.** Handlers are async and return values. Throwing is
   enough to produce an error response, with no `next(err)`. Hooks
   (`onRequest`, `preHandler`, `onResponse`, `onClose`) run in a fixed order
   within their scope. Logging is `pino`, built in and structured from the
@@ -46,7 +46,7 @@ schema and plugin models are what change how code is written.
 - **Ecosystem.** A large, mostly first-party plugin set — CORS, JWT, cookies,
   static files, rate limiting, multipart, Swagger, WebSockets — maintained
   under the same organisation.
-- **Learning cost.** Medium. Routes and hooks are familiar; encapsulation,
+- **Learning cost.** Medium. Routes and hooks are familiar. Encapsulation,
   `fastify-plugin`, and schema references (`$ref`) are the material that needs
   reading.
 - **Operations.** A plain Node process. `app.close()` shuts down listeners,
@@ -69,7 +69,7 @@ schema and plugin models are what change how code is written.
 
 This directory has a `package.json` pinning what the samples were written
 against (`fastify@^5.12.0`, `fastify-plugin@^5.1.0`), so `npm install` with no
-arguments installs those versions. There is no build step; production is the
+arguments installs those versions. There is no build step. Production uses the
 same `node server.js` under a process manager, with the logger left at its
 default JSON output.
 
@@ -83,9 +83,9 @@ default JSON output.
   expects.
 - `schema-validation.js` demonstrates the framework's central feature.
   `addSchema` registers a shared definition referenced by `$ref` from several
-  routes; the body schema rejects a missing `text` and strips unknown keys
-  (Fastify configures `ajv` with `removeAdditional`); the query schema coerces
-  `"true"` to a boolean; and the response schema compiles into the serialiser.
+  routes. The body schema rejects a missing `text` and strips unknown keys
+  (Fastify configures `ajv` with `removeAdditional`). The query schema coerces
+  `"true"` to a boolean, and the response schema compiles into the serialiser.
   The comment states the part that is easy to miss — the response schema is not
   a check but a filter, and it is what stops an unintended field leaking. The
   custom `setErrorHandler` turns `error.validation` into a 422 with a readable
@@ -131,15 +131,15 @@ flowchart TB
   each feature a real boundary, and prefixes make versioned mounting trivial.
 - **Serving HTML or a UI.** Possible with a view plugin, but the
   meta-framework directories are the right tools.
-- **Edge or Workers deployment.** Fastify is Node-shaped; use
+- **Edge or Workers deployment.** Fastify is designed for Node. Use
   [`hono`](../hono/).
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Schemas validate input, speed up output, and prevent field leaks; plugin encapsulation gives real module boundaries; structured logging and graceful shutdown built in; large first-party plugin set |
-| Weaknesses | Encapsulation is the main source of confusion for newcomers; JSON Schema is verbose next to a TypeScript type (type providers help); Node-only; more setup than Express for a two-route service |
+| Strengths | Schemas validate input, speed up output, and prevent field leaks. Plugin encapsulation provides module boundaries. Structured logging and graceful shutdown are built in, and Fastify has a large set of first-party plugins. |
+| Weaknesses | Encapsulation is the main source of confusion for newcomers. JSON Schema is verbose compared with a TypeScript type, although type providers help. Fastify runs only on Node and requires more setup than Express for a two-route service. |
 | Suits | Medium to large Node services, teams that want an enforced request/response contract, APIs that must publish OpenAPI |
 | Does not suit | Throwaway scripts, edge runtimes, teams unwilling to write schemas |
 
@@ -149,7 +149,7 @@ flowchart TB
   in March 2018. The stated goal from the beginning was low per-request
   overhead.
 - Fastify joined the OpenJS Foundation as an incubating project and graduated
-  around the v3 release in 2020; it is now an At-Large project there, with
+  around the v3 release in 2020. It is now an At-Large project there, with
   several lead maintainers and a published governance model.
 - Fastify 5 (2024-09) is the current line, and `fastify@5.12.0` was the
   `latest` tag on npm on 2026-08-13.

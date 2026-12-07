@@ -28,7 +28,7 @@ store, and build tooling that are optional but conventional.
   and the styles sit below it scoped to the component — one feature, one file.
 - **What it is not good at.** Type checking inside templates is a build-time
   concern handled by `vue-tsc`, not something the editor gets for free from the
-  language; expressions in templates are strings until compiled.
+  language. Expressions in templates are strings until compiled.
 - **Runtime behaviour.** Reactivity is proxy-based and fine-grained at the
   dependency level, while rendering still goes through a virtual DOM. The
   compiler marks which parts of a template can change ("patch flags"), so the
@@ -71,7 +71,7 @@ Note the two builds: `vue.esm-browser.js` includes the template compiler (what
 `counter.html` uses), while a bundler pulls in the runtime-only build and
 compiles SFC templates ahead of time.
 
-`npm run build` writes static assets to `dist/`; `npm run preview` serves them.
+`npm run build` writes static assets to `dist/`. `npm run preview` serves them.
 There is no server component to deploy.
 
 ## What the samples demonstrate
@@ -113,7 +113,7 @@ flowchart LR
 
 The compiler is the part that distinguishes Vue: it knows at build time which
 bindings in a template can change, so the runtime patches those and leaves the
-rest alone. In `counter.html` that compilation happens in the browser; in
+rest alone. In `counter.html` that compilation happens in the browser. In
 `TodoList.vue` it happens in the build.
 
 ## Use cases
@@ -125,7 +125,7 @@ rest alone. In `counter.html` that compilation happens in the browser; in
   element and leaves the rest of the document alone — closer to `alpinejs` than
   to a full SPA, without giving up components.
 - **SSR, SSG, and file-based routing.** Through Nuxt, not through Vue itself.
-- **Component libraries consumed by other frameworks.** Poor fit; Vue
+- **Component libraries consumed by other frameworks.** Poor fit because Vue
   components are Vue-only. Use [`lit`](../lit/) for that.
 - **Very large applications.** Workable, and the first-party router and store
   help, but Angular and Nest-style enforced module boundaries are stricter.
@@ -134,19 +134,19 @@ rest alone. In `counter.html` that compilation happens in the browser; in
 
 | | |
 | --- | --- |
-| Strengths | Readable single file components; reactivity without dependency arrays; a coherent first-party ecosystem; genuinely usable without a build step |
-| Weaknesses | Two API styles split the documentation and answers; template type safety needs `vue-tsc`; smaller third-party library set than React; the runtime-only versus browser build distinction trips up newcomers |
+| Strengths | Vue offers readable single file components and reactivity without dependency arrays. It has a coherent first-party ecosystem and is genuinely usable without a build step. |
+| Weaknesses | Two API styles split the documentation and answers. Template type safety requires `vue-tsc`, and the set of third-party libraries is smaller than React's. Newcomers can struggle with the distinction between the runtime-only and browser builds. |
 | Suits | Teams that want conventions without ceremony, applications with many forms and screens, incremental adoption inside an existing server-rendered app |
 | Does not suit | Projects needing framework-neutral components, teams already standardised on React tooling, code that must be shared with a React design system |
 
 ## History and adoption
 
-- Created by Evan You and first released publicly in early 2014; the `vue`
+- Evan You created Vue and first released it publicly in early 2014. The `vue`
   package first appeared on npm in December 2013.
 - Vue 2 (2016-09) is the version most legacy Vue code targets. Vue 3
   (2020-09-18) was a TypeScript rewrite that introduced the Composition API and
-  proxy-based reactivity; Vue 2 reached end of life at the end of 2023.
-- Vue 3.5 (2024) refactored the reactivity system internals; it is the line
+  proxy-based reactivity. Vue 2 reached end of life at the end of 2023.
+- Vue 3.5 (2024) refactored the reactivity system internals. It is the line
   this directory targets, and `vue@3.5.41` was the `latest` tag on npm on
   2026-08-13.
 - The project is independent — funded by sponsorship rather than owned by a

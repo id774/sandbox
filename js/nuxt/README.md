@@ -4,7 +4,7 @@ Written against Nuxt 4. Two conventions do most of the work: files under
 `app/pages/` become routes, and everything in `app/composables/` and
 `app/components/` is auto-imported — no import statements for them anywhere.
 
-Nuxt 4 moved the app source under `app/`; `server/` stays at the project root.
+Nuxt 4 moved the app source under `app/`. `server/` stays at the project root.
 
 ## What it is
 
@@ -32,7 +32,7 @@ and an application at the same time.
   payload transfer between server and client, and typed `server/api` handlers
   mean a feature is usually one or two files with no wiring.
 - **What it is not good at.** Making provenance obvious. A composable used
-  with no import statement is convenient and untraceable by grep; the generated
+  with no import statement is convenient and untraceable by grep. The generated
   `.nuxt/` types are what tell an editor where it came from.
 - **Runtime behaviour.** Server rendering by default, with the fetched payload
   serialised into the HTML so the browser does not repeat the request during
@@ -45,10 +45,10 @@ and an application at the same time.
 - **Ecosystem.** A large first-party module registry — content, image,
   internationalisation, SEO, authentication, Pinia — installed with one line
   each. Module quality varies more than the core does.
-- **Learning cost.** Medium. Vue transfers directly; what is new is the
+- **Learning cost.** Medium. Vue knowledge transfers directly. What is new is the
   server/client split, the auto-import conventions, and which composable to use
   (`useFetch`, `useAsyncData`, `useState`, `$fetch`) in which situation.
-- **Operations.** `nuxt build` produces a Nitro server bundle; `nuxt generate`
+- **Operations.** `nuxt build` produces a Nitro server bundle. `nuxt generate`
   produces a static site. The deployment target is a build-time choice rather
   than a rewrite, which is unusual among the frameworks here.
 
@@ -60,7 +60,7 @@ and an application at the same time.
   passes the payload to the client instead of fetching twice.
 - `app/pages/users/[id].vue` — dynamic route with `useAsyncData` keyed on the
   route param.
-- `server/api/quotes.get.ts` — a Nitro API route; the `.get` suffix is the
+- `server/api/quotes.get.ts` — a Nitro API route whose `.get` suffix specifies the
   HTTP method.
 - `app/composables/useCounter.ts` — an auto-imported composable.
 
@@ -92,7 +92,7 @@ three different ways.
   Nuxt composable.
 - `app/pages/index.vue` demonstrates the payload mechanism, which is the
   central SSR idea. `useFetch` runs on the server during the initial render and
-  serialises its result into the HTML; the browser reuses it rather than issuing
+  serialises its result into the HTML. The browser reuses it rather than issuing
   the same request again. The explicit `key` is what lets the client find the
   server's result.
 - `app/pages/users/[id].vue` demonstrates the general form. `useAsyncData`
@@ -136,15 +136,15 @@ flowchart TB
   choice reversible, which is a real difference from the alternatives.
 - **Pure JSON APIs.** Nitro alone can do it, but [`hono`](../hono/) or
   [`fastify`](../fastify/) are the honest choice.
-- **React shops.** Nothing transfers; the equivalent is
+- **React shops.** Nothing transfers. The equivalent is
   [`nextjs`](../nextjs/) or [`reactrouter`](../reactrouter/).
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Conventions remove most wiring; Nitro makes the deployment target a build option; per-route rendering strategies in one project; large first-party module registry; payload transfer avoids double fetching |
-| Weaknesses | Auto-imports obscure where things come from; two directory layouts in circulation since Nuxt 4; module quality is uneven; SSR adds hydration bugs and a server to operate; smaller total ecosystem than React's |
+| Strengths | Conventions remove most wiring, and Nitro makes the deployment target a build option. A project can use different rendering strategies for each route. Nuxt has a large first-party module registry, and payload transfer avoids fetching the same data twice. |
+| Weaknesses | Auto-imports obscure where things come from. Two directory layouts have been in circulation since Nuxt 4, and module quality is uneven. SSR introduces hydration bugs and requires a server to operate. The overall ecosystem is smaller than React's. |
 | Suits | Vue teams building content-heavy or SEO-sensitive applications, projects that mix marketing pages and app screens |
 | Does not suit | Teams standardised on React, API-only services, projects that must avoid a server entirely (use `nuxt generate` or a plain Vue SPA) |
 
@@ -154,9 +154,9 @@ flowchart TB
   of Next.js. Nuxt 2 (2018) is the long-lived legacy line.
 - Nuxt 3 (2022-11) was a rewrite on Vue 3, Vite, and Nitro. Nuxt 4
   (2025-07-15) is a stability release whose most visible change is the `app/`
-  directory used here; see [Announcing Nuxt 4.0](https://nuxt.com/blog/v4).
+  directory used here. See [Announcing Nuxt 4.0](https://nuxt.com/blog/v4).
   `nuxt@4.5.2` was the `latest` tag on npm on 2026-08-13.
-- In July 2025 Vercel acquired NuxtLabs, the company funding the core team;
+- In July 2025 Vercel acquired NuxtLabs, the company funding the core team.
   Vercel's [announcement](https://vercel.com/blog/nuxtlabs-joins-vercel) states
   that Nuxt and Nitro keep their MIT licence, public roadmap, and open
   governance. Nitro continues to serve other frameworks and hosts.
