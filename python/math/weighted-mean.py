@@ -4,7 +4,7 @@
 #
 # Description:
 # Define weighted_mean(x, w), which returns the weighted sum and the sum of
-# the weights as a pair. The file defines the function only; its example call
+# the weights as a pair. The file defines the function only. Its example call
 # is commented out.
 #
 # Author: id774 (More info: https://id774.net)

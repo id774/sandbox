@@ -4,7 +4,7 @@
 // Description:
 // Card component that takes its props from Astro.props, renders the caller's
 // content through <slot />, and scopes its styles to the component.
-// Part of the Astro sample project; see src/pages/index.astro and
+// This file is part of the Astro sample project. See src/pages/index.astro and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -30,7 +30,7 @@ const { title, href = '#' } = Astro.props;
 </article>
 
 <style>
-  /* Scoped to this component by a generated class; no leakage, no BEM */
+  /* A generated class scopes styles to this component without style leakage or BEM */
   article {
     border: 1px solid #ddd;
     border-radius: 6px;

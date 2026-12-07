@@ -22,7 +22,7 @@
 # Notes:
 # - The sample reads public datasets from the Hugging Face Hub, so it needs
 #   network access. The small dataset is stored in the local Hugging Face
-#   cache; the larger one is streamed.
+#   cache. The larger one is streamed.
 # - No Hugging Face token is needed.
 
 from datasets import load_dataset

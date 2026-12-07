@@ -11,7 +11,7 @@ where `N = 2 * m` is the total number of qubits.
 ## Requirements
 
 - Python 3 interpreter.
-- NumPy 2.3.5; this is the only third-party runtime dependency.
+- NumPy 2.3.5. This is the only third-party runtime dependency.
 - Assertions enabled (`PYTHONOPTIMIZE=0`, without `-O` or `-OO`).
 
 ## Verified Environment
@@ -43,7 +43,7 @@ N  swaps depth initial_S(A) final_S(A) norm_before norm_after
 
 The program uses fixed cases without arguments, standard input, input data
 files, network requests, or intentional output files. Installation of NumPy
-requires package access at setup time; the experiment itself runs offline.
+requires package access at setup time. The experiment itself runs offline.
 A missing NumPy installation stops execution with an import error. A failed
 assertion or another unhandled exception produces a nonzero exit status.
 Importing the module does not run the experiment or print these results.

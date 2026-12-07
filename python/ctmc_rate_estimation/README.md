@@ -10,7 +10,7 @@ recovers failure and recovery rates using mean failure holding time.
 ## Requirements
 
 - Python 3.8 or later (minimum required by the unparenthesized starred return
-  expression in the source; execution on the minimum version is not verified).
+  expression in the source. Execution on the minimum version is not verified).
 - Python standard library only (`math` and `random`).
 - No external packages, credentials, input files, network access, or elevated
   privileges.

@@ -5,7 +5,7 @@
 # Description:
 # Define pearson(x, y), which returns the Pearson correlation coefficient of
 # two sequences, or 0 when the denominator is 0. The file defines the function
-# only; its example call is commented out.
+# only. Its example call is commented out.
 #
 # Author: id774 (More info: https://id774.net)
 # Source Code: https://github.com/id774/sandbox

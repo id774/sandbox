@@ -3,7 +3,7 @@
 // Description:
 // Counter component using signal, computed, effect, and the signal-based
 // input() and output().
-// Part of the Angular sample project; see main.ts and
+// This file is part of the Angular sample project. See main.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -39,7 +39,7 @@ export class CounterComponent {
   protected readonly doubled = computed(() => this.count() * 2);
 
   constructor() {
-    // Re-runs whenever a signal it read changes; cleaned up with the component.
+    // Re-runs whenever a signal it read changes and is cleaned up with the component.
     effect(() => {
       document.title = `count: ${this.count()}`;
     });

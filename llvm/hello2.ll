@@ -1,7 +1,7 @@
 ; hello2.ll: Print a string with puts from LLVM IR, a copy of hello.ll
 ;
 ; Description:
-; Print a string by calling puts from hand written LLVM IR; identical to
+; Print a string by calling puts from hand written LLVM IR, identical to
 ; hello.ll.
 ;
 ; Author: id774 (More info: https://id774.net)

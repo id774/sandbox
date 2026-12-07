@@ -16,7 +16,7 @@ while the user is typing.
   input.
 - `ksk.js` — the table and the conversion. The table lists the two-character
   digraphs (きゃ, しゅ, ちょ …) before the single kana, which is what stops
-  きゃ being consumed as き; below that come the vowels, the unvoiced rows, and
+  きゃ being consumed as き. Below that come the vowels, the unvoiced rows, and
   the voiced and semi-voiced ones.
 
 Two properties follow from how it is written. `String.replace` with a string
@@ -34,5 +34,5 @@ needed.
 
 The guard at the top of `ksk()` compares the stored text against the element
 rather than its value (`nv == document.getElementById('txt')`), so it never
-matches and the loop always does the work. It is left as written; the file is
+matches and the loop always does the work. It is left as written. The file is
 a sketch, and the comparison costs nothing at one pass per second.

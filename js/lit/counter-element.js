@@ -3,7 +3,7 @@
 // Description:
 // Counter element with reactive properties, static styles, and a custom
 // event.
-// Part of the Lit sample project; see index.html and
+// This file is part of the Lit sample project. See index.html and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

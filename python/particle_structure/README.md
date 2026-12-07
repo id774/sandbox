@@ -47,8 +47,8 @@ All checks passed.
 
 With assertions enabled, a successful run exits with status 0. A failed check
 or unhandled exception exits nonzero. Output from completed earlier checks may
-already have been printed. A missing NumPy installation prevents execution;
-there is no alternative implementation. Importing the module does not run the
+already have been printed. A missing NumPy installation prevents execution.
+There is no alternative implementation. Importing the module does not run the
 experiments or print their results.
 
 ## Measurements
@@ -107,8 +107,8 @@ The embedded checks compare floating-point results with
 `numpy.testing.assert_allclose` using `rtol=0.0`, `atol=1e-12`,
 `equal_nan=False`, and `strict=True`. Sets and integer counts are compared
 exactly. The checks also compare the original position and velocity arrays
-with their saved copies. A distance equal to 2.0 produces no proximity edge;
-forces at distances 2.0 and 3.0 are zero. Coincident particles raise
+with their saved copies. A distance equal to 2.0 produces no proximity edge.
+Forces at distances 2.0 and 3.0 are zero. Coincident particles raise
 `ValueError` because the unit direction is undefined. The centroid function
 raises `ValueError` for unequal array shapes or a nonpositive interval.
 
@@ -123,7 +123,7 @@ of nonreciprocity.
 
 The graph records binary proximity, not continuous distance or shape changes.
 An edge added and removed between observations is invisible to an endpoint
-comparison. The amplitude also depends on the number of candidate edges; use
+comparison. The amplitude also depends on the number of candidate edges. Use
 comparable particle-set sizes or separately report the fraction of changed
 candidate edges when comparing different sizes. This program uses ordinary
 Euclidean coordinates without periodic boundaries. It examines all particle

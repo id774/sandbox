@@ -17,7 +17,7 @@
 # Requirements:
 #   - Python 3 interpreter
 #   - NumPy 2.2.6
-#   - Assertions enabled; do not run with -O or PYTHONOPTIMIZE.
+#   - Keep assertions enabled. Do not run with -O or PYTHONOPTIMIZE.
 #
 # Verified Environment:
 #   Tested with Python 3.12.3.

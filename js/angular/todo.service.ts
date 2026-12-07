@@ -3,7 +3,7 @@
 // Description:
 // Service provided in root that keeps the todo list in a private writable
 // signal and exposes readonly signals.
-// Part of the Angular sample project; see main.ts and
+// This file is part of the Angular sample project. See main.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -24,7 +24,7 @@ export interface Todo {
 @Injectable({ providedIn: 'root' })
 export class TodoService {
   #nextId = 1;
-  // The writable signal stays private; callers only get the readonly view, so
+  // The writable signal stays private. Callers only get the readonly view, so
   // state can change only through the methods below.
   readonly #todos = signal<Todo[]>([]);
 

@@ -124,15 +124,15 @@ not the actual minimum rank.
 For `B(t) = [[cos(t), 0], [sin(t), 0]]`, the best rank-one squared error is
 always zero. Projecting onto the initial column space instead gives squared
 errors `0`, `0.5`, and `1` at `0`, `pi/4`, and `pi/2`. These fixed sampled
-results do not establish a universal time-uniform guarantee by themselves;
-that guarantee depends on the analytical assumptions and inequalities.
+results do not establish a universal time-uniform guarantee by themselves.
+That guarantee depends on the analytical assumptions and inequalities.
 
 ## Limitations
 
 The uniform spectral bound is established analytically for this fixed matrix
 family. Running SVD at five times does not prove a bound at every time for a
 general matrix-valued process. At each sample time, the approximation is
-recomputed using that time's singular vectors; fixing the initial basis or
+recomputed using that time's singular vectors. Fixing the initial basis or
 updating only an approximate state requires a separate error analysis.
 The experiment does not demonstrate reduced computation time for evolving a
 low-rank representation, nor relative-error or operator-norm guarantees.

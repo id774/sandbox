@@ -47,7 +47,7 @@ const auth = new Elysia({ name: 'auth' })
     return { user: { name: 'admin' } };
   })
   // Marking it global lets the derive apply to routes registered by whoever
-  // uses this plugin; by default a hook stays in the instance that declared it.
+  // uses this plugin. By default a hook stays in the instance that declared it.
   .as('scoped');
 
 const app = new Elysia()

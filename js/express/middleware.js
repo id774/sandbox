@@ -2,7 +2,7 @@
 //
 // Description:
 // The middleware pipeline: every app.use() is a link in a chain walked in
-// registration order; a handler either ends the request or calls next().
+// registration order. A handler either ends the request or calls next().
 // Shows global and scoped middleware, a router, and an error handler. The
 // registration order is part of the behavior.
 //

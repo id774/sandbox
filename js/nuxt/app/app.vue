@@ -5,7 +5,7 @@
 // Root component of a small Nuxt application. It sets the title template and
 // renders the navigation and NuxtPage as the router outlet. The pages, the
 // composable, the server API route, and nuxt.config.ts are the supporting
-// sources; see README.md in this directory.
+// sources. See README.md in this directory.
 //
 // Author: id774 (More info: https://id774.net)
 // Source Code: https://github.com/id774/sandbox
@@ -43,7 +43,7 @@ useHead({
       <NuxtLink to="/users/1">user 1</NuxtLink>
     </nav>
 
-    <!-- The router outlet; without it no page renders -->
+    <!-- The router outlet is required for pages to render -->
     <NuxtPage />
   </div>
 </template>

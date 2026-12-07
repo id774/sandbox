@@ -3,7 +3,7 @@
 # Description:
 #   Two deterministic implementations of the same account value and fee
 #   model, and the result structures they share. This is a supporting file
-#   of the model equivalence sample; test_model.py is the entry point.
+#   of the model equivalence sample. The test_model.py file is the entry point.
 #
 # Author: id774 (More info: https://id774.net)
 # Source Code: https://github.com/id774/sandbox

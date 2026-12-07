@@ -91,7 +91,7 @@ def rates(original: list[Record], selected: list[Record]) -> tuple[float, float,
 def main() -> None:
     total = length(HISTORY)
     required = [record for record in HISTORY if record.required]
-    print(f"original={total} chars; required_min={length(required)} chars")
+    print(f"original={total} chars, required_min={length(required)} chars")
     print("budget  method    used  reduction  required  exact")
     for percentage in (100, 70, 50, 25):
         capacity = total * percentage // 100

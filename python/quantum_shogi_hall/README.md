@@ -39,7 +39,7 @@ would disable the `assert` statements used by the examples.
 
 ## Checks
 
-- Three domains `{飛, 香}` exhaust one rook and two lance slots; the other
+- Three domains `{飛, 香}` exhaust one rook and two lance slots. The other
   17 domains lose those two kinds.
 - Fixing one of those three domains to `{飛}` reduces the other two to `{香}`.
 - Four domains `{飛, 香}` exceed the three available slots and raise

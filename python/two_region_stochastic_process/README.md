@@ -5,8 +5,8 @@
 This experiment simulates two coupled linear stochastic processes with the
 Euler-Maruyama method. It compares integrated autocorrelation times and
 inter-region correlation estimated from finite observations against continuous-
-and discrete-time analytical references. The two parameter sets are hypothetical;
-the generated time series are not measured neural data.
+and discrete-time analytical references. The two parameter sets are hypothetical.
+The generated time series are not measured neural data.
 
 ## Requirements
 
@@ -35,7 +35,7 @@ python3.12 -m venv .venv
 The `.venv` directory is ignored by the repository. The script accepts no
 command-line options or input files, uses no credentials or network requests,
 and does not write data files. It prints results to standard output and exits
-with status 0 on success; an uncaught error exits nonzero.
+with status 0 on success. An uncaught error exits nonzero.
 
 ## Experiment and Output
 
@@ -59,7 +59,7 @@ mean estimated correlation, and its mean absolute error against `SE`.
 step size. `SE` is the stationary correlation of the Euler-discretized process.
 The deviations of finite-sample estimates from these discrete references include
 sampling variation and estimation effects. Exact displayed sample results can
-depend on the Python and NumPy versions; values measured in one environment must
+depend on the Python and NumPy versions. Values measured in one environment must
 not be represented as measured in another.
 
 ## Scope

@@ -38,7 +38,7 @@ export const TodoApp = component$(() => {
   );
 
   // $() turns a closure into a lazy-loadable chunk that other handlers can
-  // reference; only what it captures gets serialised.
+  // reference. Only what it captures gets serialised.
   const add = $(() => {
     const text = state.draft.trim();
     if (!text) return;

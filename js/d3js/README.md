@@ -3,8 +3,8 @@
 D3 is not a chart library. It is a library for binding data to DOM elements and
 computing the attributes those elements need — positions, widths, colours,
 paths — leaving the drawing to SVG, HTML, and CSS. There is no `barChart()`
-function; a bar chart is a `rect` per datum whose `height` you supply. The cost
-is that every chart is written out; the benefit is that anything expressible in
+function. A bar chart is a `rect` per datum whose `height` you supply. The cost
+is that every chart is written out. The benefit is that anything expressible in
 SVG is reachable, which is why D3 remains the basis of most custom data
 visualisation on the web.
 
@@ -52,7 +52,7 @@ since the fetch is subject to the same-origin policy.
 
 The library itself is not committed, as the repository policy asks. Most files
 expect D3 at the site root — `<script src="/d3/d3.min.js">` — so the served
-tree needs `d3.min.js` at that path; `chord-diagram` instead loads D3 3.x from
+tree needs `d3.min.js` at that path. `chord-diagram` instead loads D3 3.x from
 `d3js.org` over plain HTTP. The two NVD3 samples additionally expect NVD3
 beside them: `line-plus-bar-chart` wants `/nvd3/nv.d3.min.js`, and
 `stacked-area-chart` references NVD3's own `lib/` and `src/models/` sources by

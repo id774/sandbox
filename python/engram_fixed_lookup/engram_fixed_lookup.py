@@ -16,7 +16,7 @@
 # Requirements:
 #   - Python 3 interpreter
 #   - NumPy 2.2.6
-#   - Do not run with -O; the sample uses assertions.
+#   - Do not run with -O. The sample uses assertions.
 #
 # Verified Environment:
 #   Tested with Python 3.12.3.

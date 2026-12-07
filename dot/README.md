@@ -39,6 +39,6 @@ brew install graphviz
 
 ## Layout
 
-- `choose.dot`: the one standalone Graphviz source file in this directory;
-  its header comment records the install and render commands it is meant to
+- `choose.dot`: the one standalone Graphviz source file in this directory.
+  Its header comment records the install and render commands it is meant to
   be used with.

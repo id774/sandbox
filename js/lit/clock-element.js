@@ -3,7 +3,7 @@
 // Description:
 // Clock element whose ticking behaviour lives in a reactive controller with
 // its own hooks into the host element's lifecycle.
-// Part of the Lit sample project; see index.html and
+// This file is part of the Lit sample project. See index.html and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

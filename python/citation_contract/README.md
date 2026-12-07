@@ -50,7 +50,7 @@ The decision rules are:
 - `REVIEW`: a required review is absent or its fingerprint does not match
   the current claim/source content, unless rejection takes precedence
 - `REJECT`: an input contract violation, missing citation source, duplicate
-  ID, or matching `unsupported` review; rejection takes precedence over review
+  ID, or matching `unsupported` review. Rejection takes precedence over review
 
 ## Test
 
@@ -69,10 +69,10 @@ must pass.
 ## Scope and Limits
 
 `reviews.json` is assumed to be supplied by a trusted, independent review
-process. A fingerprint checks the identity of reviewed content; it does not
+process. A fingerprint checks the identity of reviewed content. It does not
 authenticate reviewers, prove review independence, validate source truth, or
 establish an answer's overall logical correctness. This experiment does not
 retrieve sources, evaluate semantic support automatically, or handle multiple
 citations per claim. It reads only the three paths supplied as arguments and
-writes the JSON decision to standard output; it does not modify input files
+writes the JSON decision to standard output. It does not modify input files
 or contact external services.

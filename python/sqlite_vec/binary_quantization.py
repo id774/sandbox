@@ -41,9 +41,9 @@ import sqlite_vec
 DIMENSION = 8
 COARSE_K = 3
 
-# Each vector has DIMENSION elements; a bit vector needs a multiple of 8.
+# Each vector has DIMENSION elements. A bit vector needs a multiple of 8.
 # Rows 1 and 2 share the query's signs, so the bit vectors cannot tell them
-# apart; the float32 rerank puts row 2, the nearer one, first.
+# apart. The float32 rerank puts row 2, the nearer one, first.
 VECTORS = {
     1: [0.3, 0.2, 0.9, 0.1, -0.9, -0.1, -0.2, -0.3],
     2: [0.8, 0.9, 0.6, 0.7, -0.4, -0.7, -0.6, -0.9],

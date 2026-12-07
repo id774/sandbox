@@ -36,11 +36,11 @@ result, the box change, and the next due day.
 
 The program checks with `node:assert` that:
 
-- a correct review advances one box;
-- box 5 does not advance beyond 5;
-- an incorrect review resets the card to box 1;
-- the next due day is calculated from the resulting box;
-- the due selection includes cards whose due day equals the current day;
+- A correct review advances one box.
+- Box 5 does not advance beyond 5.
+- An incorrect review resets the card to box 1.
+- The next due day is calculated from the resulting box.
+- The due selection includes cards whose due day equals the current day.
 - the due selection excludes cards whose due day is later than the current day.
 
 A failed check ends the program with a non-zero exit status.

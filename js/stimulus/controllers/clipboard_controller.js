@@ -3,7 +3,7 @@
 // Description:
 // Controller that copies text to the clipboard, with typed values and
 // feature detection in connect().
-// Part of the Stimulus sample project; see index.html and
+// This file is part of the Stimulus sample project. See index.html and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)
@@ -39,7 +39,7 @@ export default class extends Controller {
   }
 
   disconnect() {
-    // Anything started in connect() is undone here; controllers come and go
+    // Anything started in connect() is undone here. Controllers come and go
     // with their elements.
   }
 }

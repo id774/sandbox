@@ -77,12 +77,12 @@ def extracted_feature(message):
 
 def fit(train):
     counts = Counter((extracted_feature(row.message), row.label) for row in train)
-    # Break ties in favor of label 0; evaluate only on held-out records.
+    # Break ties in favor of label 0. Evaluate only on held-out records.
     return {z: int(counts[z, 1] > counts[z, 0]) for z in (0, 1)}
 
 
 def evaluate(test, rule):
-    confusion = [[0, 0], [0, 0]]  # Rows: true labels; columns: predicted labels
+    confusion = [[0, 0], [0, 0]]  # Rows are true labels, columns are predicted labels
     for row in test:
         pred = rule[extracted_feature(row.message)]
         confusion[row.label][pred] += 1

@@ -1,7 +1,7 @@
 // nodejs_sample.js: Fixed greeting over HTTP that does not parse
 //
 // Description:
-// Serve a fixed greeting over HTTP; the listen call does not parse.
+// Serve a fixed greeting over HTTP. The listen call does not parse.
 //
 // Author: id774 (More info: https://id774.net)
 // Source Code: https://github.com/id774/sandbox

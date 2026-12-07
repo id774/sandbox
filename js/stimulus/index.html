@@ -20,7 +20,7 @@
   Requirements:
   - A current web browser with import map support
   - Stimulus 3, loaded from esm.sh (@hotwired/stimulus@3)
-  - Any static HTTP server; the python3 command above is only one example
+  - Any static HTTP server. The python3 command above is only one example
 
   Notes:
   - Loading Stimulus needs network access to esm.sh.
@@ -79,7 +79,7 @@
       import ListController from "./controllers/list_controller.js";
 
       // In a Rails app this registration is automatic (importmap or the
-      // stimulus-loading helper); here it is spelled out.
+      // stimulus-loading helper). Here it is spelled out.
       const application = Application.start();
       application.register("hello", HelloController);
       application.register("clipboard", ClipboardController);

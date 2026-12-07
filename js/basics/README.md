@@ -3,8 +3,8 @@
 The JavaScript half of the `basics` exercise set: the same four programs every
 language directory in this repository carries, so that one language can be read
 against another. What each exercise does and the exact output it prints are
-stated once in the repository [README](../../README.md#the-basics-directory);
-this file covers only what is specific to JavaScript.
+stated once in the repository [README](../../README.md#the-basics-directory).
+This file covers only what is specific to JavaScript.
 
 Each file is written the way JavaScript would write it rather than as a
 transcription of a common solution, which is the point of having the set in

@@ -15,7 +15,7 @@
 //
 // Requirements:
 // - Node.js runtime
-// - No third-party Node.js package is required; only built-in modules are
+// - No third-party Node.js package is required. Only built-in modules are
 //   used
 // - A current web browser for the page
 //
@@ -47,7 +47,7 @@ const QUOTES = [
 
 const USERS = ['Ada Lovelace', 'Alan Turing', 'Barbara Liskov', 'Grace Hopper', 'Ken Thompson'];
 
-// Anything interpolated into HTML gets escaped; htmx swaps the response in as
+// Anything interpolated into HTML gets escaped, and htmx swaps the response in as
 // markup, so an unescaped value would be an injection point.
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (c) => ({

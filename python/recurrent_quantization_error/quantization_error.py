@@ -17,7 +17,7 @@
 # Requirements:
 #   - Python 3 interpreter
 #   - NumPy 2.3.4
-#   - Do not run with -O; the experiment includes assertion checks.
+#   - Do not run with -O. The experiment includes assertion checks.
 #
 # Verified Environment:
 #   Tested with Python 3.13.18.

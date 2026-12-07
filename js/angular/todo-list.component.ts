@@ -3,7 +3,7 @@
 // Description:
 // Todo list component that obtains TodoService with inject() and renders with
 // the built-in @for, @if, and @empty control flow blocks.
-// Part of the Angular sample project; see main.ts and
+// This file is part of the Angular sample project. See main.ts and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

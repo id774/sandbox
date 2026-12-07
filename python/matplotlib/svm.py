@@ -53,7 +53,7 @@ plt.savefig("image.png")
 # Coefficient of determination R^2
 print(reg.score(x_test, y_test))
 
-# 5-fold cross validation; the default score is r^2, so this is equivalent to the following
+# 5-fold cross validation. The default score is r^2, so this is equivalent to the following
 # cross_validation.cross_val_score(svm.SVR(), x, y, cv=5, scoring="r2")
 scores = cross_validation.cross_val_score(svm.SVR(), x, y, cv=5)
 
@@ -68,7 +68,7 @@ scores = cross_validation.cross_val_score(
 # Mean MSE across the 5 folds with its plus or minus 2 sigma range
 print("MSE: %0.2f (+/- %0.2f)" % (-scores.mean(), scores.std() * 2))
 
-# Search several RBF gamma and penalty C values for the best score; the kernel can be a parameter too
+# Search several RBF gamma and penalty C values for the best score. The kernel can be a parameter too
 tuned_parameters = [{'kernel': ['rbf'], 'gamma': [
     10 ** i for i in range(-4, 0)], 'C': [10 ** i for i in range(1, 4)]}]
 gscv = GridSearchCV(

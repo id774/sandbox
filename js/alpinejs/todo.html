@@ -43,7 +43,7 @@
       </form>
 
       <ul>
-        <!-- x-for lives on a <template>; :key keeps DOM nodes matched to items -->
+        <!-- x-for lives on a <template>, and :key keeps DOM nodes matched to items -->
         <template x-for="todo in todos" :key="todo.id">
           <li :class="todo.done && 'done'">
             <input type="checkbox" x-model="todo.done">

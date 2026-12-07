@@ -3,7 +3,7 @@
 # binomial-distribution.py: Binomial distribution table with a running total
 #
 # Description:
-# Tabulate the binomial distribution and its running total; written for Python
+# Tabulate the binomial distribution and its running total. This sample is written for Python
 # 2.
 #
 # Author: id774 (More info: https://id774.net)

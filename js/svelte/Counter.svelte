@@ -21,7 +21,7 @@
   // - Svelte 5 or later within the 5.x line, with the Vite Svelte template
 
   // Svelte 5 runes. `$props()` destructures what the parent passed, with
-  // defaults; `$state` marks a variable the compiler should track.
+  // defaults. `$state` marks a variable the compiler should track.
   let { step = 1, label = "count" } = $props();
 
   let count = $state(0);

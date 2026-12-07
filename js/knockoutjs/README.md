@@ -2,8 +2,8 @@
 
 Knockout brought MVVM — the pattern then in use in .NET desktop and Silverlight
 applications — to the browser. A view model is a plain object whose fields are
-`ko.observable()` functions; the markup declares its bindings in `data-bind`
-attributes; and `ko.applyBindings(viewModel)` connects the two. From then on,
+`ko.observable()` functions. The markup declares its bindings in `data-bind`
+attributes, and `ko.applyBindings(viewModel)` connects the two. From then on,
 assigning to an observable updates every binding that reads it, in both
 directions for form fields.
 
@@ -16,7 +16,7 @@ and was in fact renamed `ko.computed` in Knockout 2.0. The
 [parent README](../README.md#the-older-generation) places it in that lineage.
 
 Knockout was written by Steve Sanderson and first released in 2010. It is still
-maintained but is rarely chosen for new work; its ideas outlived its API.
+maintained but is rarely chosen for new work. Its ideas outlived its API.
 
 ## Files
 

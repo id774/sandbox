@@ -4,7 +4,7 @@
 // Required root layout of a small App Router application. It renders the html
 // and body elements, sets static metadata, and wraps every page with the
 // navigation. The pages, the route handler, and the server actions under app/
-// are the supporting sources; see README.md in this directory.
+// are the supporting sources. See README.md in this directory.
 //
 // Author: id774 (More info: https://id774.net)
 // Source Code: https://github.com/id774/sandbox
@@ -29,7 +29,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
-// Static metadata; export generateMetadata() instead when it depends on data.
+// Static metadata. Export generateMetadata() instead when it depends on data.
 export const metadata: Metadata = {
   title: 'Next.js sandbox',
   description: 'App Router samples',

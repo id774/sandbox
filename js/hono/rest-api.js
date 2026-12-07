@@ -46,7 +46,7 @@ app.get('/notes/:id', (c) => {
 });
 
 app.post('/notes', async (c) => {
-  // Bodies are untrusted input; parse failures are 400, shape failures 422.
+  // Bodies are untrusted input. Parsing failures return 400 and shape failures return 422.
   // @hono/zod-validator does this declaratively once the shapes grow.
   const body = await c.req.json().catch(() => null);
   if (body === null) return c.json({ error: 'invalid JSON' }, 400);

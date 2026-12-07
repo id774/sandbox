@@ -4,7 +4,7 @@
 
 This experiment reproduces the effect of weakening a lemma from `x = y` to
 `x ≤ y` while retaining the downstream goal `y ≤ z`. The original proof can
-rewrite by equality; the weakened inequality cannot justify that rewrite.
+rewrite by equality. The weakened inequality cannot justify that rewrite.
 A concrete natural-number counterexample refutes the weakened universal
 statement, and a reverse inequality supplies the missing condition for a
 repaired proof.
@@ -55,6 +55,6 @@ result. A nonzero exit status by itself is insufficient.
 not introduce `sorry` or additional axioms. `#check` prints theorem types and
 `#print axioms` prints transitive axiom dependencies where present.
 
-The repaired theorem adds `hYX : y ≤ x`; it can be used only where that
+The repaired theorem adds `hYX : y ≤ x`. It can be used only where that
 additional hypothesis is proved. These files model a dependency of proofs
 over natural numbers, not the classification of finite simple groups.

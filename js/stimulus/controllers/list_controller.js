@@ -3,7 +3,7 @@
 // Description:
 // Controller that filters a target array through a value change callback and
 // reports the result with a custom event.
-// Part of the Stimulus sample project; see index.html and
+// This file is part of the Stimulus sample project. See index.html and
 // README.md in this directory for setup and requirements.
 //
 // Author: id774 (More info: https://id774.net)

@@ -50,8 +50,8 @@ The attribute has equal prior probabilities and entropy 1 bit in every case.
 | 1 | 1 | 0 | 1 | 2 | 2 | 0 |
 | 1 | 1 | 1 | 1 | 2 | 0 | 4 |
 
-C01 is independent; C02 reveals the attribute through the first observation
-only; C03 reveals it through the joint observation only; C04 contains the
+C01 is independent. C02 reveals the attribute through the first observation
+only. C03 reveals it through the joint observation only. C04 contains the
 same attribute information in both observations.
 
 The program sums over omitted axes to obtain marginal distributions and
@@ -120,7 +120,7 @@ population distribution, identify a real person, implement a covert
 communication mechanism, or establish privacy guarantees for a deployed
 system. For a real audit, observations must be associated with the same
 subject and recipients who can combine them. The model here corresponds to
-constant prior knowledge; varying recipient knowledge requires a larger
+constant prior knowledge. Varying recipient knowledge requires a larger
 state space. Authorization to disclose information is distinct from actual
 receipt. Finite-sample estimation error and unobserved features remain
 outside the calculation.

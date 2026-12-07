@@ -4,7 +4,7 @@
   // Description:
   // Home page component that renders the data returned by the load function in
   // +page.js.
-  // Part of the SvelteKit sample project; see src/routes/+layout.svelte and
+  // Part of the SvelteKit sample project. See src/routes/+layout.svelte and
   // README.md in this directory for setup and requirements.
   //
   // Author: id774 (More info: https://id774.net)

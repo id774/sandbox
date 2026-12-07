@@ -96,7 +96,7 @@ const roleStatus = toStatus(response.role.choice);
 const locationStatus = toStatus(response.location.choice);
 const evidence = toEvidenceId(response.evidence.choice);
 
-// potential_match marks a candidate for human review; it is not a hiring decision.
+// potential_match marks a candidate for human review. It is not a hiring decision.
 const potentialMatch = roleStatus === "met" && locationStatus === "met" && evidence !== "none";
 
 console.log(`potential match: ${potentialMatch}`);

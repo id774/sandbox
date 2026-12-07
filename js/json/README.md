@@ -33,14 +33,14 @@ several. `-r` is what strips the quotes `@csv` would otherwise be wrapped in.
     # or: bash jq_example.sh
 
 `jq` must be installed and on `PATH` (`apt install jq`, `brew install jq`).
-Verified against jq 1.7; the output is six lines — one, then one, then four.
+The example was verified against jq 1.7. The output is six lines — one, then one, then four.
 
 ## Notes
 
 The script carries `#!/bin/bash` and lives here rather than under `sh`, because
 the repository groups by the subject being tried rather than by the interpreter
 that happens to run the example. For JSON handling inside JavaScript itself,
-`JSON.parse` and `JSON.stringify` need no sample; the server directories such
+`JSON.parse` and `JSON.stringify` need no sample. The server directories such
 as [`fastify`](../fastify/) show what production code does around them —
 validating the parse result before trusting it, and controlling what is
 serialised back out.

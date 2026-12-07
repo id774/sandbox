@@ -55,5 +55,5 @@ only to demonstrate rejection of an ownership-check omission.
 An `ACCEPT` result covers only the four checks defined here. It does not prove
 that arbitrary APIs are secure, that a test suite cannot be altered, or that
 an AI agent actually performed a particular repair. Dependency installation
-may contact the public npm registry; test execution does not contact any
+may contact the public npm registry. Test execution does not contact any
 external service or alter application data.

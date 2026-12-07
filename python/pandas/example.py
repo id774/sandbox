@@ -32,7 +32,7 @@ print(frame2.describe())
 # Read data in
 data = pd.read_csv('stock_px.csv')
 print(data)
-xlsx_file = pd.ExcelFile('stock_px.xlsx')  # openpyxl must be installed; xls also works
+xlsx_file = pd.ExcelFile('stock_px.xlsx')  # openpyxl must be installed, and xls also works
 xlsx_file.sheet_names
 data = xlsx_file.parse('stock_px')
 print(data)
@@ -75,7 +75,7 @@ data4.groupby(['cut', 'clarity']).mean()['price']  # accessing the result
 data5 = DataFrame(data[:6], columns=['carat', 'price', 'depth'])
 f = lambda x: x.max() - x.min()
 data5.apply(f)
-data5.apply(f, axis=1)  # along rows; the default is along columns
+data5.apply(f, axis=1)  # along rows. The default is along columns
 f2 = lambda x: '%.2f' % x  # format numbers to two decimal places
 data5.applymap(f2)  # apply to every element of the data frame
 

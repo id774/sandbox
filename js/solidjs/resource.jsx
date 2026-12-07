@@ -39,7 +39,7 @@ async function fetchUser(id) {
 export default function UserCard() {
   const [userId, setUserId] = createSignal(1);
 
-  // First argument is the source signal; when it changes the fetcher re-runs
+  // The first argument is the source signal. When it changes, the fetcher re-runs
   // with the new value. Returning undefined from the source pauses it.
   const [user, { refetch }] = createResource(userId, fetchUser);
 

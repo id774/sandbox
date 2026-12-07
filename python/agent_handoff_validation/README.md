@@ -42,8 +42,8 @@ There is no separate command-line entry point and no production API.
 `within_return_window(message, expected_order_id, requested_at)` accepts a
 JSON string, a supplied expected order ID, and a Python `date` for the request.
 The decoded JSON must be an object with `order_id`, `delivery_status`, and
-`delivered_at`. `order_id` must be a nonblank string equal to the expected ID;
-`delivery_status` must equal `delivered`; and `delivered_at` must be a real
+`delivered_at`. `order_id` must be a nonblank string equal to the expected ID.
+`delivery_status` must equal `delivered` and `delivered_at` must be a real
 calendar date written as `YYYY-MM-DD`.
 
 Missing fields, invalid JSON or values, mismatched order IDs, and a delivery

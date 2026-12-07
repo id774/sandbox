@@ -28,7 +28,7 @@ connection.
 Neither file runs as it stands.
 
 - `socketio_echoserver.js` calls `socketio.listen(server)` without defining
-  `server`; it assumes an HTTP server created elsewhere in the page's original
+  `server`. It assumes an HTTP server created elsewhere in the page's original
   context.
 - `socketio_connect.js` expects jQuery and the client library on the page, and
   neither is committed, as the repository policy asks.

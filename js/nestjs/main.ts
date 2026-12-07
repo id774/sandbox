@@ -3,7 +3,7 @@
 // Description:
 // Bootstraps the Nest application from AppModule, installs a global
 // ValidationPipe that validates DTO request bodies, and enables shutdown
-// hooks. The cats feature module under cats/ provides the /cats routes; see
+// hooks. The cats feature module under cats/ provides the /cats routes. See
 // README.md in this directory.
 //
 // Author: id774 (More info: https://id774.net)
