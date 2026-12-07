@@ -16,9 +16,9 @@ JavaScript is dynamically typed, so variable types are determined at run time ra
 
 ## Implementation and ecosystem
 
-Because ECMAScript itself has no notion of input or output, everything JavaScript code can do beyond pure computation, such as reading a document's structure, responding to a mouse click, or opening a network connection, is provided by the host environment in which it runs rather than by the language. In a web browser, that host environment supplies APIs for the Document Object Model, timers, and network requests, among others; Node.js, a cross-platform runtime built to run JavaScript outside the browser, instead supplies APIs for the filesystem, operating-system processes, and networking, allowing the language to be used for command-line tools, servers, and general-purpose scripting. This separation of the standardized language core from environment-supplied APIs is also what allows the same JavaScript language to run in browsers, servers, and other embedded contexts with a mostly consistent core syntax.
+Because ECMAScript itself has no notion of input or output, everything JavaScript code can do beyond pure computation, such as reading a document's structure, responding to a mouse click, or opening a network connection, is provided by the host environment in which it runs rather than by the language. In a web browser, that host environment supplies APIs for the Document Object Model, timers, and network requests, among others. Node.js, a cross-platform runtime built to run JavaScript outside the browser, instead supplies APIs for the filesystem, operating-system processes, and networking, allowing the language to be used for command-line tools, servers, and general-purpose scripting. This separation of the standardized language core from environment-supplied APIs is also what allows the same JavaScript language to run in browsers, servers, and other embedded contexts with a mostly consistent core syntax.
 
-Much of JavaScript's asynchronous behavior follows from this host-and-language split. JavaScript programs run on a single thread, and both browsers and Node.js process work through an event loop that takes messages off a queue one at a time; operations such as timers, network requests, and user-interface events are handled by the host environment and only re-enter the JavaScript thread as queued callbacks once they complete. This event-driven model lets a single-threaded language perform non-blocking I/O and respond to many pending operations without needing multiple threads of execution.
+Much of JavaScript's asynchronous behavior follows from this host-and-language split. JavaScript programs run on a single thread, and both browsers and Node.js process work through an event loop that takes messages off a queue one at a time. Operations such as timers, network requests, and user-interface events are handled by the host environment and only re-enter the JavaScript thread as queued callbacks once they complete. This event-driven model lets a single-threaded language perform non-blocking I/O and respond to many pending operations without needing multiple threads of execution.
 
 ## Uses and influence
 
@@ -90,12 +90,12 @@ to see what each framework does differently.
 | [`vue`](vue/) | Composition API, single file components, composables |
 | [`svelte`](svelte/) | Svelte 5 runes (`$state`, `$derived`, `$effect`) |
 | [`angular`](angular/) | Standalone components, signals, `inject()` |
-| [`solidjs`](solidjs/) | Signals with no virtual DOM; components run once |
-| [`preact`](preact/) | React's API in ~3 kB, plus signals; no build step needed |
+| [`solidjs`](solidjs/) | Signals with no virtual DOM and components that run once |
+| [`preact`](preact/) | React's API in ~3 kB, plus signals, with no build step needed |
 | [`lit`](lit/) | Custom elements, shadow DOM, reactive controllers |
 | [`qwik`](qwik/) | Resumability: no JavaScript runs until it is needed |
 | [`alpinejs`](alpinejs/) | Behaviour declared in HTML attributes, jQuery's old niche |
-| [`htmx`](htmx/) | The server returns HTML fragments; the client keeps no state |
+| [`htmx`](htmx/) | The server returns HTML fragments. The client keeps no state |
 | [`stimulus`](stimulus/) | Hotwire: controllers attached to server-rendered markup |
 | [`nextjs`](nextjs/) | React App Router: server components, actions, route handlers |
 | [`nuxt`](nuxt/) | Vue meta-framework: file routes, auto-imports, Nitro endpoints |
@@ -141,13 +141,13 @@ flowchart TB
 ```
 
 - **View layer.** A library that turns state into DOM. On its own it has no
-  router, no server, and no build configuration; `npm create vite` supplies
+  router, no server, and no build configuration. `npm create vite` supplies
   those. Everything in `react`, `vue`, `svelte`, `angular`, `solidjs`,
   `preact`, and `lit` is this layer, and their samples are deliberately the
   same counter and todo list so the differences are visible.
 - **Enhancement layer.** The page arrives as HTML from a server, and the
   library adds behaviour to markup it did not create. `alpinejs` and
-  `stimulus` keep small amounts of state in the browser; `htmx` keeps none and
+  `stimulus` keep small amounts of state in the browser. `htmx` keeps none and
   asks the server for the next fragment of HTML.
 - **Meta-framework.** A view library plus routing, a rendering mode
   (CSR/SSR/SSG/islands), a build pipeline, and a server runtime, wired together
@@ -163,9 +163,9 @@ flowchart TB
 ## The axes the choice actually turns on
 
 **Library or full framework.** React and Vue decide how a component renders and
-leave routing, data fetching, and forms to you; Angular, Nest, and the
+leave routing, data fetching, and forms to you. Angular, Nest, and the
 meta-frameworks decide those too. The first buys freedom and costs a
-per-project assembly decision that every new team member must learn; the second
+per-project assembly decision that every new team member must learn. The second
 buys a shared vocabulary and costs the ability to deviate from it.
 
 **Where the HTML is produced.** `react/counter.html` produces it in the browser
@@ -192,7 +192,7 @@ their server code may use (no filesystem, no long-lived connections, limited
 CPU time).
 
 **Convention or configuration.** `sveltekit` and `nuxt` derive routes from file
-names; `reactrouter` writes them in `app/routes.ts`; `nestjs` derives nothing
+names. `reactrouter` writes them in `app/routes.ts`. `nestjs` derives nothing
 and declares everything in modules. Conventions remove decisions and make
 unfamiliar codebases legible, at the cost of behaviour that cannot be traced by
 reading the code alone.
@@ -201,7 +201,7 @@ reading the code alone.
 They differ in what happens at fifty screens and five developers: whether
 module boundaries are enforced (`nestjs`, `angular`), whether types cross the
 client/server boundary (`reactrouter`, `elysia`, `nuxt`), and whether upgrades
-are predictable (`angular` and `reactrouter` publish a fixed cadence; `astro`
+are predictable (`angular` and `reactrouter` publish a fixed cadence. `astro`
 and `next` ship majors roughly yearly with codemods).
 
 ## Comparison: basic characteristics
@@ -218,7 +218,7 @@ and `next` ship majors roughly yearly with codemods).
 | `qwik` | Resumable framework | SSR + resumability | Node/edge server | Always | `$` boundaries, `useStore`, `routeLoader$`/`routeAction$` |
 | `alpinejs` | DOM enhancement | Server-rendered HTML | Browser | None | `x-data` components, `Alpine.data`, a global store |
 | `htmx` | HTML-over-the-wire | Server-rendered fragments | Any server | None | Four attribute patterns against a dependency-free Node server |
-| `stimulus` | DOM enhancement | Server-rendered HTML | Browser | None | Targets, actions, values; controllers over existing markup |
+| `stimulus` | DOM enhancement | Server-rendered HTML | Browser | None | Targets, actions, and values with controllers over existing markup |
 | `nextjs` | React meta-framework | SSR/SSG/streaming | Node, edge | Always | Server components, a route handler, server actions |
 | `nuxt` | Vue meta-framework | SSR/SSG, per-route | Node, edge (Nitro) | Always | `useFetch` payload reuse, a Nitro endpoint, `routeRules` |
 | `sveltekit` | Svelte meta-framework | SSR/SSG/SPA, per-route | Node, edge | Always | `load` split across universal and server files, form actions |
@@ -245,14 +245,14 @@ bundling.
 | `solidjs` | None (add `@solidjs/router`) | Signals and stores | None | `createResource` |
 | `preact` | None | Hooks, or signals outside the tree | None | `fetch` in a hook |
 | `lit` | None | Element properties, controllers | None | Whatever the element does |
-| `qwik` | Qwik City file routes | Serialisable signals and stores | `routeLoader$` / `routeAction$` | `$` boundary; closures must serialise |
+| `qwik` | Qwik City file routes | Serialisable signals and stores | `routeLoader$` / `routeAction$` | `$` boundary, with closures that must serialise |
 | `alpinejs` | The server's URLs | `x-data` objects, `Alpine.store` | None (any server) | Page loads and `fetch` |
 | `htmx` | The server's URLs | The server | `server.js`, plain `node:http` | Every interaction is a request |
 | `stimulus` | The server's URLs | Controller instances, `values` | None (Rails, typically) | Page loads and form posts |
 | `nextjs` | `app/` file routes | Server components and `useState` | Route handlers, server actions | `"use client"` marks the boundary |
 | `nuxt` | `app/pages/` file routes | `useState`, composables | `server/api/*`, run by Nitro | Payload serialised into the HTML |
 | `sveltekit` | `src/routes/` file routes | Runes, `load` return values | `+page.server.js`, `+server.js` | File name: `.server.` never ships |
-| `reactrouter` | `app/routes.ts` | Loader data, component state | `loader` / `action` per route | Module exports; types generated per route |
+| `reactrouter` | `app/routes.ts` | Loader data, component state | `loader` / `action` per route | Module exports with types generated per route |
 | `astro` | `src/pages/` file routes | Island-local only | Frontmatter (build time), endpoints | `client:*` directives |
 | `hono` | Explicit `app.get(...)` | — | The whole file | — |
 | `fastify` | Explicit, per plugin scope | — | The whole file | — |
@@ -264,53 +264,53 @@ bundling.
 
 | Directory | Main strength | Main weakness | Best fit | Scale | Learning cost | Ecosystem |
 | --- | --- | --- | --- | --- | --- | --- |
-| `react` | Largest hiring pool and library set | Re-render model must be managed by hand; no answers included | Anything, especially where staffing matters | Small to very large | Low to start, high to master | Largest of any entry here |
-| `vue` | Readable defaults; SFCs keep a feature in one file | Two APIs in circulation (Options and Composition) | Product UIs, admin screens, teams that value consistency | Small to large | Low | Large, mostly first-party |
-| `svelte` | Compiles away; least ceremony per feature | Smaller library set; runes are a recent relearn | Interactive UIs where bundle size matters | Small to medium-large | Low | Modest but coherent |
-| `angular` | Batteries included and enforced structure | Heaviest concepts and tooling; slowest to start | Long-lived enterprise applications, large teams | Medium to very large | High | Large, first-party |
-| `solidjs` | Fine-grained updates without a virtual DOM | Small ecosystem; React habits mislead | Performance-sensitive UIs, dashboards | Small to medium | Medium | Small |
-| `preact` | React's API at a fraction of the size; runs unbuilt | Edge-case React compatibility; smaller community | Widgets, embeds, size-constrained pages | Small to medium | Low if you know React | Rides React's, imperfectly |
-| `lit` | Standard custom elements; framework-neutral output | No routing/state story; shadow DOM styling is its own subject | Design systems, components shared across stacks | Small to medium | Medium | Small but stable |
-| `qwik` | Sends effectively no JavaScript on load | Serialisation constraints; smallest ecosystem here | Content-heavy pages that must be interactive and fast | Small to medium | High | Small |
+| `react` | Largest hiring pool and library set | Re-render model must be managed by hand, with no answers included | Anything, especially where staffing matters | Small to very large | Low to start, high to master | Largest of any entry here |
+| `vue` | Readable defaults. SFCs keep a feature in one file | Two APIs in circulation (Options and Composition) | Product UIs, admin screens, teams that value consistency | Small to large | Low | Large, mostly first-party |
+| `svelte` | Compiles away with the least ceremony per feature | Smaller library set. Runes are a recent relearn | Interactive UIs where bundle size matters | Small to medium-large | Low | Modest but coherent |
+| `angular` | Batteries included and enforced structure | Heaviest concepts and tooling, making it the slowest to start | Long-lived enterprise applications, large teams | Medium to very large | High | Large, first-party |
+| `solidjs` | Fine-grained updates without a virtual DOM | Small ecosystem. React habits mislead | Performance-sensitive UIs, dashboards | Small to medium | Medium | Small |
+| `preact` | React's API at a fraction of the size, and runs without a build step | Edge-case React compatibility and a smaller community | Widgets, embeds, size-constrained pages | Small to medium | Low if you know React | Rides React's, imperfectly |
+| `lit` | Standard custom elements with framework-neutral output | No routing/state story. Shadow DOM styling is its own subject | Design systems, components shared across stacks | Small to medium | Medium | Small but stable |
+| `qwik` | Sends effectively no JavaScript on load | Serialisation constraints and the smallest ecosystem here | Content-heavy pages that must be interactive and fast | Small to medium | High | Small |
 | `alpinejs` | Behaviour next to the markup, no build | Expressions in attributes do not scale or type-check | Sprinkles on server-rendered pages | Small | Very low | Small |
-| `htmx` | Deletes the client state problem entirely | Chatty; rich client interactions get awkward | CRUD screens, admin tools, server-first stacks | Small to medium | Very low | Small, plus your server's |
-| `stimulus` | Survives markup arriving over the wire | Renders nothing; needs a server that emits HTML | Rails and other server-rendered apps | Small to medium | Low | Small, Rails-centred |
+| `htmx` | Deletes the client state problem entirely | Chatty. Rich client interactions get awkward | CRUD screens, admin tools, server-first stacks | Small to medium | Very low | Small, plus your server's |
+| `stimulus` | Survives markup arriving over the wire | Renders nothing and needs a server that emits HTML | Rails and other server-rendered apps | Small to medium | Low | Small, Rails-centred |
 | `nextjs` | The most complete React answer, including caching | Caching model and Vercel-shaped defaults are a real cost | Product apps, marketing sites, commerce | Small to very large | High | Very large |
-| `nuxt` | Conventions plus Nitro's portable server | Auto-imports hide provenance; two directory layouts in the wild | Vue applications of any size | Small to large | Medium | Large |
-| `sveltekit` | Smallest surface of the full-stack four | Ecosystem depth; fewer hosted-platform integrations | Svelte apps needing SSR and forms | Small to medium-large | Medium | Modest |
+| `nuxt` | Conventions plus Nitro's portable server | Auto-imports hide provenance. Two directory layouts in the wild | Vue applications of any size | Small to large | Medium | Large |
+| `sveltekit` | Smallest surface of the full-stack four | Ecosystem depth and fewer hosted-platform integrations | Svelte apps needing SSR and forms | Small to medium-large | Medium | Modest |
 | `reactrouter` | Explicit routes, loaders, and per-route types | Framework mode is a different thing from the router people know | Data-driven React apps, forms, dashboards | Small to large | Medium | Large (React's) |
 | `astro` | Ships zero JavaScript by default | Not built for stateful application shells | Docs, blogs, marketing, content sites | Small to large content sites | Low | Growing, integration-based |
-| `hono` | One codebase across Node, Bun, Deno, Workers | Small standard library; you assemble the rest | Edge APIs, BFFs, Workers, microservices | Small to medium | Low | Growing, adapter-based |
+| `hono` | One codebase across Node, Bun, Deno, Workers | Small standard library. You assemble the rest | Edge APIs, BFFs, Workers, microservices | Small to medium | Low | Growing, adapter-based |
 | `fastify` | Schemas validate input and speed up output | Plugin encapsulation must be learned before it helps | Node JSON APIs where throughput matters | Medium to large | Medium | Large plugin set |
-| `express` | Ubiquity: every answer, tutorial, and middleware | Minimal structure; no types, no validation, no async story before 5 | Small services, prototypes, legacy continuity | Small to medium | Very low | The largest on Node |
-| `nestjs` | Enforced modules and DI; testable by construction | Ceremony and decorator metadata for small services | Large server codebases, many teams | Medium to very large | High | Large, first-party modules |
-| `elysia` | Schemas are the runtime check and the static type | Bun-first; Node path gives up the fast paths | Typed APIs on Bun, internal services | Small to medium | Medium | Small, young |
+| `express` | Ubiquity: every answer, tutorial, and middleware | Minimal structure, no types, no validation, no async story before 5 | Small services, prototypes, legacy continuity | Small to medium | Very low | The largest on Node |
+| `nestjs` | Enforced modules and DI, with testability by construction | Ceremony and decorator metadata for small services | Large server codebases, many teams | Medium to very large | High | Large, first-party modules |
+| `elysia` | Schemas are the runtime check and the static type | Bun-first. Node path gives up the fast paths | Typed APIs on Bun, internal services | Small to medium | Medium | Small, young |
 
 ## Comparison: history and adoption
 
 Dates below are first public releases and the release that produced the current
 shape of each project. Version columns are the `latest` tag on the npm registry
-as read on **2026-08-13**; the samples were written against the same majors.
+as read on **2026-08-13**. The samples were written against the same majors.
 
 | Directory | First release | Steward | Turning point | Version checked |
 | --- | --- | --- | --- | --- |
-| `react` | 2013, Facebook | Meta and the React team | Hooks (16.8, 2019); server components (18–19) | `react@19.2.8` |
+| `react` | 2013, Facebook | Meta and the React team | Hooks (16.8, 2019), followed by server components (18–19) | `react@19.2.8` |
 | `vue` | 2014, Evan You | Independent core team | Vue 3 and the Composition API (2020-09) | `vue@3.5.41` |
 | `svelte` | 2016-11, Rich Harris | Svelte core team (Harris at Vercel) | Runes in Svelte 5 (2024-10) | `svelte@5.56.9` |
-| `angular` | 2016-09 (AngularJS 2010) | Google | Standalone components (v14, default in v19); signals (v16 on) | `@angular/core@22.1.1` |
-| `solidjs` | 2018 (1.0 in 2021-06) | Ryan Carniato and contributors | 1.0; Solid 2.0 is at `next` on npm | `solid-js@1.9.14` |
+| `angular` | 2016-09 (AngularJS 2010) | Google | Standalone components (v14, default in v19), and signals (v16 on) | `@angular/core@22.1.1` |
+| `solidjs` | 2018 (1.0 in 2021-06) | Ryan Carniato and contributors | 1.0. Solid 2.0 is at `next` on npm | `solid-js@1.9.14` |
 | `preact` | 2015-09, Jason Miller | Preact team | 10.x (2019) and signals (2022) | `preact@10.29.8` |
 | `lit` | Polymer 2013 → lit-html and LitElement 2017–2019 | Google | Rebrand to Lit 2 (2021-09), Lit 3 (2023-10) | `lit@3.3.3` |
-| `qwik` | 2021, Builder.io (Miško Hevery) | QwikDev organisation | 1.0 (2023-05); 2.0 in beta as `@qwik.dev/core` | `@builder.io/qwik@1.20.0` |
+| `qwik` | 2021, Builder.io (Miško Hevery) | QwikDev organisation | 1.0 (2023-05), with 2.0 in beta as `@qwik.dev/core` | `@builder.io/qwik@1.20.0` |
 | `alpinejs` | 2019-12, Caleb Porzio | Author and contributors | Alpine 3 (2021-06) | `alpinejs@3.16.1` |
 | `htmx` | 2020 (from intercooler.js) | Carson Gross, Big Sky Software | htmx 2 dropped the jQuery-era baggage (2024-06) | `htmx.org@2.0.10` |
-| `stimulus` | 2018, Basecamp | 37signals (Hotwire) | Folded into Hotwire (2020); 3.0 (2021-09) | `@hotwired/stimulus@3.2.2` |
-| `nextjs` | 2016-10, Vercel | Vercel | App Router (13, 2022-10); Next 16 (2025-10) | `next@16.3.0` |
-| `nuxt` | 2016-10, Chopin brothers | Nuxt core team; NuxtLabs joined Vercel 2025-07 | Nuxt 3 on Vite and Nitro (2022-11); Nuxt 4 (2025-07) | `nuxt@4.5.2` |
-| `sveltekit` | 2020 preview, 1.0 in 2022-12 | Svelte core team | 2.0 (2023-12); Svelte 5 support | `@sveltejs/kit@2.70.2` |
-| `reactrouter` | 2014-02 | Remix team at Shopify | Remix merged into React Router 7 (2024-11); v8 (2026-06) | `react-router@8.3.0` |
-| `astro` | 2021 (1.0 in 2022-08) | The Astro Technology Company | Content collections; Astro 7 (2026-06) | `astro@7.2.1` |
-| `hono` | 2021-12, Yusuke Wada | Author (at Cloudflare) and contributors | v4 (2024-02); RPC and adapters | `hono@4.13.2` |
+| `stimulus` | 2018, Basecamp | 37signals (Hotwire) | Folded into Hotwire (2020), with 3.0 (2021-09) | `@hotwired/stimulus@3.2.2` |
+| `nextjs` | 2016-10, Vercel | Vercel | App Router (13, 2022-10), followed by Next 16 (2025-10) | `next@16.3.0` |
+| `nuxt` | 2016-10, Chopin brothers | Nuxt core team. NuxtLabs joined Vercel 2025-07 | Nuxt 3 on Vite and Nitro (2022-11), followed by Nuxt 4 (2025-07) | `nuxt@4.5.2` |
+| `sveltekit` | 2020 preview, 1.0 in 2022-12 | Svelte core team | 2.0 (2023-12), with Svelte 5 support | `@sveltejs/kit@2.70.2` |
+| `reactrouter` | 2014-02 | Remix team at Shopify | Remix merged into React Router 7 (2024-11), followed by v8 (2026-06) | `react-router@8.3.0` |
+| `astro` | 2021 (1.0 in 2022-08) | The Astro Technology Company | Content collections and Astro 7 (2026-06) | `astro@7.2.1` |
+| `hono` | 2021-12, Yusuke Wada | Author (at Cloudflare) and contributors | v4 (2024-02) with RPC and adapters | `hono@4.13.2` |
 | `fastify` | 2016 (1.0 in 2018-03) | OpenJS Foundation project | Graduated from OpenJS incubation with v3 (2020) | `fastify@5.12.0` |
 | `express` | 2010-12, TJ Holowaychuk | OpenJS Foundation, technical committee | Express 5 after a decade (npm 2024-09) | `express@5.2.1` |
 | `nestjs` | 2017-05, Kamil Myśliwiec | Author and core team | Fastify adapter, v8–v11 monorepo tooling | `@nestjs/core@11.1.29` |
@@ -370,7 +370,7 @@ was how to get it out.
   was later renamed `ko.computed`.
 
 The lineage is direct. Knockout's observables and computed values are the
-ancestor of the signals in `solidjs`, `svelte`, `angular`, and `preact`;
+ancestor of the signals in `solidjs`, `svelte`, `angular`, and `preact`.
 Backbone's separation of state from view, and its router, are the ancestors of
 what the meta-frameworks now provide as conventions. Neither directory is a
 recommendation, and neither has been updated to run against current library
@@ -386,7 +386,7 @@ versions.
   their documented `curl` commands produce the responses the READMEs describe.
 - The samples that need a scaffold (`angular`, `nextjs`, `nuxt`, `sveltekit`,
   `reactrouter`, `astro`, `qwik`, `nestjs`, and the `.jsx`/`.vue`/`.svelte`
-  files) were not run here; their READMEs give the scaffolding command they
+  files) were not run here. Their READMEs give the scaffolding command they
   were written for.
 
 ## Notes

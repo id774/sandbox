@@ -83,7 +83,7 @@ Each source file records the Lean version used for that sample's validation.
 - `universal.lean`: proves `n + 0 = n` for every `Nat` and prints its axiom
   dependencies.
 - `invalid.lean`: intentionally attempts to prove the false statement
-  `n + 1 = n` with `rfl`; Lean is expected to reject it.
+  `n + 1 = n` with `rfl`. Lean is expected to reject it.
 - `sorry_example.lean`: intentionally uses `sorry` to admit the same false
   statement and prints the resulting `sorryAx` dependency.
 - [`lemma_dependency/`](lemma_dependency/README.md): compares equality-based proof reuse, the intentional failure after weakening a lemma to an inequality, a counterexample, and a repaired proof.

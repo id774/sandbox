@@ -6,7 +6,7 @@ Go is a statically typed, compiled programming language developed at Google. It 
 
 ## History
 
-Go's design began in September 2007 at Google, led by Robert Griesemer, Rob Pike, and Ken Thompson. Pike and Thompson had spent years at Bell Labs working on Unix and later Plan 9, while Griesemer brought experience from work on virtual machines and runtimes; together they set out to address frustrations they and other engineers at Google had with the languages they were using at the time, including slow compilation, growing language complexity, and the difficulty of keeping very large, multi-author codebases understandable. The language was publicly announced and released as an open-source project in November 2009.
+Go's design began in September 2007 at Google, led by Robert Griesemer, Rob Pike, and Ken Thompson. Pike and Thompson had spent years at Bell Labs working on Unix and later Plan 9, while Griesemer brought experience from work on virtual machines and runtimes. Together they set out to address frustrations they and other engineers at Google had with the languages they were using at the time, including slow compilation, growing language complexity, and the difficulty of keeping very large, multi-author codebases understandable. The language was publicly announced and released as an open-source project in November 2009.
 
 ## Language design and characteristics
 

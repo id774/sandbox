@@ -14,7 +14,7 @@ C# is statically typed, so the type of every variable and expression is fixed an
 
 ## Implementation and ecosystem
 
-C# was originally tied to the Windows-only .NET Framework, but its ecosystem has since become cross-platform. Microsoft open-sourced the Roslyn compiler platform used to build and analyze C# code, and introduced .NET Core as an open-source, cross-platform runtime and framework capable of running C# programs on Windows, Linux, and macOS; this cross-platform work was later unified under the plain ".NET" branding beginning with .NET 5. Development tooling for C# spans Microsoft's own Visual Studio as well as the cross-platform, open-source Visual Studio Code editor.
+C# was originally tied to the Windows-only .NET Framework, but its ecosystem has since become cross-platform. Microsoft open-sourced the Roslyn compiler platform used to build and analyze C# code, and introduced .NET Core as an open-source, cross-platform runtime and framework capable of running C# programs on Windows, Linux, and macOS. This cross-platform work was later unified under the plain ".NET" branding beginning with .NET 5. Development tooling for C# spans Microsoft's own Visual Studio as well as the cross-platform, open-source Visual Studio Code editor.
 
 ## Uses and influence
 
