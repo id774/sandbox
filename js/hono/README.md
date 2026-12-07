@@ -14,7 +14,7 @@ a `Response` — `app.fetch` — which is exactly the interface Cloudflare Worke
 Deno, and Bun expect.
 
 The consequence is portability without a compatibility layer. The three sample
-files here run under Node through `@hono/node-server`; on Bun or Deno the same
+files here run under Node through `@hono/node-server`. On Bun or Deno the same
 files work with `export default app` instead, and on Workers the same again.
 Nothing else in this directory has that property.
 
@@ -29,7 +29,7 @@ makes it the closest thing here to "Express for the standards era".
   There is no dependency tree to speak of, no build step, and no framework
   boot cost — which matters on platforms billed per invocation.
 - **What it is not good at.** Deciding structure. Like Express, it gives a
-  router and gets out of the way; validation, dependency wiring, and layering
+  router and gets out of the way. Validation, dependency wiring, and layering
   are the developer's problem.
 - **Runtime behaviour.** Routing is the part the project optimises hardest —
   several router implementations exist and Hono picks between them — and the
@@ -37,7 +37,7 @@ makes it the closest thing here to "Express for the standards era".
   next()` runs on the way in, everything after on the way out, so a middleware
   can inspect and rewrite the response.
 - **Development experience.** TypeScript-first with typed path parameters and
-  context variables; `@hono/zod-validator` adds schema validation, and the RPC
+  context variables. `@hono/zod-validator` adds schema validation, and the RPC
   mode can generate a typed client from the routes. The samples here stay in
   plain JavaScript to keep the runtime requirements at zero.
 - **Ecosystem.** Growing, and shaped as adapters and middleware packages rather
@@ -61,7 +61,7 @@ makes it the closest thing here to "Express for the standards era".
     node basic.js
     curl localhost:3000/users/1
 
-`@hono/node-server` is the Node adapter; on Bun or Deno `export default app`
+`@hono/node-server` is the Node adapter. On Bun or Deno `export default app`
 is enough.
 
 This directory has a `package.json` pinning the versions the samples were
@@ -129,14 +129,14 @@ changes between platforms.
 - **Large layered applications.** Possible, but [`nestjs`](../nestjs/) provides
   the structure that Hono deliberately does not.
 - **Node services needing schema-driven throughput.** [`fastify`](../fastify/)
-  is the better fit; its serialiser compilation has no equivalent here.
+  is the better fit because its serialiser compilation has no equivalent here.
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | One codebase across Node, Bun, Deno, and Workers; tiny and fast to start; standards-based API that transfers to other tools; typed routing and optional RPC client |
-| Weaknesses | Small standard library — validation, logging, and structure are assembled by hand; smaller ecosystem than Express or Fastify; edge runtimes impose their own limits (no filesystem, restricted APIs) that the portability promise does not remove |
+| Strengths | One codebase works across Node, Bun, Deno, and Workers. Hono is tiny and starts quickly. Its standards-based API transfers to other tools. Typed routing and an optional RPC client are available. |
+| Weaknesses | The standard library is small, so developers assemble validation, logging, and structure themselves. The ecosystem is smaller than that of Express or Fastify. Portability does not remove the limits of edge runtimes, such as the lack of a filesystem and restricted APIs. |
 | Suits | Edge and serverless APIs, BFFs, microservices, teams comfortable assembling their own stack |
 | Does not suit | Large enterprise codebases wanting enforced structure, teams relying on a deep middleware ecosystem |
 
@@ -145,10 +145,10 @@ changes between platforms.
 - Created by Yusuke Wada in December 2021, initially for Cloudflare Workers,
   because writing Workers without a router meant repetitive code. The name is
   the Japanese word for flame.
-- Version 4 (2024-02) is the current line; `hono@4.13.2` was the `latest` tag
+- Version 4 (2024-02) is the current line. `hono@4.13.2` was the `latest` tag
   on npm on 2026-08-13, published that same day, which is representative of the
   release pace.
-- Wada joined Cloudflare in 2023 and works on Hono there; Cloudflare has
+- Wada joined Cloudflare in 2023 and works on Hono there. Cloudflare has
   published [the project's history from its creator](https://blog.cloudflare.com/the-story-of-web-framework-hono-from-the-creator-of-hono/)
   and documents Hono among its supported frameworks. The project itself remains
   MIT licensed and community-maintained.

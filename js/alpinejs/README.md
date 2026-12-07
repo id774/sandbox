@@ -7,7 +7,7 @@ markup stays server-rendered. It fills the niche jQuery used to.
 ## What it is
 
 Alpine assumes the page already exists. A server (or a static file) produces
-the HTML; Alpine walks that HTML on load, finds elements carrying `x-data`,
+the HTML. Alpine walks that HTML on load, finds elements carrying `x-data`,
 turns each one's object literal into reactive state, and binds the other
 directives inside it — `x-text`, `x-show`, `x-model`, `x-for` — to that state.
 When a value changes, the directives that read it update.
@@ -20,7 +20,7 @@ data on your behalf.
 
 Against the neighbours: [`stimulus`](../stimulus/) covers the same ground with
 JavaScript classes instead of attribute expressions, and is stricter about
-where logic lives; [`htmx`](../htmx/) removes browser state entirely by having
+where logic lives. [`htmx`](../htmx/) removes browser state entirely by having
 the server send new HTML. Alpine is the option that keeps a little state in the
 browser and writes it next to the markup it affects.
 
@@ -33,12 +33,12 @@ browser and writes it next to the markup it affects.
   strings: no type checking, no editor navigation, no refactoring tools, and no
   useful stack traces. `fetch-users.html` here shows where the ceiling is —
   once logic outgrows one expression it has to move into `Alpine.data`.
-- **Runtime behaviour.** State is a reactive proxy; directives are effects that
+- **Runtime behaviour.** State is a reactive proxy. Directives are effects that
   re-run when what they read changes. Each `x-data` block is an independent
   scope, so two blocks on a page share nothing unless a store connects them.
 - **Development experience.** Nothing to install, nothing to compile, and the
   behaviour is visible in the markup it belongs to. Debugging is the weak
-  point; there is a devtools extension, but errors in expressions surface as
+  point. There is a devtools extension, but errors in expressions surface as
   console messages without much context.
 - **Ecosystem.** Small and first-party: official plugins for persistence,
   intersection, masking, focus trapping, and morphing. Alpine is also the
@@ -61,7 +61,7 @@ browser and writes it next to the markup it affects.
 
 ## Running
 
-Open the files in a browser; Alpine comes from a CDN. There is no build, no dev
+Open the files in a browser. Alpine comes from a CDN. There is no build, no dev
 server, and no production step beyond serving the HTML — in a real project the
 same script tag sits in whatever template the server renders.
 
@@ -113,7 +113,7 @@ is why Alpine can be added to a page it did not produce.
 ## Use cases
 
 - **Server-rendered applications needing sprinkles of interactivity.** Laravel,
-  Rails, Django, or any templating stack; this is the primary case.
+  Rails, Django, or any templating stack. This is the primary case.
 - **Static sites with a few interactive controls.** Menus, filters, and
   disclosure widgets without shipping a framework.
 - **Prototypes and internal pages.** No toolchain to set up.
@@ -126,8 +126,8 @@ is why Alpine can be added to a page it did not produce.
 
 | | |
 | --- | --- |
-| Strengths | Zero build and one script tag; behaviour lives beside the markup it affects; reactive without a framework; smallest learning curve here |
-| Weaknesses | Expressions in attributes get no typing, tooling, or refactoring support; state does not compose beyond stores; poor debugging story; default build needs `unsafe-eval` under CSP |
+| Strengths | Alpine requires no build step and uses one script tag. Behaviour lives beside the markup it affects and is reactive without a framework. It has the smallest learning curve of the tools compared here. |
+| Weaknesses | Expressions in attributes lack typing, tooling, and refactoring support. State does not compose beyond stores, and debugging is difficult. The default build requires `unsafe-eval` under CSP. |
 | Suits | Server-rendered pages, small interactions, teams whose main language is not JavaScript |
 | Does not suit | Large client applications, anything needing routing or shared component logic, codebases where type safety is a requirement |
 

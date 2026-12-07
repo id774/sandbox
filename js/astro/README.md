@@ -1,14 +1,14 @@
 # Astro
 
 Written against Astro 7. Pages render to HTML at build time and ship zero
-JavaScript by default; interactive parts are opted in one component at a time
+JavaScript by default. Interactive parts are opted in one component at a time
 ("islands"), and each island can come from a different framework.
 
 ## What it is
 
 Astro inverts the assumption the other meta-frameworks here make. In Next.js,
 Nuxt, and SvelteKit the application is a component tree that happens to be
-rendered on the server first; in Astro the page is a document that happens to
+rendered on the server first. In Astro the page is a document that happens to
 contain a few interactive components. The default output is HTML with no
 JavaScript at all, and every kilobyte of client code is something a `client:*`
 directive explicitly asked for.
@@ -47,7 +47,7 @@ ordinary code with no client-side cost.
   that need attention are the build-time/runtime boundary and which `client:*`
   directive to use.
 - **Operations.** A static build deploys to any file host or CDN. With an
-  adapter it becomes a server or edge deployment; the choice is per project and
+  adapter it becomes a server or edge deployment. The choice is per project and
   reversible.
 
 ## Files
@@ -91,7 +91,7 @@ against request time, HTML against island, and static route against endpoint.
   slot with fallback content, and a `<style>` block scoped by a generated class
   so it cannot leak.
 - `src/components/Counter.jsx` shows that an island is ordinary framework code.
-  Nothing in the file knows about Astro; whether it becomes interactive is the
+  Nothing in the file knows about Astro. Whether it becomes interactive is the
   caller's decision. The same file would work unchanged in a Preact project —
   see the [`preact`](../preact/) directory.
 - `src/pages/blog/[slug].astro` shows the static dynamic route.
@@ -150,8 +150,8 @@ otherwise, what arrives is a document, not an application.
 
 | | |
 | --- | --- |
-| Strengths | Zero JavaScript by default with per-component opt-in; components from React, Vue, Svelte, Preact, Solid, or Lit in one page; static output deploys anywhere; low learning cost |
-| Weaknesses | Not designed for stateful application shells; islands are isolated, so shared state needs an external store; server rendering and endpoints require an adapter; a fast-moving major release cadence |
+| Strengths | Astro sends zero JavaScript by default and lets individual components opt in. React, Vue, Svelte, Preact, Solid, or Lit components can coexist on one page. Static output deploys anywhere, and the learning cost is low. |
+| Weaknesses | Astro is not designed for stateful application shells. Islands are isolated, so shared state needs an external store. Server rendering and endpoints require an adapter. Major releases follow a fast cadence. |
 | Suits | Content-first sites, documentation, marketing, blogs, e-commerce catalogue pages |
 | Does not suit | Highly interactive applications, anything wanting a client-side router by default, teams that want one framework for everything |
 
@@ -160,7 +160,7 @@ otherwise, what arrives is a document, not an application.
 - Started in 2021 and released as 1.0 on 2022-08-09. Content collections
   arrived in 2.0 (2023), view transitions in 3.0 (2023), and the content layer
   and server islands in 5.0 (2024-12).
-- Astro 7.0 was released on 2026-06-22; per the
+- Astro 7.0 was released on 2026-06-22. According to the
   [release post](https://astro.build/blog/astro-7/) it rewrites the `.astro`
   compiler in Rust, moves to Vite 8, and stabilises route caching.
   `astro@7.2.1` was the `latest` tag on npm on 2026-08-13, roughly seven weeks
@@ -168,7 +168,7 @@ otherwise, what arrives is a document, not an application.
 - Maintained by the Astro Technology Company under an MIT licence, with public
   release notes and RFCs.
 - Adoption is most visible in documentation and content sites, including a
-  number of well-known open-source projects' own documentation; the framework
+  number of well-known open-source projects' own documentation. The framework
   publishes a case-study section rather than being measured in application
   surveys.
 

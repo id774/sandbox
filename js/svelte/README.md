@@ -6,7 +6,7 @@ Svelte 4 with runes: `$state`, `$derived`, `$effect`, `$props`.
 ## What it is
 
 Svelte is a compiler. A `.svelte` file is not shipped to the browser and
-interpreted by a framework; it is compiled into JavaScript that creates and
+interpreted by a framework but is compiled into JavaScript that creates and
 updates DOM nodes directly. There is no virtual DOM to diff, and most of what
 other frameworks do at runtime — working out what changed — Svelte works out at
 build time.
@@ -117,8 +117,8 @@ compiler generated.
   data-heavy screens where shipping a framework runtime is unwelcome.
 - **Applications where the whole team reads the whole codebase.** Less
   ceremony per feature means less to review.
-- **Full-stack applications.** Through SvelteKit; Svelte alone has no routing
-  or server story.
+- **Full-stack applications.** Use SvelteKit because Svelte alone has no routing
+  or server functionality.
 - **Framework-neutral components.** Svelte can compile to custom elements, but
   [`lit`](../lit/) is the more direct route.
 - **Large organisations standardising on one stack.** Possible, but the
@@ -129,8 +129,8 @@ compiler generated.
 
 | | |
 | --- | --- |
-| Strengths | Least code per feature; no virtual DOM and small runtime; scoped CSS built in; reactivity that also works outside components |
-| Weaknesses | Compiler-only semantics that plain JavaScript tooling cannot see; the Svelte 4 to 5 shift dated most existing material; smaller ecosystem and hiring pool; most integrations assume SvelteKit |
+| Strengths | Svelte requires the least code per feature. It has no virtual DOM, uses a small runtime, and includes scoped CSS. Reactivity also works outside components. |
+| Weaknesses | Plain JavaScript tooling cannot see the compiler-only semantics. The shift from Svelte 4 to 5 made most existing material outdated. The ecosystem and hiring pool are smaller, and most integrations assume SvelteKit. |
 | Suits | Small to medium-large applications, teams that value readability, performance-sensitive interfaces |
 | Does not suit | Codebases that must share components with React, teams needing a deep third-party component market, projects that cannot adopt a build step |
 
@@ -138,11 +138,11 @@ compiler generated.
 
 - Created by Rich Harris and first released in November 2016. Svelte 3
   (2019-04) introduced the assignment-based reactivity that made the project
-  widely known; Svelte 4 (2023-06) was mostly consolidation.
+  widely known. Svelte 4 (2023-06) was mostly consolidation.
 - Svelte 5 (2024-10-19) rebuilt reactivity on signals and introduced runes.
-  Both models still appear in tutorials; everything in this directory is the
+  Both models still appear in tutorials. Everything in this directory is the
   new one. `svelte@5.56.9` was the `latest` tag on npm on 2026-08-13.
-- Harris has worked on Svelte at Vercel since 2021; the project is developed in
+- Harris has worked on Svelte at Vercel since 2021. The project is developed in
   the open by a core team, with SvelteKit maintained alongside it.
 - On adoption: [State of JavaScript 2025](https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/)
   reports Svelte at the top for retention among front-end frameworks — a

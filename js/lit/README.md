@@ -15,12 +15,12 @@ The consequence is what makes Lit different from everything else in this
 directory: the artefact is a `<my-counter>` tag, not a React or Vue component.
 Anything that can parse HTML can use it — a Rails template, a React
 application, a static page, another Lit element. Lit is not competing to be an
-application framework; it is competing to be the layer where components are
+application framework but is competing to be the layer where components are
 defined so that the application framework above them can change.
 
 Against the neighbours: `stimulus` also enhances markup but renders nothing and
-has no component boundary; `preact` gives a smaller React, but only for React
-consumers; Lit gives a component the browser itself understands.
+has no component boundary. `preact` gives a smaller React, but only for React
+consumers. Lit gives a component the browser itself understands.
 
 ## Characteristics
 
@@ -31,19 +31,19 @@ consumers; Lit gives a component the browser itself understands.
   data layer, no server rendering in the core (server-side rendering exists as
   a separate Lit Labs package), and no state management beyond what an element
   holds.
-- **Runtime behaviour.** Templates are tagged literals parsed once and cached;
-  updates rewrite only the interpolated parts. The runtime is small — the
+- **Runtime behaviour.** Templates are tagged literals parsed once and cached.
+  Updates rewrite only the interpolated parts. The runtime is small — the
   project's own figure is roughly 5 kB minified and compressed — and there is
   no compiler in the pipeline.
 - **Development experience.** The decorator syntax in the Lit documentation
-  needs a build step; the static class field form used in this directory does
+  needs a build step. The static class field form used in this directory does
   not, which is why these files run from a plain HTTP server. Shadow DOM is the
   part that surprises people: page-level CSS does not reach inside an element,
   and theming goes through CSS custom properties instead.
 - **Ecosystem.** Small and standards-shaped. There is no large component
   market, but Lit elements can be consumed by every framework, and several
   published design systems are built this way.
-- **Learning cost.** Medium. The Lit API is small; the surrounding platform
+- **Learning cost.** Medium. The Lit API is small. The surrounding platform
   concepts — shadow DOM, slots, event retargeting and `composed: true`, form
   participation through `ElementInternals` — are the real material.
 - **Operations.** Static files, no build required. Elements can be versioned
@@ -51,7 +51,7 @@ consumers; Lit gives a component the browser itself understands.
 
 ## Files
 
-- `index.html` — loads the three elements through an import map; runs as is.
+- `index.html` — loads the three elements through an import map and runs as is.
 - `counter-element.js` — reactive properties, `static styles`, a custom event.
 - `todo-list.js` — `@state` for internal state, list rendering with `repeat`.
 - `clock-element.js` — a reactive controller: reusable behaviour with its own
@@ -101,7 +101,7 @@ it renders, how it gets out, and how behaviour is shared between elements.
 Deliberately absent: routing, cross-element state, forms integration, and
 server rendering. A design system built this way adds theming through CSS
 custom properties, `ElementInternals` for form-associated controls, and a
-documentation site; an application built on it adds a router and a store from
+documentation site. An application built on it adds a router and a store from
 outside Lit.
 
 ## How the pieces connect
@@ -131,15 +131,15 @@ Lit element can be dropped into any of the other directories here.
   both directions.
 - **Whole single-page applications.** Possible with a router, but nothing in
   Lit helps with data loading, and the other directories here do it better.
-- **Content-heavy pages needing SEO.** Poor fit without server rendering; use
+- **Content-heavy pages needing SEO.** Poor fit without server rendering. Use
   [`astro`](../astro/), which can also render Lit components.
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Output is a browser standard, not a framework artefact; small runtime, no compiler needed; style isolation by construction; controllers give reusable stateful behaviour |
-| Weaknesses | No routing, state, or data story; shadow DOM complicates global styling, theming, and form participation; server rendering is a separate, less mature package; small ecosystem |
+| Strengths | The output follows a browser standard rather than being specific to a framework. The runtime is small, and no compiler is needed. Styles are isolated by design, and controllers provide reusable stateful behaviour. |
+| Weaknesses | Lit provides no routing, state management, or data handling. Shadow DOM complicates global styling, theming, and form participation. Server rendering is provided by a separate, less mature package. The ecosystem is small. |
 | Suits | Component libraries, design systems, embeds, teams that must serve several front-end stacks |
 | Does not suit | Full applications wanting batteries included, content sites needing SSR, teams unwilling to learn shadow DOM's rules |
 
@@ -148,7 +148,7 @@ Lit element can be dropped into any of the other directories here.
 - Lit is the current form of Google's web-components work, which began with
   Polymer in 2013. `lit-html` and `LitElement` (2017–2019) replaced Polymer's
   approach with tagged templates and a small base class.
-- Lit 2 (2021-09) unified those packages under the `lit` name; Lit 3
+- Lit 2 (2021-09) unified those packages under the `lit` name. Lit 3
   (2023-10) modernised the build targets. `lit@3.3.3` was the `latest` tag on
   npm on 2026-08-13.
 - Maintained by Google, which uses web components across its own products, and

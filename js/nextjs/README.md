@@ -13,8 +13,8 @@ most complete answer in this directory to "I have React components, now what?"
 The App Router, which these samples use, is built on React Server Components.
 The distinction it introduces is not client versus server *rendering* but
 client versus server *components*: a server component runs only on the server,
-can `await` a database or an API directly, and ships no JavaScript for itself;
-a client component is bundled for the browser and can hold state and handle
+can `await` a database or an API directly, and ships no JavaScript for itself.
+A client component is bundled for the browser and can hold state and handle
 events. `"use client"` marks the boundary, and the framework's job is to
 stitch the two trees together — server-rendered HTML for the first paint, plus
 a serialised description of the server tree so client navigations do not need a
@@ -26,8 +26,8 @@ form works before hydration, because it is a real form.
 
 Against the neighbours: [`reactrouter`](../reactrouter/) covers the same
 territory with loaders and actions instead of server components, and is the
-simpler model; [`nuxt`](../nuxt/) and [`sveltekit`](../sveltekit/) are the
-equivalents for Vue and Svelte; [`astro`](../astro/) starts from static HTML
+simpler model. [`nuxt`](../nuxt/) and [`sveltekit`](../sveltekit/) are the
+equivalents for Vue and Svelte. [`astro`](../astro/) starts from static HTML
 rather than from an application.
 
 ## Characteristics
@@ -81,7 +81,7 @@ rather than from an application.
     npm run dev
 
 `npm run build` produces the production output and `npm start` serves it with a
-Node server. Static routes are emitted as files during the build; dynamic ones
+Node server. Static routes are emitted as files during the build. Dynamic ones
 run per request, which is why this is the first directory here whose output is
 not simply a folder of assets.
 
@@ -151,9 +151,9 @@ while anything reading a request runs per request.
   Static marketing routes and dynamic dashboards coexist in one project.
 - **Commerce and content sites at scale.** Per-route revalidation is the
   feature that makes large catalogues cacheable without going fully static.
-- **Teams already on React.** The components transfer; the framework knowledge
+- **Teams already on React.** The components transfer, but the framework knowledge
   is the new part.
-- **Small JSON APIs with no UI.** Overkill; [`hono`](../hono/) or
+- **Small JSON APIs with no UI.** More than these APIs need. [`hono`](../hono/) or
   [`fastify`](../fastify/) are the right size.
 - **Static documentation sites.** [`astro`](../astro/) ships less JavaScript
   for the same result.
@@ -162,8 +162,8 @@ while anything reading a request runs per request.
 
 | | |
 | --- | --- |
-| Strengths | The most complete React stack in one dependency; server components remove a whole class of client-side data fetching; server actions cover mutations without an API layer; unmatched ecosystem and documentation |
-| Weaknesses | Caching is powerful and hard to reason about; two routers (Pages and App) split the available material; upgrades across majors are substantial; the most capable path is shaped by one vendor's platform; heavier than the problem in small projects |
+| Strengths | Next.js provides the most complete React stack in one dependency. Server components eliminate a whole class of client-side data fetching, and server actions handle mutations without an API layer. Its ecosystem and documentation are unmatched. |
+| Weaknesses | Caching is powerful but hard to reason about. Two routers (Pages and App) split the available material. Major upgrades involve substantial work, and the most capable approach is shaped by one vendor's platform. Next.js is heavier than small projects need. |
 | Suits | Medium to large applications, content plus application in one codebase, teams that want defaults rather than choices |
 | Does not suit | Pure APIs, small static sites, teams that need to control every layer of the stack |
 
@@ -174,7 +174,7 @@ while anything reading a request runs per request.
 - The App Router arrived in Next 13 (2022-10) and became the recommended path
   in 13.4 (2023). Next 15 (2024-10) made request APIs asynchronous — the
   `await params` in this directory — and Next 16 (2025-10) made Turbopack the
-  default bundler and introduced the Cache Components model; see the
+  default bundler and introduced the Cache Components model. See the
   [Next.js 16 release notes](https://nextjs.org/blog/next-16).
   `next@16.3.0` was the `latest` tag on npm on 2026-08-13.
 - Developed by Vercel, whose hosting platform is built around it. The framework

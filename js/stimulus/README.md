@@ -19,14 +19,14 @@ syntax, no virtual DOM, and no way to produce markup from a controller. What it
 provides is a disciplined way to find elements, bind events, and read state
 that the server put in the document.
 
-The mechanism is a `MutationObserver`. Stimulus watches the document; when an
+The mechanism is a `MutationObserver`. Stimulus watches the document. When an
 element carrying `data-controller` appears — on page load, after a Turbo
 navigation, or when a fragment is swapped in — the matching controller is
 instantiated and its `connect()` runs. When the element goes away,
 `disconnect()` runs. This is why Stimulus survives HTML arriving over the wire,
 and why a `DOMContentLoaded` handler is the wrong tool in such an application.
 
-Stimulus is one half of Hotwire; the other, Turbo, is what makes navigations
+Stimulus is one half of Hotwire. The other, Turbo, is what makes navigations
 and form submissions swap page fragments instead of reloading. This directory
 covers Stimulus alone.
 
@@ -50,7 +50,7 @@ covers Stimulus alone.
 - **Learning cost.** Low: three concepts and a lifecycle. The naming
   conventions (`this.nameTarget`, `this.filterValue`, `filterValueChanged`) are
   the whole API surface to memorise.
-- **Operations.** No build with an import map; Rails ships it through
+- **Operations.** An import map requires no build step. Rails ships it through
   `importmap-rails` or a bundler. The library is settled enough that upgrades
   are rare events.
 
@@ -98,7 +98,7 @@ shows the markup side of each.
 
 Deliberately absent: Turbo, a server, and any rendering. In a real Hotwire
 application Turbo Drive handles navigation, Turbo Frames scope updates to a
-region, and Turbo Streams push fragments over WebSockets; Stimulus stays what it
+region, and Turbo Streams push fragments over WebSockets. Stimulus stays what it
 is here. Stimulus 3.2 also added outlets, a typed way for one controller to
 reference another — this directory deliberately uses a custom event instead, to
 show the loosely coupled option first.
@@ -128,7 +128,7 @@ document already, or was put there by the server.
   markup in, and controllers attach to it automatically.
 - **Long-lived internal applications.** A settled API and no build pipeline
   means little maintenance drift.
-- **Rich client-side applications.** Poor fit; there is no rendering model.
+- **Rich client-side applications.** Poor fit because there is no rendering model.
 - **Static sites needing a couple of interactions.** Works, but
   [`alpinejs`](../alpinejs/) is less ceremony for that scale.
 
@@ -136,8 +136,8 @@ document already, or was put there by the server.
 
 | | |
 | --- | --- |
-| Strengths | Behaviour attaches to markup regardless of where the markup came from; plain classes with a small API; conventions make controllers uniform; no build step required |
-| Weaknesses | Renders nothing, so it needs a server that emits HTML; `data-*` wiring is verbose; no reactive bindings, so DOM updates are hand-written; ecosystem is small and Rails-shaped |
+| Strengths | Behaviour attaches to markup regardless of its origin. Stimulus uses plain classes with a small API, and conventions make controllers uniform. No build step is required. |
+| Weaknesses | Stimulus renders nothing, so it needs a server that emits HTML. Wiring through `data-*` attributes is verbose. There are no reactive bindings, so developers write DOM updates by hand. The ecosystem is small and centred on Rails. |
 | Suits | Server-rendered applications, Hotwire stacks, teams that want their JavaScript to stay small |
 | Does not suit | Single-page applications, data-driven UIs that must render lists from JSON, teams without a server rendering HTML |
 
@@ -145,7 +145,7 @@ document already, or was put there by the server.
 
 - Built at Basecamp and released in 2018, extracted from their own
   applications. In 2020 it was folded into Hotwire alongside Turbo, and the
-  package moved to the `@hotwired` scope; 3.0 followed in September 2021.
+  package moved to the `@hotwired` scope. Stimulus 3.0 followed in September 2021.
 - `@hotwired/stimulus@3.2.2` was the `latest` tag on npm on 2026-08-13, and
   that release dates from August 2023 — the API is settled rather than
   inactive, which is unusual enough in this directory to be worth noting.

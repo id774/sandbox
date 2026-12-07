@@ -14,7 +14,7 @@ vendor. Where React asks a team to assemble a stack, Angular hands one over and
 expects the team to work inside it.
 
 Dependency injection is the idea the rest is built on. A component does not
-construct its collaborators; it asks the injector for them by type, and the
+construct its collaborators. It asks the injector for them by type, and the
 injector decides which instance to hand over — the real one in production, a
 stub in a test, a different one under a different route. `todo.service.ts` and
 `todo-list.component.ts` in this directory are that pattern in miniature.
@@ -127,7 +127,7 @@ flowchart TB
 
 Data flows down as signal inputs and up as `output()` events between
 components, and sideways through the injector for anything shared. There is no
-server in this sample; `provideHttpClient()` only shows where one would be
+server in this sample. `provideHttpClient()` only shows where one would be
 configured.
 
 ## Use cases
@@ -141,15 +141,15 @@ configured.
   boundaries make ownership explicit.
 - **Marketing pages and content sites.** Poor fit: heavy for what is mostly
   static HTML. Use [`astro`](../astro/).
-- **Small widgets embedded in another page.** Poor fit; use
+- **Small widgets embedded in another page.** Poor fit. Use
   [`preact`](../preact/) or [`lit`](../lit/).
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Everything included and versioned together; dependency injection makes testing and substitution routine; `ng update` migrations across majors; strict typing including templates; predictable six-month release cadence |
-| Weaknesses | Highest concept count and slowest start; larger baseline bundle; two reactive models (RxJS and signals) in circulation; conventions are hard to deviate from; a major every six months is upgrade work whether or not it is wanted |
+| Strengths | Everything is included and versioned together. Dependency injection makes testing and substitution routine, and `ng update` supports migrations across major versions. Strict typing extends to templates. Releases follow a predictable six-month cadence. |
+| Weaknesses | Angular has the most concepts to learn, the slowest start, and a larger baseline bundle. Two reactive models (RxJS and signals) are in use. Its conventions are hard to deviate from, and a major release every six months creates upgrade work whether or not it is wanted. |
 | Suits | Medium to very large applications, regulated or long-support environments, teams that want one prescribed way |
 | Does not suit | Prototypes, embedded widgets, content-first sites, teams that want to pick their own router and state library |
 
@@ -157,7 +157,7 @@ configured.
 
 - AngularJS (the 1.x line) was released by Google in 2010. Angular 2, released
   in September 2016, was a complete rewrite in TypeScript and a different
-  framework sharing the name; the two are not compatible.
+  framework sharing the name. The two are not compatible.
 - Since v4 (2017-03) the project ships a major roughly every six months with a
   published support window — `@angular/core` reached v22 on 2026-06-03.
 - The Ivy compiler (v9, 2020) made ahead-of-time compilation the default.
@@ -171,7 +171,7 @@ configured.
   on npm on 2026-08-13.
 - Developed and used by Google, which publishes the framework's roadmap and
   release schedule on [angular.dev](https://angular.dev/). Adoption skews to
-  large organisations; the [2025 Stack Overflow Developer Survey](https://survey.stackoverflow.co/2025/technology)
+  large organisations. The [2025 Stack Overflow Developer Survey](https://survey.stackoverflow.co/2025/technology)
   measures Angular well below React in usage among responding developers, with
   the separate AngularJS entry still declining.
 

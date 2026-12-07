@@ -19,8 +19,8 @@ maintain at size: nothing is provided, nothing is enforced, and two Express
 applications can share no structure whatsoever.
 
 Its position today is that of a default. It is the framework most Node
-tutorials, courses, and answers assume; a very large amount of deployed Node
-code runs on it; and most alternatives, including [`fastify`](../fastify/) and
+tutorials, courses, and answers assume. A very large amount of deployed Node
+code runs on it, and most alternatives, including [`fastify`](../fastify/) and
 [`nestjs`](../nestjs/), define themselves in relation to it.
 
 ## Characteristics
@@ -59,7 +59,7 @@ code runs on it; and most alternatives, including [`fastify`](../fastify/) and
     curl localhost:3000/users/1
 
 `package.json` here sets `"type": "module"` so the files can use `import`, and
-pins `express@^5.2.1`; `npm install` with no arguments installs that. There is
+pins `express@^5.2.1`. `npm install` with no arguments installs that. There is
 no build step, and production is the same command behind a process manager or
 a reverse proxy.
 
@@ -77,12 +77,12 @@ and a mountable router.
   on one path.
 - `middleware.js` demonstrates the pipeline in the order it executes: a
   logging middleware that hooks `res.on('finish')` because timing must survive
-  the rest of the chain; `express.json()`; a token check mounted on `/admin`
-  that passes an error to `next()` to jump straight to the error handler;
-  per-route middleware (`slowDown(500)`); a `Router` with its own stack mounted
-  at `/api`; a catch-all 404 reached only when nothing above ended the request;
-  and the four-argument error handler last, because its position is what makes
-  it an error handler.
+  the rest of the chain. Next come `express.json()` and a token check mounted
+  on `/admin` that passes an error to `next()` to jump straight to the error
+  handler. The pipeline then runs per-route middleware (`slowDown(500)`) and a
+  `Router` with its own stack mounted at `/api`. A catch-all 404 runs only if
+  nothing above ended the request. The four-argument error handler comes last,
+  because its position is what makes it an error handler.
 - `rest-api.js` demonstrates a resource as a mountable `Router`.
   `router.param('id', ...)` resolves the note once for every route carrying that
   parameter, so the handlers can assume `req.note` exists — Express's answer to
@@ -126,15 +126,15 @@ limitation.
   the framework should be invisible.
 - **Large APIs with strict contracts.** [`fastify`](../fastify/) or
   [`nestjs`](../nestjs/) provide the validation and structure Express does not.
-- **Edge or Workers runtimes.** Express assumes Node's `http`; use
+- **Edge or Workers runtimes.** Express assumes Node's `http`. Use
   [`hono`](../hono/).
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Ubiquitous knowledge and middleware; smallest possible learning curve; no build step or configuration; Express 5 finally handles async rejections |
-| Weaknesses | No validation, typing, structure, or lifecycle; middleware quality and maintenance vary widely; performance below Fastify and Hono; large codebases diverge because nothing is enforced |
+| Strengths | Knowledge of Express and its middleware is widespread. It has the smallest possible learning curve and requires no build step or configuration. Express 5 handles asynchronous rejections. |
+| Weaknesses | Express provides no built-in validation, typing, structure, or lifecycle. Middleware quality and maintenance vary widely. Performance is below Fastify and Hono. Large codebases diverge because Express enforces no conventions. |
 | Suits | Prototypes, small services, teams maintaining existing Express applications |
 | Does not suit | Large APIs needing enforced contracts, edge deployments, teams wanting first-class TypeScript |
 

@@ -5,7 +5,7 @@ Written against React 19.
 ## What it is
 
 React is a library for describing what the DOM should contain as a function of
-state. A component is a function returning a description of UI; when state
+state. A component is a function returning a description of UI. When state
 changes React calls the function again, compares the new description with the
 previous one, and applies the smallest set of DOM operations that reconciles
 them. That is the whole idea, and everything else — routing, data fetching,
@@ -40,7 +40,7 @@ the same idea away, and `vue` reaches the same place from templates.
 - **Ecosystem.** The largest. Routers, data layers, component kits, form
   libraries, tables, and charts all exist several times over, which is both the
   strength and the reason two React projects can look unrelated.
-- **Learning cost.** Low to render a first screen; high to be fluent. Referential
+- **Learning cost.** Low for rendering a first screen, but high for becoming fluent. Referential
   identity, effect timing, stale closures, and the client/server component split
   in React 19 are all subjects of their own.
 - **Operations.** Bare React is static files: any CDN serves them, there is no
@@ -67,7 +67,7 @@ server). The `.jsx` files need a build step:
     npm run dev
 
 `npm run build` emits static assets into `dist/`, and `npm run preview` serves
-them; production is a static host or any web server, since nothing here runs
+them. Production uses a static host or any web server, since nothing here runs
 on a server.
 
 ## What the samples demonstrate
@@ -117,21 +117,21 @@ no server of this project's own in between.
 
 - **SPAs and application shells.** The default choice, mostly because the
   hiring pool and the library set are the largest.
-- **Embedded widgets.** A React tree can be mounted into an existing page;
+- **Embedded widgets.** A React tree can be mounted into an existing page.
   `preact` is the better choice when the bundle budget is tight.
 - **Design systems.** Works, though components are only usable from React —
   `lit` produces custom elements that any stack can consume.
 - **Content sites.** Poor fit on its own: bare React means an empty `<div>`
   until JavaScript runs. Use `astro` or `nextjs` instead.
 - **Anything needing SSR, routing, or data loading conventions.** Not React's
-  job; pick a meta-framework.
+  job. Pick a meta-framework.
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | One idea (UI as a function of state) applied consistently; unmatched ecosystem and documentation; portable — the same components run under Next.js, React Router, Astro islands, or plain Vite |
-| Weaknesses | Performance is opt-in work (memoisation, keys, boundaries); no built-in routing, data, or forms, so every project re-decides; hooks have non-obvious rules; the client/server component split adds a second mental model |
+| Strengths | React consistently applies one idea: UI as a function of state. Its ecosystem and documentation are unmatched. Components are portable across Next.js, React Router, Astro islands, and plain Vite. |
+| Weaknesses | Developers must explicitly manage performance (memoisation, keys, boundaries). React has no built-in routing, data handling, or forms, so each project makes those decisions. Hooks have rules that are not obvious, and the client/server component split adds another model to learn. |
 | Suits | Teams that need to staff a project easily, applications with many interactive screens, anything that may later need SSR through a meta-framework |
 | Does not suit | Pages that must be interactive before JavaScript loads, tiny widgets on a size budget, teams that want the framework to make the architectural decisions |
 
@@ -140,13 +140,13 @@ no server of this project's own in between.
 - Developed at Facebook and open-sourced in 2013. React 0.14 (2015) split
   rendering into `react-dom`, which is why the two packages are imported
   separately in `counter.html`.
-- React 16 (2017) rewrote the reconciler ("Fiber"); 16.8 (2019) added hooks and
+- React 16 (2017) rewrote the reconciler ("Fiber"). React 16.8 (2019) added hooks and
   made function components the default way to hold state, which is the style
   every file here uses.
 - React 18 (2022) introduced concurrent rendering and `createRoot`, used in
   `counter.html`. React 19 (2024-12) added actions, the `use` API, and the
   server-component model that the [`nextjs`](../nextjs/) samples build on.
-- Stewarded by Meta together with outside contributors; the documentation and
+- Meta stewards React together with outside contributors. The documentation and
   release notes are at [react.dev](https://react.dev/).
 - On adoption: the [2025 Stack Overflow Developer Survey](https://survey.stackoverflow.co/2025/technology)
   reports React used by 46.9% of responding developers, the highest of any

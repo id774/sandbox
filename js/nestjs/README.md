@@ -18,8 +18,8 @@ that dependencies are declared rather than imported ad hoc (so a service can be
 replaced in a test without touching the code under test), and that every
 feature is laid out the same way. Nest enforces all three.
 
-The cost is ceremony. The five files in this directory produce four endpoints;
-in [`express`](../express/) or [`hono`](../hono/) that is one file. The
+The cost is ceremony. The five files in this directory produce four endpoints.
+In [`express`](../express/) or [`hono`](../hono/) that is one file. The
 investment only pays back at a size these samples cannot show, which is
 precisely why the samples are worth reading as a description of the structure
 rather than as an amount of code.
@@ -58,8 +58,8 @@ rather than as an amount of code.
 - `main.ts` — bootstrap, global pipes, graceful shutdown.
 - `app.module.ts` — the root module composing the feature module.
 - `cats/cats.module.ts` — what the module provides and what it exports.
-- `cats/dto/create-cat.dto.ts` — a DTO with `class-validator` decorators; the
-  global `ValidationPipe` enforces them.
+- `cats/dto/create-cat.dto.ts` — a DTO with `class-validator` decorators that the
+  global `ValidationPipe` enforces.
 - `cats/cats.service.ts` — an injectable holding the logic.
 - `cats/cats.controller.ts` — routing decorators, and nothing else.
 
@@ -90,7 +90,7 @@ complete example of how Nest wants an application laid out.
   instead, and `transform` instantiates the DTO class and coerces parameter
   types. `enableShutdownHooks()` connects lifecycle hooks to process signals.
 - `app.module.ts` demonstrates composition and middleware binding. `imports` is
-  where feature modules are attached; the `configure(consumer)` method is where
+  where feature modules are attached. The `configure(consumer)` method is where
   middleware is bound to routes, which in Nest is a module concern rather than a
   decorator on a controller.
 - `cats/cats.module.ts` demonstrates the boundary. `providers` are singletons
@@ -144,7 +144,7 @@ which of the two something belongs to.
 - **Applications that are more than HTTP.** One codebase serving REST,
   GraphQL, queues, and scheduled jobs with the same providers.
 - **Organisations already using Angular.** The concepts transfer directly.
-- **Small services and functions.** Overweight; [`hono`](../hono/) or
+- **Small services and functions.** Too heavy for this purpose. [`hono`](../hono/) or
   [`fastify`](../fastify/) are the right size.
 - **Edge runtimes.** Nest expects a Node process and a compilation step.
 
@@ -152,14 +152,14 @@ which of the two something belongs to.
 
 | | |
 | --- | --- |
-| Strengths | Enforced structure that survives team growth; dependency injection makes testing and substitution routine; consistent conventions across REST, GraphQL, and microservices; large first-party module set; adapter choice between Express and Fastify |
-| Weaknesses | Substantial boilerplate for small services; decorator metadata adds build configuration and runtime cost; the abstraction hides the underlying HTTP framework; steep learning curve; upgrades touch many `@nestjs/*` packages at once |
+| Strengths | Nest enforces structure that survives team growth. Dependency injection makes testing and substitution routine. Conventions are consistent across REST, GraphQL, and microservices. Nest provides a large set of first-party modules and a choice of Express or Fastify adapters. |
+| Weaknesses | Small services require substantial boilerplate. Decorator metadata adds build configuration and runtime cost. The abstraction hides the underlying HTTP framework, and the learning curve is steep. Upgrades affect many `@nestjs/*` packages at once. |
 | Suits | Medium to very large Node applications, teams that want one prescribed architecture, long-lived services |
 | Does not suit | Prototypes, single-purpose endpoints, edge or serverless functions with cold-start budgets |
 
 ## History and adoption
 
-- Created by Kamil Myśliwiec; the first `@nestjs/core` publish on npm was in
+- Kamil Myśliwiec created NestJS. The first `@nestjs/core` publish on npm was in
   May 2017, with the framework's shape — modules, controllers, providers —
   established by v4 later that year.
 - Nest 11 (2025-01) is the current line, and `@nestjs/core@11.1.29` was the

@@ -14,13 +14,13 @@ SvelteKit is the application framework around Svelte: routing, server
 rendering, data loading, form handling, and a build that targets whatever host
 you point it at. Where Next.js expresses the client/server split through
 directives inside files (`"use client"`, `"use server"`), SvelteKit expresses
-it in file names. `+page.js` runs in both places; `+page.server.js` never
+it in file names. `+page.js` runs in both places. `+page.server.js` never
 reaches the browser. That is the whole rule, and it is checkable by looking at
 a directory listing.
 
 The second idea it commits to more than its neighbours is progressive
 enhancement. A form in a SvelteKit application is a real `<form method="POST">`
-that works with JavaScript disabled; `use:enhance` upgrades it to a fetch and
+that works with JavaScript disabled. `use:enhance` upgrades it to a fetch and
 re-runs `load` in place, without a separate code path. Links are plain anchors
 that the router intercepts. The sample in `src/routes/notes/` is built that way
 deliberately.
@@ -37,7 +37,7 @@ chosen in configuration rather than by rewriting the application.
 - **What it is not good at.** Ecosystem depth. Fewer component libraries,
   fewer integrations, and fewer people who have solved your problem before than
   the React frameworks have.
-- **Runtime behaviour.** Server-rendered by default; the universal `load` runs
+- **Runtime behaviour.** SvelteKit uses server rendering by default. The universal `load` runs
   on the server for the first request and in the browser for subsequent
   navigations. Per-route options (`prerender`, `ssr`, `csr`) let a project mix
   static, server-rendered, and client-only routes.
@@ -130,7 +130,7 @@ server, everything else may run in both places.
 ## Use cases
 
 - **Svelte applications that need server rendering.** The default and obvious
-  choice; there is no serious alternative in the Svelte ecosystem.
+  choice because there is no serious alternative in the Svelte ecosystem.
 - **Form-heavy applications.** Actions plus `use:enhance` cover the whole
   submit-validate-redisplay cycle with one implementation.
 - **Sites that must work without JavaScript.** Progressive enhancement is the
@@ -138,25 +138,25 @@ server, everything else may run in both places.
 - **Static sites.** `adapter-static` handles it, though
   [`astro`](../astro/) is stronger for content-first projects.
 - **Large applications with many third-party UI dependencies.** The component
-  market is thinner than React's; that is a staffing and procurement question
+  market is thinner than React's. That is a staffing and procurement question
   more than a technical one.
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Small, legible conventions; the client/server boundary is visible in file names; genuine progressive enhancement; per-route rendering options; adapters make the host a configuration choice |
-| Weaknesses | Smaller ecosystem and hiring pool; two migrations in recent memory (Kit 1→2, Svelte 4→5) dated much published material; fewer hosted-platform integrations than Next.js |
+| Strengths | SvelteKit has a small set of clear conventions and makes the client/server boundary visible in file names. It provides genuine progressive enhancement and per-route rendering options. Adapters make the host a configuration choice. |
+| Weaknesses | The ecosystem and hiring pool are smaller. Two recent migrations (Kit 1→2, Svelte 4→5) made much published material outdated. There are fewer hosted-platform integrations than Next.js. |
 | Suits | Small to medium-large applications, form-driven tools, teams that value a framework they can read in an afternoon |
 | Does not suit | React-standardised organisations, projects depending on a deep component market, API-only services |
 
 ## History and adoption
 
-- SvelteKit succeeded Sapper; the first public preview was in 2020 and 1.0
+- SvelteKit succeeded Sapper. The first public preview was in 2020 and 1.0
   arrived on 2022-12-14. SvelteKit 2 followed on 2023-12-14 and is the current
   line — `@sveltejs/kit@2.70.2` was the `latest` tag on npm on 2026-08-13.
 - It is maintained by the Svelte core team, so framework and application layer
-  move together; Svelte 5 support landed in the 2.x line rather than requiring
+  move together. Svelte 5 support landed in the 2.x line rather than requiring
   a new major.
 - Adoption follows Svelte's: strong satisfaction scores in the
   [State of JavaScript 2025](https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/)

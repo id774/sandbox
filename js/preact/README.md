@@ -7,7 +7,7 @@ it needs no compiler at all — every file here opens straight in a browser.
 
 Preact is a reimplementation of React's component and hook API in a fraction of
 the code. Components, props, hooks, context, and the virtual DOM all work the
-way React's do; what is missing is the parts of React that carry weight — the
+way React's do. What is missing is the parts of React that carry weight — the
 synthetic event system (Preact uses real DOM events), the scheduler, and the
 newer server-component machinery.
 
@@ -38,7 +38,7 @@ that reason.
   better in one respect: with `htm` there is no build step, so a page is a
   file. The trade is that `htm` is a tagged template, so editors give it less
   help than JSX.
-- **Ecosystem.** Its own is small; through `preact/compat` it borrows React's,
+- **Ecosystem.** Its own ecosystem is small. Through `preact/compat` it borrows React's,
   imperfectly. Preact ships its own router and a CLI, both modest.
 - **Learning cost.** Effectively zero for a React developer. For everyone else
   it is the same learning curve as React, minus the meta-framework layer.
@@ -97,7 +97,7 @@ flowchart LR
     end
 ```
 
-Both models are Preact; the second bypasses the component entirely for values
+Both models are Preact. The second bypasses the component entirely for values
 that change often. `htm` sits in front of both, turning template literals into
 the vnodes that the diff consumes.
 
@@ -110,30 +110,30 @@ the vnodes that the diff consumes.
 - **Replacing React in an existing app to cut bundle size.** Through
   `preact/compat`, with testing, because the compatibility is close but not
   total.
-- **Large applications with a deep React library stack.** Poor fit; stay on
+- **Large applications with a deep React library stack.** Poor fit. Stay on
   React rather than debug compat edge cases.
-- **Anything needing React server components.** Not supported; use
+- **Anything needing React server components.** Not supported. Use
   [`nextjs`](../nextjs/).
 
 ## Strengths and weaknesses
 
 | | |
 | --- | --- |
-| Strengths | Very small runtime; React's API without React's size; runs with no build step through `htm`; signals for state outside the tree; drop-in alias for many React libraries |
-| Weaknesses | Compat is close, not exact; no server components; small first-party ecosystem; tagged templates get weaker editor support than JSX |
+| Strengths | Preact offers React's API in a very small runtime. It runs without a build step through `htm` and offers signals for state outside the component tree. It can be used as a drop-in alias for many React libraries. |
+| Weaknesses | Compatibility with React is close but not exact. Server components are unavailable, and the first-party ecosystem is small. Tagged templates receive weaker editor support than JSX. |
 | Suits | Widgets, embeds, islands, size-constrained pages, teams that already know React |
 | Does not suit | Applications built on React-internal libraries or server components, projects wanting one large first-party ecosystem |
 
 ## History and adoption
 
-- Created by Jason Miller; first published to npm in September 2015, shortly
+- Jason Miller created Preact. It was first published to npm in September 2015, shortly
   after React's own rise, with the explicit goal of the same API in a fraction
   of the size.
-- Preact 10 (2019-10) brought hooks, fragments, and the current architecture;
-  the 10.x line has been stable since. `preact@10.29.8` was the `latest` tag on
+- Preact 10 (2019-10) brought hooks, fragments, and the current architecture.
+  The 10.x line has been stable since. `preact@10.29.8` was the `latest` tag on
   npm on 2026-08-13, with 11.0 published under the `beta` and `rc` tags.
 - `@preact/signals` (2022) introduced the signal primitive used in
-  `signals.html`; the same idea now appears across the frameworks in this
+  `signals.html`. The same idea now appears across the frameworks in this
   directory.
 - Preact is a community project rather than a vendor's. Its most visible use
   today is as an island renderer inside static-site frameworks, which is how
