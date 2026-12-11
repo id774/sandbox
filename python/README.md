@@ -117,6 +117,9 @@ Subdirectories group experiments by library or theme:
   checks SVD truncation errors, sufficient ranks from uniform spectral decay
   and nuclear-norm bounds, minimum ranks for fixed time-dependent matrices,
   and fixed-basis versus optimal rank-one errors.
+- Spectral reflectance reconstruction: `spectral_reconstruction`, which
+  compares observation matrix rank, nullity, and noise amplification under
+  three illumination conditions with equal total intensity.
 - Vocabulary selection optimization: `vocabulary_optimization`, which compares
   exhaustive, frequency-based, and greedy selection by minimum token count
   and lower-bound guarantees in three fixed cases with 16 built-in checks.
