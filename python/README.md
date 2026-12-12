@@ -117,6 +117,9 @@ Subdirectories group experiments by library or theme:
   checks SVD truncation errors, sufficient ranks from uniform spectral decay
   and nuclear-norm bounds, minimum ranks for fixed time-dependent matrices,
   and fixed-basis versus optimal rank-one errors.
+- Matrix transform comparison: `matrix_transform_comparison`, which compares
+  dense matrix-vector products with shared sums and direct DFT with NumPy
+  FFT at four fixed input sizes using numerical tolerances.
 - Spectral reflectance reconstruction: `spectral_reconstruction`, which
   compares observation matrix rank, nullity, and noise amplification under
   three illumination conditions with equal total intensity.
