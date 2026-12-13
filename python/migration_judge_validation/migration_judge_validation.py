@@ -219,7 +219,7 @@ def main():
         print(f'{c.name} {int(c.expected)}        {" ".join(flags)}')
     for key, (_, counts) in results.items():
         alpha, beta, accuracy = metrics(counts)
-        print(f'{key}: TP,TN,FP,FN={counts}; '
+        print(f'{key}: TP,TN,FP,FN={counts}, '
               f'FAR={alpha:.2%} FRR={beta:.2%} accuracy={accuracy:.2%}')
 
 

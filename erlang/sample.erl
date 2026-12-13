@@ -1,7 +1,7 @@
 %% sample.erl: Draft recursive Fibonacci function
 %%
 %% Description:
-%% Sketch a recursive Fibonacci function; this draft does not compile.
+%% Sketch a recursive Fibonacci function. This draft does not compile.
 %%
 %% Author: id774 (More info: https://id774.net)
 %% Source Code: https://github.com/id774/sandbox

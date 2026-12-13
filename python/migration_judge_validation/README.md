@@ -124,9 +124,9 @@ N12 0        1 1 0
 N13 0        0 0 0
 N14 0        0 0 0
 N15 0        0 0 0
-A: TP,TN,FP,FN=(2, 11, 4, 4); FAR=26.67% FRR=66.67% accuracy=61.90%
-B: TP,TN,FP,FN=(4, 8, 7, 2); FAR=46.67% FRR=33.33% accuracy=57.14%
-C: TP,TN,FP,FN=(6, 15, 0, 0); FAR=0.00% FRR=0.00% accuracy=100.00%
+A: TP,TN,FP,FN=(2, 11, 4, 4), FAR=26.67% FRR=66.67% accuracy=61.90%
+B: TP,TN,FP,FN=(4, 8, 7, 2), FAR=46.67% FRR=33.33% accuracy=57.14%
+C: TP,TN,FP,FN=(6, 15, 0, 0), FAR=0.00% FRR=0.00% accuracy=100.00%
 ```
 
 | ID | Check | Expected result |
