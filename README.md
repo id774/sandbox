@@ -1,10 +1,12 @@
 # Sandbox
 
-Sandbox is a personal collection of implementations, experiments, and technical
-studies across programming languages, computer science, mathematics, and related
-computational disciplines. Its contents range from small standalone programs
-and comparable exercises in different languages to computational experiments
-that examine specific mathematical and technical questions.
+Sandbox is a personal repository for experimental code, sample programs, and
+prototypes written to try out ideas, explore technologies, and examine how
+things work through implementation.
+
+Over time, these activities have produced a collection of examples and
+computational experiments spanning programming languages, computer science,
+mathematics, and related computational disciplines.
 
 ## Contents
 
@@ -24,12 +26,16 @@ that examine specific mathematical and technical questions.
 
 ## 1. Overview
 
-The repository brings together practical programming examples and experiments
-that use computation to investigate how algorithms, mathematical models, and
-software systems behave. It provides examples of language features and library
-interfaces, implementations of established computational methods, comparisons
-between alternative implementations, and experiments that test properties of
-specific models or systems under defined conditions.
+The repository provides a place to write and keep code for experimentation,
+learning, and technical investigation. Individual examples arise from
+practical interests and questions, such as how a language feature works,
+how to use a library, how an algorithm can be implemented, or whether a
+mathematical or technical expectation can be confirmed through computation.
+
+The accumulation of these examples over time has resulted in a collection
+covering a broad range of academic and technical subjects. The contents
+reflect the interests and questions explored through implementation rather
+than a predetermined research or development program.
 
 Several kinds of investigation coexist here. Small programs illustrate a
 particular language feature or algorithm. Related examples compare the same
@@ -40,17 +46,16 @@ implementations as records of the technologies and approaches explored at the
 time.
 
 These examples form an experimental workspace rather than a maintained product
-or a collection of supported utilities. The separate
-[`scripts`](https://github.com/id774/scripts) repository serves as a curated,
-policy-driven collection of reusable tools.
+or a collection of supported utilities.
 
 ## 2. Areas of Exploration
 
-The following areas describe the repository by subject rather than by
-implementation language. They explain the problems and methods represented by
-its contents. The directory indexes in Section 3 and the corresponding local
-READMEs provide navigation to individual implementations. A single experiment
-may contribute to more than one subject area.
+The following areas organize the accumulated contents of the repository by
+subject rather than by implementation language. They describe the problems,
+concepts, and methods explored through individual examples and experiments.
+The directory indexes in Section 3 and the corresponding local READMEs provide
+navigation to individual implementations. A single experiment may contribute
+to more than one subject area.
 
 ### 2.1 Programming Languages
 
@@ -325,13 +330,20 @@ they have been verified with current versions of those environments.
 
 ## 6. Design Philosophy
 
-The scope of an example follows the question it investigates. A small program
-may demonstrate one language feature, while a comparative implementation may
-hold the inputs and expected results constant to expose differences between
-approaches. A computational experiment may define a mathematical model,
-measure a property, or test a hypothesis under specified conditions. The
-conclusions of such an experiment are limited by its assumptions, inputs, and
-verification method.
+Each example is written for a specific exploratory purpose. Its scope,
+implementation, documentation, and verification should be appropriate to
+what it is intended to demonstrate or investigate.
+
+A small program may demonstrate one language feature, while a comparative
+implementation may hold the inputs and expected results constant to expose
+differences between approaches. A computational experiment may define a
+mathematical model, measure a property, or test a hypothesis under specified
+conditions. The conclusions of such an experiment are limited by its
+assumptions, inputs, and verification method.
+
+The experimental nature of the repository allows implementations to remain
+focused on their original purpose without requiring further development
+into reusable libraries, supported tools, or complete applications.
 
 The repository preserves historical examples as records of prior technical
 work. An older interface or implementation remains useful for understanding
