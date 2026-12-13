@@ -1,7 +1,7 @@
 %% fibonacci.erl: Recursive Fibonacci sequence in a mismatched module
 %%
 %% Description:
-%% Print a Fibonacci sequence recursively; the module name does not match the
+%% Print a Fibonacci sequence recursively. The module name does not match the
 %% file name.
 %%
 %% Author: id774 (More info: https://id774.net)

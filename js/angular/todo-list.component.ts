@@ -26,7 +26,7 @@ import { TodoService } from './todo.service';
     </form>
 
     <ul>
-      <!-- track tells Angular how to identify a row across updates; it is
+      <!-- track tells Angular how to identify a row across updates. It is
            required, unlike the optional trackBy of *ngFor -->
       @for (todo of todos.todos(); track todo.id) {
         <li [class.done]="todo.done">
