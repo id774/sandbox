@@ -43,11 +43,13 @@ brew install perl
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `loadtest.pl`: a standalone load-generation script that forks the requested
-  number of busy-looping processes.
-- `hatena`: two scripts that post a URL to Hatena Bookmark, one with an empty
-  summary and one with a comment read from stdin.
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Path | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Perl. |
+| [`math`](math/) | Shared mathematical exercises implemented in Perl. |
+| [`loadtest.pl`](loadtest.pl) | Standalone load-generation script that forks the requested number of busy-looping processes. |
+| [`hatena`](hatena/) | Two scripts that post a URL to Hatena Bookmark, one with an empty summary and one with a comment from standard input. |

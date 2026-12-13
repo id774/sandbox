@@ -43,15 +43,23 @@ brew install openjdk
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `HashMapTest.java`, `HelloWorld.java`: standalone snippets — a `HashMap`
-  demo and hello world.
-- `javaee`: two generated Maven WAR projects (`mavenproject1`, `myfirstapp`)
-  trying out Java EE web-application packaging.
-- `javaiosample`: a small file-handling demo split across a main class and a
-  `FileHandler`.
-- `mahout`: shell scripts driving Apache Mahout/Hadoop text-processing
-  examples against Aozora Bunko text.
+### Cross-Language Exercises
+
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Java. |
+| [`math`](math/) | Shared mathematical exercises implemented in Java. |
+
+### Other Examples
+
+| Path | Description |
+| --- | --- |
+| [`HashMapTest.java`](HashMapTest.java) | Standalone HashMap demonstration. |
+| [`HelloWorld.java`](HelloWorld.java) | Standalone hello-world example. |
+| [`javaee`](javaee/) | Two generated Maven WAR projects (mavenproject1 and myfirstapp) exploring Java EE web-application packaging. |
+| [`javaiosample`](javaiosample/) | File-handling demonstration split across a main class and a FileHandler. |
+| [`mahout`](mahout/) | Shell scripts driving Apache Mahout and Hadoop text-processing examples against Aozora Bunko text. |

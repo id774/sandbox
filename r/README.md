@@ -43,16 +43,36 @@ R experiments covering plotting, statistics, and data handling.
 
 ## Layout
 
-Files directly under this directory are short scripts on language basics and file
-or network I/O.
+Files directly under this directory are short scripts on language basics and
+file or network I/O.
 
-Subdirectories group experiments by library or theme:
+### Cross-Language Exercises
 
-- Cross-language exercise sets: `basics` and `math`, described in the
-  repository [README](../README.md#the-basics-directory). The six files of the
-  `math` set sit among the older snippets already in `math`.
-- Plotting and mapping: `ggplot2`, `ggmap3`, `plot`
-- Statistics and analysis: `stats`, `igraph`, `MachineLearning`
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory). The six shared mathematical
+exercises are stored alongside older mathematical examples.
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in R. |
+| [`math`](math/) | Shared mathematical exercises implemented in R. |
+
+### Statistics and Analysis
+
+| Directory | Description |
+| --- | --- |
+| [`stats`](stats/) | Statistical analysis examples. |
+| [`igraph`](igraph/) | Graph analysis examples. |
+| [`MachineLearning`](MachineLearning/) | Machine learning examples. |
+
+### Plotting and Mapping
+
+| Directory | Description |
+| --- | --- |
+| [`ggplot2`](ggplot2/) | Plotting examples using ggplot2. |
+| [`ggmap3`](ggmap3/) | Mapping examples. |
+| [`plot`](plot/) | Plotting examples. |
 
 ## Notes
 

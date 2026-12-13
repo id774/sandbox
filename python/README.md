@@ -93,130 +93,173 @@ Python experiments, from small language exercises to library and framework trial
 ## Layout
 
 Files directly under this directory are single-topic exercises on language and
-standard library behavior, such as generators, argument forms, and date handling.
+standard library behavior, such as generators, argument forms, and date
+handling.
 
-Subdirectories group experiments by library or theme:
+### Cross-Language Exercises
 
-- Cross-language exercise sets: `basics` and `math`, described in the
-  repository [README](../README.md#the-basics-directory). The six files of the
-  `math` set sit among the older snippets already in `math`.
-- Finite-field arithmetic: `math/elliptic_curve_points.py` counts points on
-  `y^2 = x^3 - x` over four small prime fields, computes Frobenius traces
-  and local-factor denominators, and checks expected values and the Hasse bound.
-- Web frameworks and servers: `bottle`, `cherrypy`, `flask`, `web.py`,
-  `simplemeserv`, `apache2`, `xml-rpc`
-- Numeric and scientific: `numpy`, `scipy`, `pandas`, `statsmodels`, `talib`,
-  `simpy`, `mpi4py`
-- Numerical verification: `model_equivalence`, which compares two deterministic
-  model implementations with exact equality, numerical tolerances, fixed
-  scenarios, and independent invariants.
-- Migration judge validation: `migration_judge_validation`, which compares
-  three judges against 21 fixed process-observation cases and measures
-  false acceptance and false rejection with 16 unit tests.
-- Time-dependent low-rank approximation: `time_dependent_low_rank`, which
-  checks SVD truncation errors, sufficient ranks from uniform spectral decay
-  and nuclear-norm bounds, minimum ranks for fixed time-dependent matrices,
-  and fixed-basis versus optimal rank-one errors.
-- Matrix transform comparison: `matrix_transform_comparison`, which compares
-  dense matrix-vector products with shared sums and direct DFT with NumPy
-  FFT at four fixed input sizes using numerical tolerances.
-- Spectral reflectance reconstruction: `spectral_reconstruction`, which
-  compares observation matrix rank, nullity, and noise amplification under
-  three illumination conditions with equal total intensity.
-- Vocabulary selection optimization: `vocabulary_optimization`, which compares
-  exhaustive, frequency-based, and greedy selection by minimum token count
-  and lower-bound guarantees in three fixed cases with 16 built-in checks.
-- Boolean function influence: `boolean_function_influence`, which checks
-  variance, squared bit-flip influence, and degree conditions for the bit mean,
-  normalized sum, and odd-sized majority over all Boolean inputs.
-- Forced-mate reachability: `forced_mate_reachability`, which compares
-  path reachability with forced mate using finite-state retrograde analysis.
-- Recurrent-state quantization: `recurrent_quantization_error`, which compares
-  local MSE, error persistence, and final output error under fixed error
-  directions and quantization intervals.
-- Fixed Engram lookup: `engram_fixed_lookup`, which checks reference-table
-  byte equality and the effects of Backbone weight changes on scores and
-  `argmax` token selection.
-- Linear GradDiff unlearning: `grad_diff_linear`, which compares
-  forgetting loss and output RMS against a retrained linear regression model.
-- Two-region stochastic time series: `two_region_stochastic_process`, which
-  compares simulated integrated autocorrelation times and inter-region
-  correlations against continuous- and discrete-time reference values.
-- Two-state CTMC rate estimation: `ctmc_rate_estimation`, which compares
-  stationary failure occupancy and mean failure holding time and recovers
-  transition rates in three seeded cases with ten built-in checks.
-- Mathematics catalogue checking: `math_catalogue_check`, which compares
-  published family and manuscript counts with Lean formalization metadata.
-- Finite-resource computation: `finite_resource_reachability`, which checks
-  key-search estimates, integer representation bounds, and toy proof verification.
-- Agent context retention: `context_retention`, which compares newest-first
-  and required-first history selection under a fixed character budget.
-- Warning state updates: `warning_state` compares three rules for updating
-  warnings when reports arrive late, reports are corrected, or targets are
-  disabled and re-enabled. The experiment includes 14 unit tests.
-- Warning threshold comparison: `warning_threshold`, which compares single
-  and double thresholds using asymmetric error losses and switching costs,
-  with eleven built-in checks of decisions and cumulative expected losses.
-- Agent handoff validation: `agent_handoff_validation`, which checks required
-  JSON delivery fields before evaluating a fixed 30-day return window.
-- Agent workflow reliability: `agent_workflow_reliability`, which compares
-  conditional stage success, failure detection, repair success, and simulated
-  workflow completion rates against analytical probabilities.
-- Citation verification: `citation_contract`, which checks citation IDs, 
-  SHA-256-bound support reviews, and acceptance, review, or rejection outcomes.
-- WebAuthn validation: `webauthn_validation`, which checks assertion
-  signatures, credential ownership, request and session binding, challenge
-  use, and single-process concurrency with 21 tests.
-- Quantum shogi capacity projection: `quantum_shogi_hall`, which uses Hall
-  subset checks to remove unsupported piece-kind candidates.
-- Bell-pair SWAP entropy: `bell_swap_entropy`, which interleaves distant
-  Bell pairs using adjacent SWAP operations and checks prefix entropy and depth.
-- Commutator uncertainty residual: `commutator_uncertainty`, which checks
-  Robertson-Schrodinger residuals and state-dependent commutator bounds.
-- Personal data tracing: `personal_data_impact_trace`, which identifies
-  datasets recorded on a selected system and traces upstream transfers.
-- Generated-text attribute identification: `attribute_leakage`, which
-  compares total variation and binary-label identification accuracy under
-  fixed wording probabilities, label permutation, and phrase standardization.
-- Joint-observation information leakage: `joint_observation_leakage`, which
-  compares individual, joint, and conditional mutual information for four
-  fixed binary probability distributions.
-- Permission and dependency impact: `permission_dependency_impact`, which
-  compares writable resource scope and mandatory dependency outage scope
-  before and after fixed boundary changes.
-- Dependency graph counts: `dependency_graph_comparison`, which calculates
-  labeled simple undirected graph candidates and verifies edge counts for
-  complete and path graphs at fixed vertex counts.
-- Directed graph change measurement: `directed_graph_change_measurement`, which
-  compares Euclidean amplitude, signed edge-count changes, and exact added or
-  removed edges over four updates of a fixed directed binary graph.
-- Phase transport consistency: `phase_transport`, which checks cycle products
-  and non-tree edge residuals and compares local and global consistency on
-  periodic grids with 14 unit tests.
-- Particle structure measurement: `particle_structure`, which compares
-  centroid velocity and proximity-graph amplitude for fixed particle
-  transitions and one-step reciprocal and nonreciprocal interactions.
-- Capacity maintainability: `capacity_maintainability`, which calculates the
-  required initial capacity margin and maximum maintainable horizon under
-  bounded demand increases and capacity additions.
-- State burden: `state_burden`, which compares state convergence and burden
-  under decay, initial-state preservation, a forced fixed point, and
-  saturation.
-- Synaptic compensation: `synaptic_compensation`, which compares proportional
-  weight-update convergence and bounded output compensation in fixed cases.
-- Model release-delay cash flow: `model_release_cash_flow`, which verifies
-  three fictional monthly cash balances, the minimum liquidity condition,
-  and the effect of reducing the final month's compute payment.
-- Machine learning: `chainer`, `tensorflow`, `sklearn`, `machine-learning`,
-  `decision_tree`, `naivebayes`, `cluster`, `networkx`, `huggingface`
-- Text processing and NLP: `MeCab`, `CaboCha`, `nlp`, `text-mining`, `BeautifulSoup`, `langchain`
-- Plotting and imaging: `matplotlib`, `pylab`, `pil`
-- Data formats and messaging: `csv`, `json`, `config`, `email`, `sendgrid`
-- Databases and interop: `sqlalchemy`, `libvirt`, `r`, `temporal_memory`,
-  `sqlite_vec`, a binary-quantized vector search sample for sqlite-vec
-- Standard library and tooling: `doctest`, `nose`, `distutils`, `optparse`,
-  `subprocess`, `loadpath`
-- GUI and browser automation: `tkinter`, `webdriver`
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory). The six shared mathematical
+exercises are stored alongside older mathematical examples.
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Python. |
+| [`math`](math/) | Shared mathematical exercises implemented in Python. |
+
+### Mathematics and Numerical Computing
+
+| Path | Description |
+| --- | --- |
+| [`math/elliptic_curve_points.py`](math/elliptic_curve_points.py) | Counts elliptic-curve points over small prime fields and checks Frobenius traces, local-factor denominators, and the Hasse bound. |
+| [`boolean_function_influence`](boolean_function_influence/README.md) | Examines variance, squared bit-flip influence, and degree conditions for Boolean functions. |
+| [`matrix_transform_comparison`](matrix_transform_comparison/README.md) | Compares dense matrix-vector products with shared sums and direct DFT with NumPy FFT. |
+| [`spectral_reconstruction`](spectral_reconstruction/README.md) | Examines observation matrix rank, nullity, and noise amplification in spectral reflectance reconstruction. |
+| [`time_dependent_low_rank`](time_dependent_low_rank/README.md) | Examines SVD truncation errors, sufficient ranks, spectral decay, and fixed-basis versus optimal approximations for time-dependent matrices. |
+| [`phase_transport`](phase_transport/README.md) | Checks cycle products and non-tree edge residuals for local and global consistency on periodic grids. |
+| [`particle_structure`](particle_structure/README.md) | Compares centroid velocity and proximity-graph amplitude for particle transitions and reciprocal and nonreciprocal interactions. |
+| [`numpy`](numpy/) | Numerical arrays and array operations. |
+| [`scipy`](scipy/) | Scientific computing examples. |
+
+### Probability, Statistics, and Simulation
+
+| Directory | Description |
+| --- | --- |
+| [`ctmc_rate_estimation`](ctmc_rate_estimation/README.md) | Estimates transition rates from failure occupancy and failure holding time in a continuous-time Markov chain. |
+| [`two_region_stochastic_process`](two_region_stochastic_process/README.md) | Compares integrated autocorrelation times and inter-region correlations against continuous- and discrete-time references. |
+| [`statsmodels`](statsmodels/) | Statistical modeling examples. |
+| [`simpy`](simpy/) | Discrete-event simulation examples. |
+| [`talib`](talib/) | Technical analysis examples. |
+
+### Algorithms, Graph Theory, and Formalization
+
+| Directory | Description |
+| --- | --- |
+| [`forced_mate_reachability`](forced_mate_reachability/README.md) | Compares path reachability with forced mate through finite-state retrograde analysis. |
+| [`finite_resource_reachability`](finite_resource_reachability/README.md) | Checks key-search estimates, integer representation bounds, and toy proof verification. |
+| [`math_catalogue_check`](math_catalogue_check/README.md) | Compares published family and manuscript counts with Lean formalization metadata. |
+| [`dependency_graph_comparison`](dependency_graph_comparison/README.md) | Counts labeled simple undirected graph candidates and checks complete-graph and path-graph edge counts. |
+| [`directed_graph_change_measurement`](directed_graph_change_measurement/README.md) | Compares Euclidean amplitude, signed edge-count changes, and exact edge changes for directed binary graphs. |
+| [`networkx`](networkx/) | Graph analysis examples. |
+
+### Machine Learning
+
+| Directory | Description |
+| --- | --- |
+| [`chainer`](chainer/) | Chainer machine learning examples. |
+| [`tensorflow`](tensorflow/) | TensorFlow machine learning examples. |
+| [`sklearn`](sklearn/) | Scikit-learn machine learning examples. |
+| [`machine-learning`](machine-learning/) | Machine learning examples. |
+| [`decision_tree`](decision_tree/) | Decision tree examples. |
+| [`naivebayes`](naivebayes/) | Naive Bayes examples. |
+| [`cluster`](cluster/) | Clustering examples. |
+| [`huggingface`](huggingface/README.md) | Hugging Face examples. |
+| [`recurrent_quantization_error`](recurrent_quantization_error/README.md) | Compares local mean squared error, error persistence, and final output error under recurrent-state quantization. |
+| [`engram_fixed_lookup`](engram_fixed_lookup/README.md) | Checks reference-table byte equality and the effects of backbone weight changes on scores and argmax token selection. |
+| [`grad_diff_linear`](grad_diff_linear/README.md) | Compares forgetting loss and output root mean square against a retrained linear regression model. |
+| [`synaptic_compensation`](synaptic_compensation/README.md) | Compares proportional weight-update convergence and bounded output compensation. |
+
+### Information Theory and Quantum Information
+
+| Directory | Description |
+| --- | --- |
+| [`attribute_leakage`](attribute_leakage/README.md) | Compares total variation and binary-label identification accuracy under wording probabilities, label permutation, and phrase standardization. |
+| [`joint_observation_leakage`](joint_observation_leakage/README.md) | Compares individual, joint, and conditional mutual information for binary probability distributions. |
+| [`quantum_shogi_hall`](quantum_shogi_hall/README.md) | Uses Hall subset checks to remove unsupported piece-kind candidates. |
+| [`bell_swap_entropy`](bell_swap_entropy/README.md) | Interleaves distant Bell pairs with adjacent SWAP operations and checks prefix entropy and depth. |
+| [`commutator_uncertainty`](commutator_uncertainty/README.md) | Checks Robertson-Schrodinger residuals and state-dependent commutator bounds. |
+
+### Software Engineering and Verification
+
+| Directory | Description |
+| --- | --- |
+| [`model_equivalence`](model_equivalence/README.md) | Compares deterministic model implementations through exact equality, numerical tolerances, fixed scenarios, and independent invariants. |
+| [`migration_judge_validation`](migration_judge_validation/README.md) | Compares judges of process observations and measures false acceptance and false rejection. |
+| [`context_retention`](context_retention/README.md) | Compares newest-first and required-first history selection under a character budget. |
+| [`warning_state`](warning_state/README.md) | Compares warning-state updates when reports arrive late, are corrected, or targets are disabled and re-enabled. |
+| [`warning_threshold`](warning_threshold/README.md) | Compares single and double warning thresholds under asymmetric error losses and switching costs. |
+| [`agent_handoff_validation`](agent_handoff_validation/README.md) | Checks required JSON delivery fields before evaluating a fixed return window. |
+| [`agent_workflow_reliability`](agent_workflow_reliability/README.md) | Compares conditional stage success, failure detection, repair success, and simulated completion rates with analytical probabilities. |
+| [`citation_contract`](citation_contract/README.md) | Checks citation identifiers, SHA-256-bound support reviews, and acceptance, review, or rejection outcomes. |
+| [`capacity_maintainability`](capacity_maintainability/README.md) | Calculates the required initial capacity margin and maximum maintainable horizon under bounded changes in demand and capacity. |
+| [`state_burden`](state_burden/README.md) | Compares state convergence and burden under decay, initial-state preservation, a forced fixed point, and saturation. |
+| [`model_release_cash_flow`](model_release_cash_flow/README.md) | Compares fictional monthly cash balances, minimum liquidity, and the effects of changes in compute payments when a release is delayed. |
+
+### Security and Privacy
+
+| Directory | Description |
+| --- | --- |
+| [`webauthn_validation`](webauthn_validation/README.md) | Checks assertion signatures, credential ownership, request and session binding, challenge use, and single-process concurrency. |
+| [`personal_data_impact_trace`](personal_data_impact_trace/README.md) | Identifies datasets recorded on a selected system and traces upstream transfers. |
+| [`permission_dependency_impact`](permission_dependency_impact/README.md) | Compares writable resource scope and mandatory dependency outage scope before and after boundary changes. |
+
+### Web Frameworks and Servers
+
+| Directory | Description |
+| --- | --- |
+| [`bottle`](bottle/) | Bottle web framework examples. |
+| [`cherrypy`](cherrypy/) | CherryPy web framework examples. |
+| [`flask`](flask/) | Flask web framework examples. |
+| [`web.py`](web.py/) | web.py framework examples. |
+| [`simplemeserv`](simplemeserv/) | Server examples. |
+| [`apache2`](apache2/) | Apache HTTP Server integration examples. |
+| [`xml-rpc`](xml-rpc/) | XML-RPC examples. |
+
+### Data Processing, Databases, and Interoperability
+
+| Directory | Description |
+| --- | --- |
+| [`pandas`](pandas/) | Tabular data processing examples. |
+| [`csv`](csv/) | CSV data examples. |
+| [`json`](json/) | JSON data examples. |
+| [`config`](config/) | Configuration data examples. |
+| [`sqlalchemy`](sqlalchemy/) | SQLAlchemy database examples. |
+| [`sqlite_vec`](sqlite_vec/README.md) | Binary-quantized vector search using sqlite-vec. |
+| [`temporal_memory`](temporal_memory/README.md) | SQLite-backed temporal state history and reconstruction of the state valid at a given time. |
+| [`r`](r/) | Python and R interoperability examples. |
+
+### Natural Language and Text Processing
+
+| Directory | Description |
+| --- | --- |
+| [`MeCab`](MeCab/) | MeCab morphological analysis examples. |
+| [`CaboCha`](CaboCha/) | CaboCha dependency parsing examples. |
+| [`nlp`](nlp/) | Natural language processing examples. |
+| [`text-mining`](text-mining/) | Text mining examples. |
+| [`BeautifulSoup`](BeautifulSoup/) | HTML parsing examples. |
+| [`langchain`](langchain/README.md) | LangChain examples. |
+| [`vocabulary_optimization`](vocabulary_optimization/README.md) | Compares exhaustive, frequency-based, and greedy vocabulary selection through minimum token counts and lower-bound guarantees. |
+
+### Visualization and Imaging
+
+| Directory | Description |
+| --- | --- |
+| [`matplotlib`](matplotlib/) | Matplotlib plotting examples. |
+| [`pylab`](pylab/) | Pylab plotting examples. |
+| [`pil`](pil/) | Image processing examples using PIL. |
+
+### Standard Library and Development Tools
+
+| Directory | Description |
+| --- | --- |
+| [`doctest`](doctest/) | Doctest examples. |
+| [`nose`](nose/) | Nose testing examples. |
+| [`distutils`](distutils/) | Distutils examples. |
+| [`optparse`](optparse/) | Command-line option parsing examples. |
+| [`subprocess`](subprocess/) | Subprocess examples. |
+| [`loadpath`](loadpath/) | Module search path examples. |
+
+### System Integration and Automation
+
+| Directory | Description |
+| --- | --- |
+| [`email`](email/) | Email handling examples. |
+| [`sendgrid`](sendgrid/) | SendGrid integration examples. |
+| [`libvirt`](libvirt/) | Libvirt integration examples. |
+| [`mpi4py`](mpi4py/) | Message passing with mpi4py. |
+| [`tkinter`](tkinter/) | Tkinter GUI examples. |
+| [`webdriver`](webdriver/) | Browser automation examples using WebDriver. |
 
 ## Notes
 

@@ -42,6 +42,7 @@ brew install openjdk
 
 ## Layout
 
-- `tutorial.sh`: downloads and unpacks the Apache Pig tutorial archive.
-- `tutorial-run.sh`: runs the tutorial's `script1` job locally and prints its
-  result.
+| File | Description |
+| --- | --- |
+| [`tutorial.sh`](tutorial.sh) | Downloads and unpacks the Apache Pig tutorial archive. |
+| [`tutorial-run.sh`](tutorial-run.sh) | Runs the tutorial's script1 job locally and prints its result. |

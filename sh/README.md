@@ -60,24 +60,43 @@ on, as `doc/POLICY.md` says of anything already written.
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory). Its four exercises print the
-  same output as every other `basics` directory, and the POSIX constraint is
-  visible in how they reach it: the Fibonacci numbers accumulate in one
-  variable for want of an array, the quicksort keeps each call's pivot off the
-  next through the subshell of a command substitution for want of `local`, and
-  the word count goes to `sort` and `uniq` for want of an associative array.
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory). The same constraint shows again:
-  the sieve rebuilds a candidate string once per prime for want of an array of
-  flags, and the matrix pastes its row and column into a variable name through
-  `eval` for want of a subscript.
-- `hadoop`, `shunit2`: scripts written against one particular tool.
-- `git_reset_history.sh`: the Git commands that reduce a repository's history to
-  one Initial commit without deleting the repository. It rewrites history, so it
-  belongs against a disposable repository only.
-- `llama_kv_cache_benchmark.sh`: the two `llama-bench` runs that compare an F16
-  KV cache with a Q8_0 one.
+### Cross-Language Exercises
+
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory). The POSIX implementations
+deliberately avoid arrays and other non-POSIX features.
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in POSIX sh. |
+| [`math`](math/) | Shared mathematical exercises implemented in POSIX sh. |
+
+### Tools and System Operations
+
+| Path | Description |
+| --- | --- |
+| [`hadoop`](hadoop/) | Scripts written for Hadoop. |
+| [`shunit2`](shunit2/) | Scripts written for shUnit2. |
+| [`git_reset_history.sh`](git_reset_history.sh) | Demonstrates Git history replacement on a disposable repository only. |
+| [`llama_kv_cache_benchmark.sh`](llama_kv_cache_benchmark.sh) | Compares F16 and Q8_0 KV cache configurations in two llama-bench runs. |
+| [`chatgpt_export.sh`](chatgpt_export.sh) | Copies Markdown files from exported conversation folders into a flat output directory after removing numeric name prefixes. |
+| [`shellshock.sh`](shellshock.sh) | Historical probe for the Bash Shellshock vulnerability (CVE-2014-6271). |
+
+### Shell Behavior
+
+| File | Description |
+| --- | --- |
+| [`batch.sh`](batch.sh) | Splits the output of a function into arguments and processes them one by one. |
+| [`shebang.sh`](shebang.sh) | Demonstrates tracing of positional parameters with Bash shebang options. |
+
+In the shared programming exercises, the Fibonacci numbers accumulate in a
+variable rather than an array, quicksort isolates each call through a command
+substitution, and word counting uses `sort` and `uniq`. In the mathematical
+exercises, the sieve rebuilds a candidate string for each prime, and the matrix
+example uses `eval` with variable names derived from row and column indices.
+The standalone historical scripts may have different shell requirements, as
+recorded in their source headers.
 
 ## Notes
 

@@ -37,6 +37,10 @@ brew install --cask basictex
 
 ## Layout
 
-- `ex2.tex`, `ex3.tex`, `ja.tex`, `ja2.tex`: standalone documents exercising
-  Japanese typesetting and math notation.
-- `templates/presentations`: two Beamer presentation templates.
+| Path | Description |
+| --- | --- |
+| [`ex2.tex`](ex2.tex) | Standalone example of Japanese typesetting or mathematical notation. |
+| [`ex3.tex`](ex3.tex) | Standalone example of Japanese typesetting or mathematical notation. |
+| [`ja.tex`](ja.tex) | Standalone example of Japanese typesetting or mathematical notation. |
+| [`ja2.tex`](ja2.tex) | Standalone example of Japanese typesetting or mathematical notation. |
+| [`templates/presentations`](templates/presentations/) | Two Beamer presentation templates. |

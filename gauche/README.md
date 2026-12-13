@@ -38,15 +38,35 @@ brew install gauche
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `cat.scm`, `fizzbuzz.scm`, `printarg.scm`, `weekday-name.scm`, `square.scm`,
-  `fact-iter.scm`, `test-square.scm`: standalone scripting exercises — `cat`,
-  FizzBuzz, printing arguments, a weekday lookup, a square helper and its
-  test, and an iterative factorial.
-- `extent.scm`, `method.scm`, `next-method.scm`, `object.scm`, `slot.scm`:
-  exercises of Gauche's object system — a closure acting as an object,
-  generic methods, specializing a method with `next-method`, a class with
-  init keywords, and a virtual slot backed by accessor procedures.
+### Cross-Language Exercises
+
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Gauche. |
+| [`math`](math/) | Shared mathematical exercises implemented in Gauche. |
+
+### Standalone Scripting Examples
+
+| File | Description |
+| --- | --- |
+| [`cat.scm`](cat.scm) | Implements a cat-like utility. |
+| [`fizzbuzz.scm`](fizzbuzz.scm) | Standalone FizzBuzz example. |
+| [`printarg.scm`](printarg.scm) | Prints command-line arguments. |
+| [`weekday-name.scm`](weekday-name.scm) | Looks up weekday names. |
+| [`square.scm`](square.scm) | Defines a square helper. |
+| [`test-square.scm`](test-square.scm) | Tests the square helper. |
+| [`fact-iter.scm`](fact-iter.scm) | Iterative factorial example. |
+
+### Object System
+
+| File | Description |
+| --- | --- |
+| [`extent.scm`](extent.scm) | Demonstrates a closure acting as an object. |
+| [`method.scm`](method.scm) | Demonstrates generic methods. |
+| [`next-method.scm`](next-method.scm) | Demonstrates method specialization with next-method. |
+| [`object.scm`](object.scm) | Demonstrates a class with initialization keywords. |
+| [`slot.scm`](slot.scm) | Demonstrates a virtual slot backed by accessor procedures. |

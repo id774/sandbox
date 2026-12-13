@@ -78,15 +78,13 @@ that separate proof generation from proof validation.
 These standalone examples use only Lean itself and do not depend on Mathlib.
 Each source file records the Lean version used for that sample's validation.
 
-- `finite_examples.lean`: proves three concrete `Nat` addition examples with
-  `rfl`.
-- `universal.lean`: proves `n + 0 = n` for every `Nat` and prints its axiom
-  dependencies.
-- `invalid.lean`: intentionally attempts to prove the false statement
-  `n + 1 = n` with `rfl`. Lean is expected to reject it.
-- `sorry_example.lean`: intentionally uses `sorry` to admit the same false
-  statement and prints the resulting `sorryAx` dependency.
-- [`lemma_dependency/`](lemma_dependency/README.md): compares equality-based proof reuse, the intentional failure after weakening a lemma to an inequality, a counterexample, and a repaired proof.
+| Path | Description |
+| --- | --- |
+| [`finite_examples.lean`](finite_examples.lean) | Proves three concrete Nat addition examples with rfl. |
+| [`universal.lean`](universal.lean) | Proves n + 0 = n for every Nat and prints the axiom dependencies. |
+| [`invalid.lean`](invalid.lean) | Intentionally attempts to prove the false statement n + 1 = n with rfl. Lean is expected to reject it. |
+| [`sorry_example.lean`](sorry_example.lean) | Uses sorry to admit the same false statement and prints the resulting sorryAx dependency. |
+| [`lemma_dependency`](lemma_dependency/README.md) | Compares equality-based proof reuse, the intentional failure after weakening a lemma to an inequality, a counterexample, and a repaired proof. |
 
 Run the positive examples from this directory with:
 

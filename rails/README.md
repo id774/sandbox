@@ -41,9 +41,10 @@ gem install rails
 
 ## Layout
 
-- `3.0/hoge`: a generated Rails 3.0 application (`app/controllers`,
-  `app/helpers`, `app/models`, `app/views`, plus `Gemfile`, `config`, `db`,
-  and the rest of a standard Rails tree), left with the layout the generator
-  produced, per `doc/POLICY.md` Section 3.4.
-- `rake`: a standalone Rake task, `extract_fixtures.rake`, that dumps a
-  database's tables to fixture files.
+| Directory | Description |
+| --- | --- |
+| [`3.0/hoge`](3.0/hoge/README) | Generated Rails 3.0 application with controllers, helpers, models, views, Gemfile, configuration, database files, and the remaining standard Rails tree. |
+| [`rake`](rake/) | Standalone Rake task (extract_fixtures.rake) that dumps database tables to fixture files. |
+
+The generated application retains its original layout in accordance with
+Section 2.3.3 of `doc/POLICY.md`.

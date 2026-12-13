@@ -43,13 +43,31 @@ xcode-select --install
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `alias.cpp`, `class1.cpp`, `heepsort.cpp`, `hello.cpp`, `sort.cpp`,
-  `std-split.cpp`: standalone language snippets — a type alias, a class
-  example, a heap sort, hello world, a sort, and splitting a string.
-- `python`: a Python C extension module (`myupper`), built with `distutils`.
-- `ruby`: three Ruby C/C++ extensions (`ext`, `human`, `sort`), each with its
-  own `extconf.rb` and test script.
+### Cross-Language Exercises
+
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in C++. |
+| [`math`](math/) | Shared mathematical exercises implemented in C++. |
+
+### Standalone Examples
+
+| File | Description |
+| --- | --- |
+| [`alias.cpp`](alias.cpp) | Demonstrates a type alias. |
+| [`class1.cpp`](class1.cpp) | Demonstrates a class. |
+| [`heepsort.cpp`](heepsort.cpp) | Heap sort example. |
+| [`hello.cpp`](hello.cpp) | Hello-world example. |
+| [`sort.cpp`](sort.cpp) | Sorting example. |
+| [`std-split.cpp`](std-split.cpp) | Splits a string. |
+
+### Language Interoperability
+
+| Directory | Description |
+| --- | --- |
+| [`python`](python/) | Python C extension module (myupper) built with distutils. |
+| [`ruby`](ruby/) | Three native Ruby C/C++ extensions (ext, human, sort), each with its own extconf.rb and test script. |

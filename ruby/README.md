@@ -46,28 +46,129 @@ Ruby experiments, from language exercises to gem trials and small applications.
 Files directly under this directory are single-topic exercises on language and
 core library behavior, such as blocks, closures, and string handling.
 
-Subdirectories group experiments by library or theme:
+### Cross-Language Exercises
 
-- Cross-language exercise sets: `basics` and `math`, described in the
-  repository [README](../README.md#the-basics-directory). The six files of the
-  `math` set sit among the older snippets already in `math`.
-- Web frameworks and applications: `rails`, `sinatra`, `rack`, `activerecord`
-- Scraping and feeds: `anemone`, `cosmicrawler`, `nokogiri`, `scraping`,
-  `open-uri`, `rss`, `mixi2rss`
-- External service clients: `facebook`, `github_twitter_bot`,
-  `streaming_api`, `tfav2httm`, `sagawa`, `stock`
-- Infrastructure and daemons: `aws`, `bluemix`, `hadoop`, `fluentd`,
-  `eventmachine`, `daemon`, `monitor`, `sysadmin`, `log`
-- Data stores and serialization: `mongo`, `redis`, `cassandra`, `csv`, `json`,
-  `xml`, `yaml`, `msgpack`, `excel`
-- Language features: `enumerable`, `lambda`, `lazy`, `unique-symbol`,
-  `narray`
-- Text processing and machine learning: `MeCab`, `CaboCha`, `okura`,
-  `text-mining`, `machine-learning`, `naivebayes`
-- Mail: `mail`, `tmail`
-- Testing frameworks: `rspec`, `minitest`
-- Interop and miscellany: `python`, `rsruby`, `graphviz`, `automaticruby`,
-  `bugs`, `etc`, `old`
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory). The six shared mathematical
+exercises are stored alongside older mathematical examples.
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Ruby. |
+| [`math`](math/) | Shared mathematical exercises implemented in Ruby. |
+
+### Web Frameworks and Applications
+
+| Directory | Description |
+| --- | --- |
+| [`rails`](rails/) | Rails examples. |
+| [`sinatra`](sinatra/) | Sinatra examples. |
+| [`rack`](rack/) | Rack examples. |
+| [`activerecord`](activerecord/) | Active Record examples. |
+
+### Scraping and Feeds
+
+| Directory | Description |
+| --- | --- |
+| [`anemone`](anemone/) | Anemone crawling examples. |
+| [`cosmicrawler`](cosmicrawler/) | Cosmicrawler examples. |
+| [`nokogiri`](nokogiri/) | Nokogiri parsing examples. |
+| [`scraping`](scraping/) | Web scraping examples. |
+| [`open-uri`](open-uri/) | OpenURI examples. |
+| [`rss`](rss/) | RSS examples. |
+| [`mixi2rss`](mixi2rss/) | Mixi-to-RSS examples. |
+
+### External Service Clients
+
+| Directory | Description |
+| --- | --- |
+| [`facebook`](facebook/) | Facebook integration examples. |
+| [`github_twitter_bot`](github_twitter_bot/) | GitHub and Twitter bot examples. |
+| [`streaming_api`](streaming_api/) | Streaming API examples. |
+| [`tfav2httm`](tfav2httm/) | Examples in the tfav2httm collection. |
+| [`sagawa`](sagawa/) | Sagawa service integration examples. |
+| [`stock`](stock/) | Stock data examples. |
+
+### Infrastructure and Daemons
+
+| Directory | Description |
+| --- | --- |
+| [`aws`](aws/) | AWS integration examples. |
+| [`bluemix`](bluemix/) | Bluemix integration examples. |
+| [`hadoop`](hadoop/) | Hadoop integration examples. |
+| [`fluentd`](fluentd/) | Fluentd examples. |
+| [`eventmachine`](eventmachine/) | EventMachine examples. |
+| [`daemon`](daemon/) | Daemon examples. |
+| [`monitor`](monitor/) | Monitoring examples. |
+| [`sysadmin`](sysadmin/) | System administration examples. |
+| [`log`](log/) | Logging examples. |
+
+### Data Stores and Serialization
+
+| Directory | Description |
+| --- | --- |
+| [`mongo`](mongo/) | MongoDB examples. |
+| [`redis`](redis/) | Redis examples. |
+| [`cassandra`](cassandra/) | Cassandra examples. |
+| [`csv`](csv/) | CSV examples. |
+| [`json`](json/) | JSON examples. |
+| [`xml`](xml/) | XML examples. |
+| [`yaml`](yaml/) | YAML examples. |
+| [`msgpack`](msgpack/) | MessagePack examples. |
+| [`excel`](excel/) | Excel data examples. |
+
+### Language Features and Numerical Arrays
+
+| Directory | Description |
+| --- | --- |
+| [`enumerable`](enumerable/) | Enumerable examples. |
+| [`lambda`](lambda/) | Lambda examples. |
+| [`lazy`](lazy/) | Lazy evaluation examples. |
+| [`unique-symbol`](unique-symbol/) | Unique symbol examples. |
+| [`narray`](narray/) | Numerical array examples. |
+
+### Text Processing and Machine Learning
+
+| Directory | Description |
+| --- | --- |
+| [`MeCab`](MeCab/) | MeCab morphological analysis examples. |
+| [`CaboCha`](CaboCha/) | CaboCha dependency parsing examples. |
+| [`okura`](okura/) | Okura text processing examples. |
+| [`text-mining`](text-mining/) | Text mining examples. |
+| [`machine-learning`](machine-learning/) | Machine learning examples. |
+| [`naivebayes`](naivebayes/) | Naive Bayes examples. |
+
+### Mail
+
+| Directory | Description |
+| --- | --- |
+| [`mail`](mail/) | Mail examples. |
+| [`tmail`](tmail/) | TMail examples. |
+
+### Testing Frameworks
+
+| Directory | Description |
+| --- | --- |
+| [`rspec`](rspec/) | RSpec examples. |
+| [`minitest`](minitest/) | Minitest examples. |
+
+### Language Interoperability and Visualization
+
+| Directory | Description |
+| --- | --- |
+| [`python`](python/) | Ruby and Python interoperability examples. |
+| [`rsruby`](rsruby/) | Ruby and R interoperability examples. |
+| [`graphviz`](graphviz/) | Graphviz examples. |
+
+### Other Examples and Historical Material
+
+| Directory | Description |
+| --- | --- |
+| [`automaticruby`](automaticruby/) | AutomaticRuby examples. |
+| [`bugs`](bugs/) | Examples of bugs. |
+| [`etc`](etc/) | Miscellaneous examples. |
+| [`old`](old/) | Historical examples. |
 
 ## Notes
 

@@ -347,6 +347,13 @@ structure, and the authoritative documents a contributor or operator needs to
 find. It does not duplicate detailed specifications whose source of truth is
 elsewhere.
 
+Describe the repository at a level of abstraction appropriate to its overall
+purpose. Prefer stable descriptions of its responsibilities, capabilities,
+and subject areas over enumerations of individual implementations.
+
+Keep detailed inventories and implementation-specific information in the
+local documentation responsible for those contents.
+
 #### 1.13.2 Local Documentation
 
 Behavior, interfaces, constraints, or operating information that applies only
@@ -354,6 +361,13 @@ to one component, directory, tool, language, or other local scope is documented
 at the narrowest stable location where a reader working in that scope will find
 it. A local README is appropriate when that local scope is a directory or
 component.
+
+Local documentation is responsible for describing and indexing the contents
+within its own scope. Changes to those contents are reflected in the
+responsible local documentation.
+
+Update higher-level documentation only when a change affects information
+that the higher-level documentation is responsible for maintaining.
 
 #### 1.13.3 Local Constraints
 
@@ -371,6 +385,26 @@ copy.
 This policy states repository-wide implementation and maintenance rules. It
 does not duplicate product, domain, component, protocol, interface, or
 repository-specific specifications whose source of truth belongs elsewhere.
+
+#### 1.13.5 Documentation Navigation
+
+Separate explanatory prose from indexes used to locate documents,
+directories, and implementations. Explanatory prose describes concepts,
+responsibilities, relationships, and technical characteristics. Indexes
+provide organized navigation to the corresponding contents.
+
+Prefer navigation through the documentation hierarchy over direct links
+from higher-level documents to individual implementations. Direct references
+are appropriate when the referenced material is necessary to understand
+the explanation.
+
+Use repository-relative links for destinations within the repository.
+Prefer the README responsible for the referenced content when one exists.
+Otherwise, link to the corresponding directory or file.
+
+Keep navigation consistent with the actual repository structure. Update
+references when their destinations change, and preserve existing section
+anchors when reorganizing documentation wherever practical.
 
 ### 1.14 Pull Request Scope and History
 
@@ -545,16 +579,47 @@ repository-authored documentation added alongside it still follows Section
 
 #### 2.3.4 Repository README
 
-The root README describes the repository's purpose, its current top-level
-directories and what each one is for, its current cross-language experiment
-sets and the concrete exercises they contain, and how to navigate it. It is the
-current inventory of what the repository holds.
+The root README describes the repository's purpose, the academic and
+technical subject areas represented by its contents, its overall structure,
+and how to navigate its documentation and examples.
+
+Describe the subject areas through the problems, concepts, methods, and
+technical questions explored in the repository. Keep these descriptions
+independent of the names and locations of individual experiments. Do not
+include inventories of individual implementations or links to individual
+experiments in the subject area descriptions.
+
+Provide a table indexing the current top-level directories. Each entry
+identifies the directory, links to its documentation or directory, and
+summarizes what it contains.
+
+The root README is the authoritative location for the specifications of
+the shared cross-language experiment sets and their concrete exercises.
+
+Adding, changing, or removing an individual experiment does not require
+an update to the root README unless it changes the repository-level
+description, subject coverage, directory structure, or shared specifications.
 
 #### 2.3.5 Directory README
 
 Each top-level directory organized around a language, platform, or technology
-has a README that describes what that directory represents, what the directory
-itself contains, and any constraint local to that directory.
+has a README that introduces its subject, explains its relevant technical
+characteristics, describes the contents of the directory, and states any
+constraint local to that directory.
+
+The technical explanation and the index of repository contents serve
+different purposes and are maintained separately within the README.
+
+The directory README maintains the index of the implementations, libraries,
+experiments, and other examples within its scope. Organize this index under
+a Layout section using the tables specified in Section 2.3.8.
+
+Keep detailed experiment specifications, execution requirements, procedures,
+expected results, and limitations in the documentation responsible for
+each individual experiment.
+
+When an example is added, removed, relocated, or materially changed,
+update the corresponding directory index to reflect the change.
 
 #### 2.3.6 Local Constraints
 
@@ -571,6 +636,39 @@ it uses, or what output it produces, has exactly one authoritative statement,
 in the README responsible for it under Sections 2.3.4 and 2.3.5. This document
 does not restate or duplicate that detail. It states only the rule that such
 detail belongs to a README and not to this document.
+
+#### 2.3.8 Directory Indexes
+
+Use Markdown tables to index directory contents in the root README and
+the top-level language, platform, and technology READMEs.
+
+Each table has two columns. The first identifies the referenced content
+and provides its link. The second describes what the content contains
+or demonstrates.
+
+Use Directory as the first column heading for directories, File for
+individual files, and Path when both kinds of entry appear in the same
+table. Use Description as the second column heading.
+
+For a directory with its own README, link to that README. For a directory
+without a README, link to the directory itself. For an individual file,
+link to that file.
+
+Group related entries by subject when the number or diversity of entries
+makes a single table difficult to navigate. Use separate headings and
+tables for those groups. Small directories may use a single table without
+additional classification.
+
+List each indexed item once unless an additional reference is necessary
+for navigation or technical explanation.
+
+Descriptions state the purpose or technical content of the indexed item.
+Keep detailed specifications, dependency versions, experimental conditions,
+and verification results in the responsible local documentation.
+
+Maintain the indexes as part of changes to the contents they describe.
+Check that index entries match the repository contents and that their
+links resolve.
 
 ### 2.4 Source Code
 

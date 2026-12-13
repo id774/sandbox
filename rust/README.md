@@ -35,10 +35,12 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `rust_1_99`: standalone samples of APIs that became stable in Rust 1.99.0,
-  covering C variadics, `NonNull` ownership transfer for `Box` and `Vec`, and
-  owned lossy UTF-8 conversion.
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Rust. |
+| [`math`](math/) | Shared mathematical exercises implemented in Rust. |
+| [`rust_1_99`](rust_1_99/) | Standalone samples of APIs stabilized in Rust 1.99.0, covering C variadics, NonNull ownership transfer for Box and Vec, and owned lossy UTF-8 conversion. |

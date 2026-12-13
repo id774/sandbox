@@ -46,151 +46,138 @@ policy-driven collection of reusable tools.
 
 ## 2. Areas of Exploration
 
-The following areas describe the contents by subject rather than by programming
-language. A single experiment may belong to several areas. The linked examples
-illustrate the scope of each area, while the directory READMEs provide more
-detailed indexes of the individual implementations.
+The following areas describe the repository by subject rather than by
+implementation language. They explain the problems and methods represented by
+its contents. The directory indexes in Section 3 and the corresponding local
+READMEs provide navigation to individual implementations. A single experiment
+may contribute to more than one subject area.
 
 ### 2.1 Programming Languages
 
-The language directories provide examples of syntax, functions, control flow,
-types, object models, and standard library facilities. Implementations of the
-same exercises make it possible to examine how different languages express
-iteration, recursion, collection processing, and arithmetic. Additional
-examples investigate language-specific facilities, such as object and method
-behavior in [Gauche](gauche/README.md) and newly stabilized standard library
-APIs in [Rust](rust/rust_1_99/).
+The programming examples examine how different languages represent values,
+express control flow, define functions, and organize data. They illustrate type
+systems, object models, recursion, iteration, collection processing, and
+standard library facilities. Implementing the same tasks in different languages
+makes it possible to compare their expressive features and implementation
+idioms while holding the computational problem constant.
 
 ### 2.2 Algorithms and Data Structures
 
-The examples implement sorting, word counting, prime generation, integer
-algorithms, and other deterministic computational procedures. Related
-experiments examine reachability in [forced-mate positions](python/forced_mate_reachability/)
-and under [finite computational resources](python/finite_resource_reachability/).
-[Graph analysis](r/igraph/) and
-[dependency graph comparison](python/dependency_graph_comparison/) extend these
-examples to relationships among connected elements and the consequences of
-changes to those relationships.
+The algorithmic examples cover sorting, frequency counting, prime generation,
+integer computation, and the representation of relationships in graphs. They
+examine the distinction between finding a possible sequence of operations and
+establishing that a result can be reached under specified constraints.
+Graph-based experiments also investigate how the arrangement of connections and
+changes to those connections affect structural properties.
 
 ### 2.3 Mathematics and Numerical Computing
 
-Mathematical examples cover integer arithmetic, matrix operations, determinants,
-modular exponentiation, and finite-field calculations. Experiments using
-numerical libraries examine how mathematical formulations and computational
-methods affect the results of an implementation. Examples include
-[matrix transform comparison](python/matrix_transform_comparison/),
-[time-dependent low-rank approximation](python/time_dependent_low_rank/), and
-[spectral reflectance reconstruction](python/spectral_reconstruction/). They
-address questions such as computational equivalence, approximation, and the
-relationship between available observations and the recovery of unknown values.
+Mathematical experiments cover integer and finite-field arithmetic, linear
+algebra, numerical approximation, and the comparison of computational
+formulations. They examine how mathematical properties are expressed through
+algorithms and how alternative formulations affect computational cost,
+numerical accuracy, and the conditions under which solutions can be obtained. A
+central distinction is that between mathematical equivalence and numerical
+agreement, together with the relationship between available observations and
+the identifiability of unknown quantities.
 
 ### 2.4 Probability, Statistics and Data Analysis
 
-The Python and R directories contain examples of statistical analysis, data
-processing, and visualization, including implementations using
-[statsmodels](python/statsmodels/) and [R's statistical facilities](r/stats/).
-Individual experiments examine
-[two-region stochastic processes](python/two_region_stochastic_process/) and
-[continuous-time Markov chain rate estimation](python/ctmc_rate_estimation/).
-They use specified models and observations to examine the properties of
-stochastic processes and statistical estimation.
+Statistical examples address the representation and analysis of data,
+stochastic processes, estimation, and the comparison of theoretical quantities
+with simulated observations. They examine how dependence between variables,
+temporal correlation, observation conditions, and model assumptions affect the
+quantities that can be estimated. Statistical calculations and visualizations
+support the interpretation of results within the limits of the data and models
+used.
 
 ### 2.5 Machine Learning and Information Science
 
-The repository contains machine learning and natural language processing
-examples, including implementations using [scikit-learn](python/sklearn/),
-[TensorFlow](python/tensorflow/), and [MeCab](python/MeCab/). More focused
-experiments investigate [recurrent-state quantization](python/recurrent_quantization_error/),
-[linear unlearning](python/grad_diff_linear/),
-[vocabulary selection](python/vocabulary_optimization/), and
-[information leakage through joint observations](python/joint_observation_leakage/).
-Quantum information examples include
-[Bell-pair entropy under SWAP operations](python/bell_swap_entropy/) and
-[commutator uncertainty](python/commutator_uncertainty/).
+The examples cover learning algorithms, natural language processing,
+representation, and the use of information in computational models. Experiments
+examine how quantization, changes to model parameters, feature or vocabulary
+selection, and the dependence between observations affect outputs or the
+information that can be recovered. Quantum information examples investigate
+relationships between state representations, operations, entropy, and
+uncertainty. The scope of each experiment is defined by its model and
+evaluation conditions.
 
 ### 2.6 Formal Methods and Mathematical Logic
 
-The [Lean examples](lean/README.md) illustrate the distinction between checking
-concrete cases, proving a general mathematical statement, rejecting an invalid
-proof, and admitting a statement through an unproved assumption. The
-[lemma dependency experiment](lean/lemma_dependency/) examines how changing a
-lemma affects the availability of subsequent proofs and how a counterexample
-can establish the limits of a proposed statement. These examples complement the
-numerical experiments by examining logical validity through formal proof
-checking rather than numerical agreement alone.
+Formal proof examples examine the distinction between checking particular cases
+and establishing a general mathematical statement. They illustrate how proof
+obligations, assumptions, dependencies between lemmas, and counterexamples
+determine whether a conclusion follows from the stated premises. These examples
+complement numerical verification by examining logical validity through formal
+proof checking.
 
 ### 2.7 Systems Programming and Security
 
-The C and shell directories contain examples involving processes, sockets,
-interprocess communication, system behavior, and historical security probes.
-The [C directory](c/README.md) also includes a standalone cryptographic format
-verification experiment. Other examples investigate
-[WebAuthn assertion validation](python/webauthn_validation/),
-[authorization acceptance criteria](js/authorization_acceptance_gate/), and
-[permission and dependency impact](python/permission_dependency_impact/).
-These experiments examine the conditions under which a system operation,
-security check, or authorization decision is valid.
+The systems examples examine processes, communication between programs,
+operating system facilities, and interactions with system resources. Security
+examples investigate the conditions under which authentication, authorization,
+cryptographic format validation, and access restrictions are valid. They
+illustrate the importance of checking the relationship between an operation,
+its inputs, the identity performing it, and the resources or state it can
+affect.
 
 ### 2.8 Web Technologies and Application Development
 
-The [JavaScript directory](js/README.md) contains browser examples, server-side
-implementations, and samples of both historical and newer web frameworks. Its
-framework comparison distinguishes rendering approaches, application state,
-routing, execution environments, and the roles of client-side and server-side
-components. The repository also contains Python and Ruby web framework examples,
-Java enterprise application examples, and generated Rails and Play projects.
+The application examples cover client-side and server-side programming, browser
+interaction, request handling, routing, rendering, and application state.
+Comparisons of web frameworks examine how responsibility is distributed between
+the client, the server, and the execution environment. Historical and more
+recent examples illustrate different approaches to application structure and
+the evolution of development practices.
 
 ### 2.9 Software Engineering
 
-Several experiments examine the correctness of software processes and the
-criteria used to evaluate changes. Examples include
-[model equivalence](python/model_equivalence/),
-[migration judge validation](python/migration_judge_validation/),
-[workflow reliability](python/agent_workflow_reliability/),
-[handoff validation](python/agent_handoff_validation/), and
-[adapter boundaries](typescript/adapter_boundary/). They investigate questions
-such as whether observed results establish equivalence, whether a validation
-procedure can distinguish acceptable and unacceptable outcomes, and whether
-information and responsibilities remain consistent across system boundaries.
+Software engineering experiments examine implementation equivalence, validation
+criteria, the reliability of multistage processes, and the boundaries between
+components. They distinguish the correctness of a system from the ability of an
+evaluation procedure to establish that correctness. Other examples investigate
+how changes to dependencies, responsibilities, or interfaces affect the
+behavior and maintainability of a system.
 
 ### 2.10 Databases and Data Engineering
 
-The repository includes examples of relational and nonrelational data stores,
-data serialization, data import, and integration with external systems. The
-[SQL directory](sql/README.md) contains PostgreSQL setup examples and a data
-loading exercise based on published hard-drive data. Additional examples use
-[SQLAlchemy](python/sqlalchemy/), [Redis](ruby/redis/), and data processing tools
-in the [Pig directory](pig/README.md).
+Data-oriented examples examine data representation, import, serialization,
+storage, retrieval, and integration with other systems. They cover relational
+and nonrelational data stores as well as the transformation of data for
+computation and analysis. The examples illustrate how data models, storage
+structures, and interfaces determine what information can be retained,
+retrieved, and processed.
 
 ### 2.11 Compilers and Language Interoperability
 
-The [LLVM directory](llvm/README.md) contains handwritten intermediate
-representation examples that call native library functions. The C and C++
-directories contain native extensions for Ruby and Python, illustrating how code
-written in one language can expose functionality to another. Other examples
-connect language environments, including [Python and R](python/r/) and
-[Ruby and Python](ruby/python/).
+The examples examine how programs are represented at lower levels and how code
+written in one language interacts with another execution environment.
+Intermediate representations, native library calls, and language extensions
+illustrate the relationship between a source language, its runtime, and
+external functionality. Interoperability examples demonstrate how program
+components can share capabilities across language boundaries.
 
 ### 2.12 Technical Documentation and Visualization
 
-Examples of technical presentation include [Graphviz](dot/README.md) for graph
-representation and [TeX](tex/README.md) for mathematical notation, Japanese
-text, and presentation documents. The repository also contains data and
-information visualization examples using [D3](js/d3js/),
-[Matplotlib](python/matplotlib/), and [ggplot2](r/ggplot2/).
+Examples of technical communication cover mathematical typesetting,
+presentation documents, graph representation, and data visualization. They
+examine how mathematical expressions, relationships, and quantitative results
+can be represented in forms appropriate to their intended use. Visualization
+complements computation by making structural and numerical properties easier to
+inspect and interpret.
 
 <a name="2-directory-structure"></a>
 
 ## 3. Repository Structure
 
 The top-level implementation directories are organized by language, platform,
-or technology. For each of these directories, the link below leads to its
-README, which introduces the technology and describes the examples in that
+or technology. For each of these directories, the link in the table leads to
+its README, which introduces the technology and indexes the contents of that
 directory. The `doc` link leads to the directory containing repository-wide
-policy and license documents. The subject areas in Section 2 provide another
-way to find related experiments across the implementation directories.
+policy and license documents. The subject areas in Section 2 explain the
+technical scope of the repository.
 
-| Directory | Contents |
+| Directory | Description |
 | --- | --- |
 | [`actionscript`](actionscript/README.md) | ActionScript and Flash display examples, and Flash Builder and Flex projects. |
 | [`bash`](bash/README.md) | Bash implementations of the shared programming and mathematics exercises. |
@@ -240,7 +227,7 @@ contents reflect the language, platform, or subject under investigation. Some
 directories contain only the shared exercises, while others contain standalone
 files, library-specific examples, generated projects, or individual experiments
 with their own documentation. Local constraints, such as the POSIX shell rule
-in [`sh`](sh/README.md), are stated in the corresponding directory README.
+in `sh`, are stated in the corresponding directory README.
 
 ## 4. Cross-Language Exercises
 
@@ -314,10 +301,10 @@ inputs or constitute a performance benchmark.
 
 ## 5. Running and Exploring the Examples
 
-Start with the README for the language or technology of interest, or follow the
-subject links in Section 2. A directory README describes its contents and points
-to the individual examples. Where an experiment has its own README, that
-README describes the experiment's purpose, requirements, execution procedure,
+Start with the directory index in Section 3 and open the README for the
+language or technology of interest. Its local index provides links to the
+individual examples. Where an experiment has its own README, that README
+describes the experiment's purpose, requirements, execution procedure,
 expected results, and limitations. Standalone source files may include their
 build or execution commands in their header comments.
 
@@ -360,12 +347,12 @@ version. Its development history is recorded in Git commits.
 
 ## 7. Documentation and Contribution Policy
 
-This README describes the repository as a whole. Language and technology
-READMEs introduce their subjects, index the corresponding directories, and
-state any local constraints. Individual experiment documentation and source
-headers describe the details of particular implementations and their execution.
-The specifications of the shared `basics` and `math` exercises are maintained
-in Section 4 of this README.
+This README describes the repository as a whole and indexes its top-level
+directories. Language and technology READMEs explain their subjects, maintain
+the indexes of their own contents, and state any local constraints. Individual
+experiment documentation and source headers describe the details of particular
+implementations and their execution. The specifications of the shared `basics`
+and `math` exercises are maintained in Section 4 of this README.
 
 [`doc/POLICY.md`](doc/POLICY.md) states the repository-wide rules for new
 contributions: how the repository is organized and named, what source code and

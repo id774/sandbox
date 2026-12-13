@@ -41,11 +41,14 @@ brew install scala
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `HelloWorld.scala`, `HelloWorldScript.sh`: a standalone hello-world program
-  and the script that runs it.
-- `loop`: five microbenchmarks timing loop and hash-map-insert variants
-  (`example01.scala` through `example05.scala`).
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Path | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Scala. |
+| [`math`](math/) | Shared mathematical exercises implemented in Scala. |
+| [`HelloWorld.scala`](HelloWorld.scala) | Standalone hello-world program. |
+| [`HelloWorldScript.sh`](HelloWorldScript.sh) | Runs the hello-world program. |
+| [`loop`](loop/) | Five microbenchmarks timing loop and hash-map insertion variants (example01.scala through example05.scala). |
