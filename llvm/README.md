@@ -37,6 +37,10 @@ brew install llvm
 
 ## Layout
 
-- `a.ll`, `hello.ll`, `hello2.ll`: hand-written LLVM IR that prints a string,
-  by calling `printf` and by calling `puts`. `hello2.ll` duplicates
-  `hello.ll`, per their header comments.
+The examples call `printf` or `puts` to print strings.
+
+| File | Description |
+| --- | --- |
+| [`a.ll`](a.ll) | Handwritten LLVM IR that prints a string through a native library call. |
+| [`hello.ll`](hello.ll) | Handwritten LLVM IR that prints a string through a native library call. |
+| [`hello2.ll`](hello2.ll) | Duplicates hello.ll, as recorded in its header comment. |

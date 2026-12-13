@@ -45,19 +45,37 @@ npm install --global coffeescript
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `count.coffee`: a standalone list-comprehension snippet.
-- `helloworld.coffee`: a standalone Express hello-world server.
-- `d3js.circle.coffee`, `d3js.circle.js`, `d3js.square.coffee`,
-  `d3js.square.js`: D3.js shape-drawing snippets, each source paired with its
-  compiled JavaScript.
-- `favicon.coffee`, `favicon.js`, `faviconChange.coffee`, `faviconChange.js`:
-  browser favicon-animation snippets, each paired with its compiled
-  JavaScript.
-- `firstclass_function.coffee`, `firstclass_function.js`: a first-class
-  function demo, paired with its compiled JavaScript.
-- `rewriteHTML.coffee`, `rewriteHTML.js`: a DOM date-rewriting snippet, paired
-  with its compiled JavaScript.
+### Cross-Language Exercises
+
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in CoffeeScript. |
+| [`math`](math/) | Shared mathematical exercises implemented in CoffeeScript. |
+
+### Language and Server Examples
+
+| File | Description |
+| --- | --- |
+| [`count.coffee`](count.coffee) | Demonstrates list comprehension. |
+| [`helloworld.coffee`](helloworld.coffee) | Standalone Express hello-world server. |
+| [`firstclass_function.coffee`](firstclass_function.coffee) | Demonstrates first-class functions. |
+| [`firstclass_function.js`](firstclass_function.js) | Compiled JavaScript counterpart of the first-class function example. |
+
+### Browser and Visualization Examples
+
+| File | Description |
+| --- | --- |
+| [`d3js.circle.coffee`](d3js.circle.coffee) | Draws a circle with D3.js. |
+| [`d3js.circle.js`](d3js.circle.js) | Compiled JavaScript counterpart of the circle example. |
+| [`d3js.square.coffee`](d3js.square.coffee) | Draws a square with D3.js. |
+| [`d3js.square.js`](d3js.square.js) | Compiled JavaScript counterpart of the square example. |
+| [`favicon.coffee`](favicon.coffee) | Browser favicon animation example. |
+| [`favicon.js`](favicon.js) | Compiled JavaScript counterpart of the favicon example. |
+| [`faviconChange.coffee`](faviconChange.coffee) | Browser favicon change example. |
+| [`faviconChange.js`](faviconChange.js) | Compiled JavaScript counterpart of the favicon change example. |
+| [`rewriteHTML.coffee`](rewriteHTML.coffee) | Rewrites dates in the browser DOM. |
+| [`rewriteHTML.js`](rewriteHTML.js) | Compiled JavaScript counterpart of the DOM example. |

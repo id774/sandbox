@@ -50,7 +50,11 @@ brew install dart
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Dart. |
+| [`math`](math/) | Shared mathematical exercises implemented in Dart. |

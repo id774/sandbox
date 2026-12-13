@@ -49,69 +49,74 @@ JavaScript experiments covering browser-side snippets, frameworks, and Node.js.
 
 ## Layout
 
-Files directly under this directory are standalone scripts loaded straight into a
-page or a browser extension.
+The subdirectories group examples by library or subject. Each subdirectory has
+its own README describing the samples and their execution requirements.
 
-Subdirectories group experiments by library or theme:
+### Cross-Language Exercises
 
-- Cross-language exercise sets: [`basics`](basics/) and [`math`](math/), whose
-  exercises and expected output are described in the repository
-  [README](../README.md#the-basics-directory)
-- Visualization: [`d3js`](d3js/)
-- Server-side and realtime: [`nodejs`](nodejs/), [`socketio`](socketio/)
-- Authorization acceptance gate: [`authorization_acceptance_gate`](authorization_acceptance_gate/),
-  an Express request experiment checking ownership and mandatory rejection cases
-- Browser snippets and pages: [`bookmarklet`](bookmarklet/), [`ksk`](ksk/)
-- Data formats: [`json`](json/)
-- Spaced repetition: [`leitner`](leitner/), the Leitner system's box transitions
-- Client-side frameworks, older generation: [`backbonejs`](backbonejs/),
-  [`knockoutjs`](knockoutjs/)
-- Frameworks in current use: see the table below
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
 
-Every subdirectory carries its own README saying what is in it, what the
-samples show, and what no longer runs as written.
-
-Several of the framework directories below are written in TypeScript, because
-that is what the framework expects — `angular`, `nestjs`, `nextjs`, `nuxt`,
-`qwik`, `reactrouter`, `elysia`, and parts of `astro`. They stay here with the
-framework they belong to. The top-level [`typescript`](../typescript/)
-directory holds the language exercise sets only.
-
-## Frameworks
-
-One directory per framework, each with a README naming the version it was
-written against and how to run the samples. Most of them build the same two
-toys — a counter and a todo list — so the directories can be read side by side
-to see what each framework does differently.
-
-| Directory | What it is |
+| Directory | Description |
 | --- | --- |
-| [`react`](react/) | The baseline: hooks, `useReducer`, a custom data-fetching hook |
-| [`vue`](vue/) | Composition API, single file components, composables |
-| [`svelte`](svelte/) | Svelte 5 runes (`$state`, `$derived`, `$effect`) |
-| [`angular`](angular/) | Standalone components, signals, `inject()` |
-| [`solidjs`](solidjs/) | Signals with no virtual DOM and components that run once |
-| [`preact`](preact/) | React's API in ~3 kB, plus signals, with no build step needed |
-| [`lit`](lit/) | Custom elements, shadow DOM, reactive controllers |
-| [`qwik`](qwik/) | Resumability: no JavaScript runs until it is needed |
-| [`alpinejs`](alpinejs/) | Behaviour declared in HTML attributes, jQuery's old niche |
-| [`htmx`](htmx/) | The server returns HTML fragments. The client keeps no state |
-| [`stimulus`](stimulus/) | Hotwire: controllers attached to server-rendered markup |
-| [`nextjs`](nextjs/) | React App Router: server components, actions, route handlers |
-| [`nuxt`](nuxt/) | Vue meta-framework: file routes, auto-imports, Nitro endpoints |
-| [`sveltekit`](sveltekit/) | Svelte meta-framework: `+page`/`+server` conventions, form actions |
-| [`reactrouter`](reactrouter/) | React Router framework mode, formerly Remix: loaders and actions |
-| [`astro`](astro/) | Static HTML by default, interactive islands where asked |
-| [`hono`](hono/) | Web-standard router that runs on any JavaScript runtime |
-| [`fastify`](fastify/) | Node server with JSON Schema on every route |
-| [`express`](express/) | Express 5, including what changed from Express 4 |
-| [`nestjs`](nestjs/) | Decorators, modules, and dependency injection on the server |
-| [`elysia`](elysia/) | Bun-first server where schemas double as types |
+| [`basics`](basics/README.md) | Shared programming exercises implemented in JavaScript. |
+| [`math`](math/README.md) | Shared mathematical exercises implemented in JavaScript. |
 
-The rest of this file is the part that no single directory can carry: what the
-twenty-one of them are alternatives *for*, and how they compare. Each
-directory's own README covers what its sample demonstrates, how the pieces in
-it connect, and where that framework came from.
+### Browser, Server, and Data Examples
+
+| Directory | Description |
+| --- | --- |
+| [`d3js`](d3js/README.md) | Data visualization examples. |
+| [`nodejs`](nodejs/README.md) | Server-side JavaScript examples. |
+| [`socketio`](socketio/README.md) | Real-time communication examples. |
+| [`authorization_acceptance_gate`](authorization_acceptance_gate/README.md) | Express request experiment checking ownership and mandatory rejection cases. |
+| [`bookmarklet`](bookmarklet/README.md) | Browser bookmarklet examples. |
+| [`ksk`](ksk/README.md) | Browser snippets and pages. |
+| [`json`](json/README.md) | Data format examples. |
+| [`leitner`](leitner/README.md) | Spaced repetition using the Leitner system's box transitions. |
+| [`backbonejs`](backbonejs/README.md) | Older client-side framework examples using Backbone.js. |
+| [`knockoutjs`](knockoutjs/README.md) | Older client-side framework examples using Knockout.js. |
+
+Several framework directories use TypeScript because the framework expects it.
+These include `angular`, `nestjs`, `nextjs`, `nuxt`, `qwik`, `reactrouter`,
+`elysia`, and parts of `astro`. They remain with the frameworks they
+demonstrate. The top-level TypeScript directory has its own README and indexes
+its language exercises and other examples.
+
+### Frameworks
+
+Each framework directory has a README recording the version used and how to run
+its examples. Most of the directories implement the same two examples, a
+counter and a todo list, to make comparisons possible.
+
+| Directory | Description |
+| --- | --- |
+| [`react`](react/README.md) | The baseline: hooks, `useReducer`, a custom data-fetching hook |
+| [`vue`](vue/README.md) | Composition API, single file components, composables |
+| [`svelte`](svelte/README.md) | Svelte 5 runes (`$state`, `$derived`, `$effect`) |
+| [`angular`](angular/README.md) | Standalone components, signals, `inject()` |
+| [`solidjs`](solidjs/README.md) | Signals with no virtual DOM and components that run once |
+| [`preact`](preact/README.md) | React's API in ~3 kB, plus signals, with no build step needed |
+| [`lit`](lit/README.md) | Custom elements, shadow DOM, reactive controllers |
+| [`qwik`](qwik/README.md) | Resumability: no JavaScript runs until it is needed |
+| [`alpinejs`](alpinejs/README.md) | Behaviour declared in HTML attributes, jQuery's old niche |
+| [`htmx`](htmx/README.md) | The server returns HTML fragments. The client keeps no state |
+| [`stimulus`](stimulus/README.md) | Hotwire: controllers attached to server-rendered markup |
+| [`nextjs`](nextjs/README.md) | React App Router: server components, actions, route handlers |
+| [`nuxt`](nuxt/README.md) | Vue meta-framework: file routes, auto-imports, Nitro endpoints |
+| [`sveltekit`](sveltekit/README.md) | Svelte meta-framework: `+page`/`+server` conventions, form actions |
+| [`reactrouter`](reactrouter/README.md) | React Router framework mode, formerly Remix: loaders and actions |
+| [`astro`](astro/README.md) | Static HTML by default, interactive islands where asked |
+| [`hono`](hono/README.md) | Web-standard router that runs on any JavaScript runtime |
+| [`fastify`](fastify/README.md) | Node server with JSON Schema on every route |
+| [`express`](express/README.md) | Express 5, including what changed from Express 4 |
+| [`nestjs`](nestjs/README.md) | Decorators, modules, and dependency injection on the server |
+| [`elysia`](elysia/README.md) | Bun-first server where schemas double as types |
+
+The following sections compare the roles and characteristics of the twenty-one
+frameworks. Each individual README describes its own samples, how the
+components fit together, and the history of the framework.
 
 ## Four layers, not one list
 

@@ -41,10 +41,14 @@ brew install php
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `fizzbuzz.php`, `fizzbuzz2.php`: two FizzBuzz variants, the second
-  separating evaluation from output.
-- `namecalc.php`: a standalone name-based calculation script.
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Path | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in PHP. |
+| [`math`](math/) | Shared mathematical exercises implemented in PHP. |
+| [`fizzbuzz.php`](fizzbuzz.php) | Standalone FizzBuzz example. |
+| [`fizzbuzz2.php`](fizzbuzz2.php) | FizzBuzz example that separates evaluation from output. |
+| [`namecalc.php`](namecalc.php) | Standalone name-based calculation script. |

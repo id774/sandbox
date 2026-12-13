@@ -41,14 +41,31 @@ brew install erlang
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `fib.erl`, `fibonacci.erl`, `hello.erl`: standalone Fibonacci and
-  hello-world modules.
-- `httpd.erl`, `httpdt.erl`: minimal TCP HTTP servers — one serving a fixed
-  response, the other serving the current local time.
-- `sample.erl`, `sample`, `memo`: draft and scratch material from developing
-  the two servers above — an Erlang sketch and a plain module that, per their
-  own header comments, do not compile, and a captured HTTP response.
+### Cross-Language Exercises
+
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Erlang. |
+| [`math`](math/) | Shared mathematical exercises implemented in Erlang. |
+
+### Language and Network Examples
+
+| File | Description |
+| --- | --- |
+| [`fib.erl`](fib.erl) | Standalone Fibonacci module. |
+| [`fibonacci.erl`](fibonacci.erl) | Standalone Fibonacci module. |
+| [`hello.erl`](hello.erl) | Hello-world module. |
+| [`httpd.erl`](httpd.erl) | Minimal TCP HTTP server that returns a fixed response. |
+| [`httpdt.erl`](httpdt.erl) | Minimal TCP HTTP server that returns the current local time. |
+
+### Development Records
+
+| File | Description |
+| --- | --- |
+| [`sample.erl`](sample.erl) | Unfinished Erlang sketch from development of the servers. It is not expected to compile. |
+| [`sample`](sample) | Unfinished plain module from development of the servers. It is not expected to compile. |
+| [`memo`](memo) | Captured HTTP response from development of the servers. |

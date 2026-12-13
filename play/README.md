@@ -44,6 +44,11 @@ brew install openjdk sbt
 
 ## Layout
 
-- `myfirstapp`, `myfirstapp2`: two generated Play Framework project trees
-  (`README`, `app`, `build.sbt`, `conf`, `project`, `public`, `test`), left
-  with the layout the framework generated, per `doc/POLICY.md` Section 3.4.
+| Directory | Description |
+| --- | --- |
+| [`myfirstapp`](myfirstapp/README) | Generated Play Framework application project. |
+| [`myfirstapp2`](myfirstapp2/README) | Generated Play Framework application project. |
+
+The two projects retain their generated layout, including `README`, `app`,
+`build.sbt`, `conf`, `project`, `public`, and `test`, in accordance with
+Section 2.3.3 of `doc/POLICY.md`.

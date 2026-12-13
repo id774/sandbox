@@ -45,13 +45,13 @@ npm install --global typescript
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `jev`: the Jev-related TypeScript samples, grouped by topic. See
-  [`jev/README.md`](jev/README.md).
-- `adapter_boundary`: a standalone sample in which a single composition root
-  selects the local or cloud adapter implementations, while the application
-  logic depends only on the adapter interfaces. See
-  [`adapter_boundary/README.md`](adapter_boundary/README.md).
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in TypeScript. |
+| [`math`](math/) | Shared mathematical exercises implemented in TypeScript. |
+| [`jev`](jev/README.md) | Jev-related TypeScript samples grouped by topic. |
+| [`adapter_boundary`](adapter_boundary/README.md) | Standalone sample in which a single composition root selects local or cloud adapters while application logic depends only on adapter interfaces. |

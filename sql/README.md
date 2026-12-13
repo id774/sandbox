@@ -45,7 +45,7 @@ brew install postgresql
 
 ## Layout
 
-- `harddrive_analysis`: scripts and SQL for loading Backblaze's published
-  hard-drive test-data CSVs into a table.
-- `postgresql`: a script that sets up a local PostgreSQL role and database
-  for development.
+| Directory | Description |
+| --- | --- |
+| [`harddrive_analysis`](harddrive_analysis/) | Scripts and SQL for loading Backblaze's published hard-drive test-data CSVs into a table. |
+| [`postgresql`](postgresql/) | Script that sets up a local PostgreSQL role and database for development. |

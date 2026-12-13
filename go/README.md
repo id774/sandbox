@@ -41,8 +41,12 @@ brew install go
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `hello.go`: a standalone hello-world program.
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Path | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Go. |
+| [`math`](math/) | Shared mathematical exercises implemented in Go. |
+| [`hello.go`](hello.go) | Standalone hello-world program. |

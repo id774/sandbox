@@ -43,24 +43,41 @@ xcode-select --install
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `chroot_and_getcwd.c`, `escape_from_chroot.c`, `GHOST.c`, `segfault.c`:
-  low-level systems and security probes — printing a working directory across
-  a `chroot`, escaping a chroot jail, detecting the glibc GHOST vulnerability
-  (CVE-2015-0235), and deliberately overrunning a fixed-size array.
-- `fizzbuzz.c`, `hoge.c`, `msrand.c`, `unixtime.c`: small standalone
-  exercises — FizzBuzz, truncated integer division, a minimal-standard linear
-  congruential generator, and `ctime` on boundary `time_t` values.
-- `socket.c`: a bare TCP listener that accepts and immediately closes each
-  connection.
-- `ipc_socket`: a matching echo client and server pair that exchange lines
-  over a socket.
-- `is_prime`: a standalone primality check.
-- `veracrypt_header`: a standalone probe that decrypts a VeraCrypt normal
-  primary header with PBKDF2-HMAC-SHA-512 and AES-256-XTS, then validates its
-  magic and CRC-32 fields.
-- `ruby`: a native Ruby C extension (`mytest`), with its `extconf.rb` and a
-  script that loads and calls it.
+### Cross-Language Exercises
+
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in C. |
+| [`math`](math/) | Shared mathematical exercises implemented in C. |
+
+### Systems Programming and Security
+
+| Path | Description |
+| --- | --- |
+| [`chroot_and_getcwd.c`](chroot_and_getcwd.c) | Checks the working directory across a chroot operation. |
+| [`escape_from_chroot.c`](escape_from_chroot.c) | Historical demonstration of a chroot jail escape. |
+| [`GHOST.c`](GHOST.c) | Historical probe for the glibc GHOST vulnerability (CVE-2015-0235). |
+| [`segfault.c`](segfault.c) | Deliberately overruns a fixed-size array. |
+| [`ipc_socket`](ipc_socket/) | Matching echo client and server that exchange lines over a socket. |
+| [`socket.c`](socket.c) | Minimal TCP listener that accepts and immediately closes each connection. |
+| [`veracrypt_header`](veracrypt_header/README.md) | Decrypts a VeraCrypt normal primary header using PBKDF2-HMAC-SHA-512 and AES-256-XTS, then validates its magic and CRC-32 fields. |
+
+### Standalone Computational Examples
+
+| Path | Description |
+| --- | --- |
+| [`fizzbuzz.c`](fizzbuzz.c) | Standalone FizzBuzz example. |
+| [`hoge.c`](hoge.c) | Demonstrates truncated integer division. |
+| [`is_prime`](is_prime/) | Standalone primality check. |
+| [`msrand.c`](msrand.c) | Minimal-standard linear congruential generator. |
+| [`unixtime.c`](unixtime.c) | Checks ctime on boundary time_t values. |
+
+### Language Interoperability
+
+| Directory | Description |
+| --- | --- |
+| [`ruby`](ruby/) | Native Ruby C extension (mytest), with extconf.rb and a script that loads and calls it. |

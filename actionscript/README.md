@@ -48,9 +48,20 @@ https://cwiki.apache.org/confluence/display/FLEX/Installation+help
 
 ## Layout
 
-- `Hello.as`, `ImageCircle.as`: standalone Flash display-list snippets, one
-  drawing text onto the stage and one loading an image into a circular mask.
-- `onsg8_calcuator`, `onsg8_hello`, `onsg8_timer`: three Flash Builder / Flex
-  projects from an "ONSG8" exercise set (a calculator, a hello-world app, and
-  a timer), each an MXML source under `src` plus its Eclipse/Flex project
-  metadata.
+### Standalone Examples
+
+| File | Description |
+| --- | --- |
+| [`Hello.as`](Hello.as) | Draws text onto the Flash stage using the display list. |
+| [`ImageCircle.as`](ImageCircle.as) | Loads an image and displays it through a circular mask. |
+
+### Flex Projects
+
+| Directory | Description |
+| --- | --- |
+| [`onsg8_calcuator`](onsg8_calcuator/) | Flash Builder and Flex calculator exercise from the ONSG8 set. |
+| [`onsg8_hello`](onsg8_hello/) | Flash Builder and Flex hello-world exercise from the ONSG8 set. |
+| [`onsg8_timer`](onsg8_timer/) | Flash Builder and Flex timer exercise from the ONSG8 set. |
+
+The ONSG8 projects contain MXML source under `src` and their original Eclipse
+and Flex project metadata.

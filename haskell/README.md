@@ -37,10 +37,12 @@ Follow the installer prompts to install GHC and Cabal.
 
 ## Layout
 
-- `basics`: the cross-language exercise set, described in the repository
-  [README](../README.md#the-basics-directory).
-- `math`: the second exercise set, described in the repository
-  [README](../README.md#the-math-directory).
-- `etc`: a grab-bag of small standalone exercises reimplementing Unix
-  utilities and control flow in Haskell (`case`, `cat`, `cp`, `echo`,
-  `fizzbuzz`, `for`, `getchar`, `grep`, `if`, `leap`, `pwd`).
+The repository README defines the common [programming
+exercises](../README.md#the-basics-directory) and [mathematical
+exercises](../README.md#the-math-directory).
+
+| Directory | Description |
+| --- | --- |
+| [`basics`](basics/) | Shared programming exercises implemented in Haskell. |
+| [`math`](math/) | Shared mathematical exercises implemented in Haskell. |
+| [`etc`](etc/) | Standalone exercises reimplementing Unix utilities and control flow, including case, cat, cp, echo, fizzbuzz, for, getchar, grep, if, leap, and pwd. |
