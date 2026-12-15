@@ -119,6 +119,7 @@ exercises are stored alongside older mathematical examples.
 | [`time_dependent_low_rank`](time_dependent_low_rank/README.md) | Examines SVD truncation errors, sufficient ranks, spectral decay, and fixed-basis versus optimal approximations for time-dependent matrices. |
 | [`phase_transport`](phase_transport/README.md) | Checks cycle products and non-tree edge residuals for local and global consistency on periodic grids. |
 | [`particle_structure`](particle_structure/README.md) | Compares centroid velocity and proximity-graph amplitude for particle transitions and reciprocal and nonreciprocal interactions. |
+| [`relativistic_aberration`](relativistic_aberration/README.md) | Compares relativistic aberration with two-focus spheroidal projection and evaluates numerical errors and signal travel time bounds. |
 | [`numpy`](numpy/) | Numerical arrays and array operations. |
 | [`scipy`](scipy/) | Scientific computing examples. |
 
