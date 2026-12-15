@@ -129,6 +129,7 @@ exercises are stored alongside older mathematical examples.
 | [`ctmc_rate_estimation`](ctmc_rate_estimation/README.md) | Estimates transition rates from failure occupancy and failure holding time in a continuous-time Markov chain. |
 | [`two_region_stochastic_process`](two_region_stochastic_process/README.md) | Compares integrated autocorrelation times and inter-region correlations against continuous- and discrete-time references. |
 | [`causal_identification`](causal_identification/README.md) | Compares observational statistics and intervention effects for linear Gaussian causal models with the same observational distribution. |
+| [`cross_domain_prediction`](cross_domain_prediction/README.md) | Compares within-task and cross-task linear prediction with and without adjustment for an observed confounder. |
 | [`statsmodels`](statsmodels/) | Statistical modeling examples. |
 | [`simpy`](simpy/) | Discrete-event simulation examples. |
 | [`talib`](talib/) | Technical analysis examples. |
