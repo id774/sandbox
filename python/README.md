@@ -132,6 +132,7 @@ exercises are stored alongside older mathematical examples.
 | [`causal_identification`](causal_identification/README.md) | Compares observational statistics and intervention effects for linear Gaussian causal models with the same observational distribution. |
 | [`cross_domain_prediction`](cross_domain_prediction/README.md) | Compares within-task and cross-task linear prediction with and without adjustment for an observed confounder. |
 | [`differential_privacy_clipping`](differential_privacy_clipping/README.md) | Compares clipping and noise errors in differentially private mean release and selects clipping thresholds by expected squared error. |
+| [`wasserstein_distribution_comparison`](wasserstein_distribution_comparison/README.md) | Compares means, variances, and first- and second-order Wasserstein distances between discrete distributions and checks a difference-detection condition based on estimation error bounds. |
 | [`statsmodels`](statsmodels/) | Statistical modeling examples. |
 | [`simpy`](simpy/) | Discrete-event simulation examples. |
 | [`talib`](talib/) | Technical analysis examples. |
