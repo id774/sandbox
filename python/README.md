@@ -164,6 +164,7 @@ exercises are stored alongside older mathematical examples.
 | [`engram_fixed_lookup`](engram_fixed_lookup/README.md) | Checks reference-table byte equality and the effects of backbone weight changes on scores and argmax token selection. |
 | [`grad_diff_linear`](grad_diff_linear/README.md) | Compares forgetting loss and output root mean square against a retrained linear regression model. |
 | [`synaptic_compensation`](synaptic_compensation/README.md) | Compares proportional weight-update convergence and bounded output compensation. |
+| [`reasoning_trace_coverage`](reasoning_trace_coverage/README.md) | Compares per-tier problem coverage and accepted trace counts when only successful reasoning traces are kept, under uniform and gain-based trial allocation and step-level regeneration. |
 
 ### Information Theory and Quantum Information
 
