@@ -165,6 +165,7 @@ exercises are stored alongside older mathematical examples.
 | [`grad_diff_linear`](grad_diff_linear/README.md) | Compares forgetting loss and output root mean square against a retrained linear regression model. |
 | [`synaptic_compensation`](synaptic_compensation/README.md) | Compares proportional weight-update convergence and bounded output compensation. |
 | [`reasoning_trace_coverage`](reasoning_trace_coverage/README.md) | Compares per-tier problem coverage and accepted trace counts when only successful reasoning traces are kept, under uniform and gain-based trial allocation and step-level regeneration. |
+| [`sgd_batch_size_mse`](sgd_batch_size_mse/README.md) | Compares the remaining initial error and the accumulated gradient noise in the final SGD mean squared error across batch sizes under a fixed sample budget, with fixed and proportionally scaled learning rates. |
 
 ### Information Theory and Quantum Information
 
