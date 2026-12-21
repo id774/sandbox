@@ -115,6 +115,7 @@ exercises are stored alongside older mathematical examples.
 | [`math/elliptic_curve_points.py`](math/elliptic_curve_points.py) | Counts elliptic-curve points over small prime fields and checks Frobenius traces, local-factor denominators, and the Hasse bound. |
 | [`boolean_function_influence`](boolean_function_influence/README.md) | Examines variance, squared bit-flip influence, and degree conditions for Boolean functions. |
 | [`matrix_transform_comparison`](matrix_transform_comparison/README.md) | Compares dense matrix-vector products with shared sums and direct DFT with NumPy FFT. |
+| [`distance_coordinate_reconstruction`](distance_coordinate_reconstruction/README.md) | Reconstructs coordinates from pairwise distances with classical MDS and Procrustes alignment and checks ambiguity under one, two, and three known anchors. |
 | [`spectral_reconstruction`](spectral_reconstruction/README.md) | Examines observation matrix rank, nullity, and noise amplification in spectral reflectance reconstruction. |
 | [`time_dependent_low_rank`](time_dependent_low_rank/README.md) | Examines SVD truncation errors, sufficient ranks, spectral decay, and fixed-basis versus optimal approximations for time-dependent matrices. |
 | [`phase_transport`](phase_transport/README.md) | Checks cycle products and non-tree edge residuals for local and global consistency on periodic grids. |
