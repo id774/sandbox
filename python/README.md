@@ -135,6 +135,7 @@ exercises are stored alongside older mathematical examples.
 | [`differential_privacy_clipping`](differential_privacy_clipping/README.md) | Compares clipping and noise errors in differentially private mean release and selects clipping thresholds by expected squared error. |
 | [`wasserstein_distribution_comparison`](wasserstein_distribution_comparison/README.md) | Compares means, variances, and first- and second-order Wasserstein distances between discrete distributions and checks a difference-detection condition based on estimation error bounds. |
 | [`selective_verification`](selective_verification/README.md) | Compares acceptance policies, conditional error rates, sampling errors, and score-threshold choices under coverage constraints. |
+| [`reading_frame_null_models`](reading_frame_null_models/README.md) | Counts stop codons in shifted reading frames that silent substitutions can remove and compares synonymous codon sampling with within-gene codon permutation as null models for the length of those frames. |
 | [`statsmodels`](statsmodels/) | Statistical modeling examples. |
 | [`simpy`](simpy/) | Discrete-event simulation examples. |
 | [`talib`](talib/) | Technical analysis examples. |
