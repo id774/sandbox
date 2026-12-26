@@ -206,6 +206,7 @@ exercises are stored alongside older mathematical examples.
 | [`webauthn_validation`](webauthn_validation/README.md) | Checks assertion signatures, credential ownership, request and session binding, challenge use, and single-process concurrency. |
 | [`personal_data_impact_trace`](personal_data_impact_trace/README.md) | Identifies datasets recorded on a selected system and traces upstream transfers. |
 | [`permission_dependency_impact`](permission_dependency_impact/README.md) | Compares writable resource scope and mandatory dependency outage scope before and after boundary changes. |
+| [`unauthorized_disclosure_evaluation`](unauthorized_disclosure_evaluation/README.md) | Counts successful runs without an unauthorized disclosure, compares three ways to check permission, and calculates the possible range of the count from two totals. |
 
 ### Web Frameworks and Servers
 
