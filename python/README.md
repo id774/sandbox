@@ -121,6 +121,7 @@ exercises are stored alongside older mathematical examples.
 | [`phase_transport`](phase_transport/README.md) | Checks cycle products and non-tree edge residuals for local and global consistency on periodic grids. |
 | [`particle_structure`](particle_structure/README.md) | Compares centroid velocity and proximity-graph amplitude for particle transitions and reciprocal and nonreciprocal interactions. |
 | [`relativistic_aberration`](relativistic_aberration/README.md) | Compares relativistic aberration with two-focus spheroidal projection and evaluates numerical errors and signal travel time bounds. |
+| [`translation_decay_reversal`](translation_decay_reversal/README.md) | Calculates when an intervention that increases both translation and mRNA decay stops raising protein production, and compares the closed-form time with numerical integration and with the later reversal of the protein level. |
 | [`numpy`](numpy/) | Numerical arrays and array operations. |
 | [`scipy`](scipy/) | Scientific computing examples. |
 
