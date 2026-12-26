@@ -180,6 +180,7 @@ exercises are stored alongside older mathematical examples.
 | [`quantum_shogi_hall`](quantum_shogi_hall/README.md) | Uses Hall subset checks to remove unsupported piece-kind candidates. |
 | [`bell_swap_entropy`](bell_swap_entropy/README.md) | Interleaves distant Bell pairs with adjacent SWAP operations and checks prefix entropy and depth. |
 | [`commutator_uncertainty`](commutator_uncertainty/README.md) | Checks Robertson-Schrodinger residuals and state-dependent commutator bounds. |
+| [`entanglement_cost_bound`](entanglement_cost_bound/README.md) | Calculates a lower bound on the entanglement cost of a multi-qubit state from two-qubit density matrices by selecting disjoint pairs, and compares it with the exact costs of pure states. |
 
 ### Software Engineering and Verification
 
