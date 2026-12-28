@@ -138,6 +138,7 @@ exercises are stored alongside older mathematical examples.
 | [`selective_verification`](selective_verification/README.md) | Compares acceptance policies, conditional error rates, sampling errors, and score-threshold choices under coverage constraints. |
 | [`reading_frame_null_models`](reading_frame_null_models/README.md) | Counts stop codons in shifted reading frames that silent substitutions can remove and compares synonymous codon sampling with within-gene codon permutation as null models for the length of those frames. |
 | [`self_correction`](self_correction/README.md) | Calculates the initial accuracy below which one self-correction pass raises the expected accuracy and compares exact binomial test decisions across evaluation sizes. |
+| [`stop_signal_evaluation`](stop_signal_evaluation/README.md) | Evaluates a signal for stopping language model reasoning by comparing the answers obtained by stopping and by continuing, and calculates the net value of continuing, its confidence interval, and the number of questions needed. |
 | [`statsmodels`](statsmodels/) | Statistical modeling examples. |
 | [`simpy`](simpy/) | Discrete-event simulation examples. |
 | [`talib`](talib/) | Technical analysis examples. |
