@@ -141,6 +141,7 @@ exercises are stored alongside older mathematical examples.
 | [`self_correction`](self_correction/README.md) | Calculates the initial accuracy below which one self-correction pass raises the expected accuracy and compares exact binomial test decisions across evaluation sizes. |
 | [`stop_signal_evaluation`](stop_signal_evaluation/README.md) | Evaluates a signal for stopping language model reasoning by comparing the answers obtained by stopping and by continuing, and calculates the net value of continuing, its confidence interval, and the number of questions needed. |
 | [`check_cost_limit`](check_cost_limit/README.md) | Calculates the check cost below which verifying only the flagged answers of a language model has the lowest expected error rate plus cost, compares four verification policies, and shows how the number of evaluated questions affects the decision to add the check. |
+| [`zero_detection`](zero_detection/README.md) | Calculates the upper limit of an occurrence rate and the required number of checks when a check detects nothing, includes the lower confidence limit of the sensitivity measured by injecting known anomalies, and shows the error rate when the sensitivity is omitted. |
 | [`statsmodels`](statsmodels/) | Statistical modeling examples. |
 | [`simpy`](simpy/) | Discrete-event simulation examples. |
 | [`talib`](talib/) | Technical analysis examples. |
