@@ -123,6 +123,7 @@ exercises are stored alongside older mathematical examples.
 | [`relativistic_aberration`](relativistic_aberration/README.md) | Compares relativistic aberration with two-focus spheroidal projection and evaluates numerical errors and signal travel time bounds. |
 | [`translation_decay_reversal`](translation_decay_reversal/README.md) | Calculates when an intervention that increases both translation and mRNA decay stops raising protein production, and compares the closed-form time with numerical integration and with the later reversal of the protein level. |
 | [`hidden_variable_history`](hidden_variable_history/README.md) | Compares one-step prediction errors of a two-variable linear system with a hidden variable when older observations are omitted and when the hidden variable is restored from two consecutive observations. |
+| [`previous_observation_input`](previous_observation_input/README.md) | Compares one-step prediction errors of linear predictions fitted with one or two consecutive observations when a system has a hidden variable, with and without observation noise, and checks the matrix rank for a single training series. |
 | [`numpy`](numpy/) | Numerical arrays and array operations. |
 | [`scipy`](scipy/) | Scientific computing examples. |
 
